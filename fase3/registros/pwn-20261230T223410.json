@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T223410.797288Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "AssertionError: ",
+  "fim_utc": "2026-12-30T22:34:11.855791Z",
+  "sha256_log": "6092d57eade7bc7c8437b82840bb0eff509acb0b1da18bf123e6d240c301fadf"
+}

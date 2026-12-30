@@ -1,0 +1,240 @@
+Subject: [PATCH] net: s5l_fe: retain mapped RX buffers until replacement
+
+The existing large-frame path could release a DMA mapping before a
+replacement buffer was available. Keep that mapping on allocation failure,
+return the descriptor to the device and account for a dropped packet.
+
+Order TX timestamps and descriptor ownership consistently. Protect queue
+state changes against IRQ and completion races, use the padded skb length,
+check the declared PHY supply and add hooks for the ARM KUnit tests.
+
+---
+--- a/drivers/net/ethernet/apple/s5l_fe.c
++++ b/drivers/net/ethernet/apple/s5l_fe.c
+@@ -365,17 +365,52 @@
+ 	phy_print_status(phy);
+ }
+ 
++static inline unsigned int s5l_fe_next(unsigned int index)
++{
++	return (index + 1) % RING_SIZE;
++}
++
++static inline unsigned int s5l_fe_rx_length(u32 status)
++{
++	unsigned int len = status & RX_STATUS_LEN;
++
++	if (status & (DESC_OWN | RX_STATUS_ERR) ||
++	    len < ETH_FCS_LEN + ETH_HLEN || len > RX_BUF_SIZE)
++		return 0;
++	return len - ETH_FCS_LEN;
++}
++
++static inline void s5l_fe_rx_rearm(struct s5l_fe_desc *desc)
++{
++	dma_wmb();
++	WRITE_ONCE(desc->status, cpu_to_le32(DESC_OWN));
++}
++
++/* Keep the live DMA mapping until a replacement has been allocated. */
++static inline bool s5l_fe_rx_exchange(struct s5l_fe *p, unsigned int i,
++				      struct s5l_fe_buf *old,
++				      int (*refill)(struct s5l_fe *, unsigned int))
++{
++	*old = p->rx_buf[i];
++	if (refill(p, i)) {
++		s5l_fe_rx_rearm(&p->rx_ring[i]);
++		return false;
++	}
++	return true;
++}
++
+ static void s5l_fe_tx_complete(struct s5l_fe *p)
+ {
+ 	struct net_device *ndev = p->ndev;
+ 	unsigned int pkts = 0, bytes = 0;
+-
+-	spin_lock(&p->lock);
++	unsigned long flags;
++
++	spin_lock_irqsave(&p->lock, flags);
+ 	while (p->tx_tail != p->tx_head) {
+ 		struct s5l_fe_desc *d = &p->tx_ring[p->tx_tail];
+ 		struct s5l_fe_buf *b = &p->tx_buf[p->tx_tail];
+ 
+-		if (le32_to_cpu(d->status) & DESC_OWN)
++		if (le32_to_cpu(READ_ONCE(d->status)) & DESC_OWN)
+ 			break;
+ 		dma_rmb();
+ 		dma_unmap_single(p->dev, b->dma, b->skb->len, DMA_TO_DEVICE);
+@@ -383,14 +418,14 @@
+ 		bytes += b->skb->len;
+ 		dev_kfree_skb_any(b->skb);
+ 		b->skb = NULL;
+-		p->tx_tail = (p->tx_tail + 1) % RING_SIZE;
+-	}
+-	spin_unlock(&p->lock);
++		p->tx_tail = s5l_fe_next(p->tx_tail);
++	}
++	if (pkts && netif_queue_stopped(ndev))
++		netif_wake_queue(ndev);
++	spin_unlock_irqrestore(&p->lock, flags);
+ 	if (pkts) {
+ 		ndev->stats.tx_packets += pkts;
+ 		ndev->stats.tx_bytes += bytes;
+-		if (netif_queue_stopped(ndev))
+-			netif_wake_queue(ndev);
+ 	}
+ }
+ 
+@@ -399,13 +434,14 @@
+ 	struct s5l_fe *p = netdev_priv(ndev);
+ 	struct s5l_fe_desc *d;
+ 	struct s5l_fe_buf *b;
++	unsigned long flags;
+ 	unsigned int next;
+ 	dma_addr_t dma;
+ 
+-	if (skb_padto(skb, ETH_ZLEN))
++	if (eth_skb_pad(skb)) {
++		ndev->stats.tx_dropped++;
+ 		return NETDEV_TX_OK;
+-	if (skb->len < ETH_ZLEN)
+-		skb->len = ETH_ZLEN;
++	}
+ 
+ 	dma = dma_map_single(p->dev, skb->data, skb->len, DMA_TO_DEVICE);
+ 	if (dma_mapping_error(p->dev, dma)) {
+@@ -414,12 +450,12 @@
+ 		return NETDEV_TX_OK;
+ 	}
+ 
+-	spin_lock(&p->lock);
+-	next = (p->tx_head + 1) % RING_SIZE;
++	spin_lock_irqsave(&p->lock, flags);
++	next = s5l_fe_next(p->tx_head);
+ 	if (next == p->tx_tail) {
+-		spin_unlock(&p->lock);
++		netif_stop_queue(ndev);
++		spin_unlock_irqrestore(&p->lock, flags);
+ 		dma_unmap_single(p->dev, dma, skb->len, DMA_TO_DEVICE);
+-		netif_stop_queue(ndev);
+ 		return NETDEV_TX_BUSY;
+ 	}
+ 	d = &p->tx_ring[p->tx_head];
+@@ -429,14 +465,14 @@
+ 	d->buf = cpu_to_le32(dma);
+ 	d->ctrl = cpu_to_le32(TX_CTRL_CHAIN | TX_CTRL_FIRST | TX_CTRL_LAST |
+ 			      TX_CTRL_IRQ | skb->len);
++	skb_tx_timestamp(skb);
+ 	dma_wmb();
+-	d->status = cpu_to_le32(DESC_OWN);
++	WRITE_ONCE(d->status, cpu_to_le32(DESC_OWN));
+ 	p->tx_head = next;
+-	if (((next + 1) % RING_SIZE) == p->tx_tail)
++	if (s5l_fe_next(next) == p->tx_tail)
+ 		netif_stop_queue(ndev);
+-	spin_unlock(&p->lock);
+-
+-	skb_tx_timestamp(skb);
++	spin_unlock_irqrestore(&p->lock, flags);
++
+ 	wmb();
+ 	fe_wr(p, DMA_TX_POLL, 1);
+ 	return NETDEV_TX_OK;
+@@ -454,23 +490,21 @@
+ 		unsigned int i = p->rx_next;
+ 		struct s5l_fe_desc *d = &p->rx_ring[i];
+ 		struct s5l_fe_buf *b = &p->rx_buf[i];
+-		u32 status = le32_to_cpu(d->status);
+-		unsigned int len, pkt_len;
++		struct s5l_fe_buf old;
++		u32 status = le32_to_cpu(READ_ONCE(d->status));
++		unsigned int pkt_len;
+ 		struct sk_buff *skb;
+ 
+ 		if (status & DESC_OWN)
+ 			break;
+ 		dma_rmb();
+-		len = status & RX_STATUS_LEN;
+-		if ((status & RX_STATUS_ERR) || len < ETH_FCS_LEN + ETH_HLEN ||
+-		    len > RX_BUF_SIZE) {
++		pkt_len = s5l_fe_rx_length(status);
++		if (!pkt_len) {
+ 			ndev->stats.rx_errors++;
+ 			if (status & RX_STATUS_ERR)
+ 				ndev->stats.rx_crc_errors++;
+-			dma_wmb();
+-			d->status = cpu_to_le32(DESC_OWN);
++			s5l_fe_rx_rearm(d);
+ 		} else {
+-			pkt_len = len - ETH_FCS_LEN;
+ 			if (pkt_len <= RX_COPYBREAK) {
+ 				skb = napi_alloc_skb(napi, pkt_len);
+ 				if (skb) {
+@@ -481,32 +515,25 @@
+ 					dma_sync_single_for_device(p->dev, b->dma,
+ 								   pkt_len,
+ 								   DMA_FROM_DEVICE);
+-					dma_wmb();
+-					d->status = cpu_to_le32(DESC_OWN);
++					s5l_fe_rx_rearm(d);
+ 					goto rx_deliver;
+ 				}
+ 			}
+-			skb = b->skb;
+-			dma_unmap_single(p->dev, b->dma, RX_BUF_SIZE, DMA_FROM_DEVICE);
+-			b->skb = NULL;
++			if (!s5l_fe_rx_exchange(p, i, &old, s5l_fe_rx_refill)) {
++				ndev->stats.rx_dropped++;
++				goto rx_next;
++			}
++			dma_unmap_single(p->dev, old.dma, RX_BUF_SIZE, DMA_FROM_DEVICE);
++			skb = old.skb;
+ 			skb_put(skb, pkt_len);
+-			if (s5l_fe_rx_refill(p, i)) {
+-				ndev->stats.rx_dropped++;
+-				p->rx_next = (i + 1) % RING_SIZE;
+-				skb->protocol = eth_type_trans(skb, ndev);
+-				ndev->stats.rx_packets++;
+-				ndev->stats.rx_bytes += skb->len;
+-				napi_gro_receive(napi, skb);
+-				done++;
+-				break;
+-			}
+ rx_deliver:
+ 			skb->protocol = eth_type_trans(skb, ndev);
+ 			ndev->stats.rx_packets++;
+-			ndev->stats.rx_bytes += skb->len;
++			ndev->stats.rx_bytes += pkt_len;
+ 			napi_gro_receive(napi, skb);
+ 		}
+-		p->rx_next = (i + 1) % RING_SIZE;
++rx_next:
++		p->rx_next = s5l_fe_next(i);
+ 		done++;
+ 	}
+ 	wmb();
+@@ -688,8 +715,10 @@
+ 
+ 	p->phy_supply = devm_regulator_get_optional(dev, "phy");
+ 	if (IS_ERR(p->phy_supply)) {
+-		if (PTR_ERR(p->phy_supply) == -EPROBE_DEFER)
+-			return -EPROBE_DEFER;
++		if (PTR_ERR(p->phy_supply) != -ENODEV ||
++		    of_property_present(np, "phy-supply"))
++			return dev_err_probe(dev, PTR_ERR(p->phy_supply),
++					     "failed to get PHY supply\n");
+ 		p->phy_supply = NULL;
+ 	} else {
+ 		ret = regulator_enable(p->phy_supply);
+@@ -761,5 +790,9 @@
+ };
+ module_platform_driver(s5l_fe_driver);
+ 
++#if IS_ENABLED(CONFIG_KUNIT)
++#include "a1469-kunit.inc"
++#endif
++
+ MODULE_DESCRIPTION("S5L8947X 10/100 Fast Ethernet MAC driver");
+ MODULE_LICENSE("GPL");

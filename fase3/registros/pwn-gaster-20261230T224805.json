@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T224805.948861Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-gaster",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "RuntimeError: gaster excedeu 90 segundos",
+  "fim_utc": "2026-12-30T22:49:36.041153Z",
+  "sha256_log": "7d66e1331c874cf7148782deacbdbe0270aaa70b0610ba2b62509fc86de6cdfd"
+}

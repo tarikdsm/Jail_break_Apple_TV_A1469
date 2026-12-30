@@ -1,0 +1,64 @@
+{
+  "inicio_utc": "2026-12-30T20:07:56.630035+00:00",
+  "resultado": "ok",
+  "opcoes": {
+    "fe_loopback": false,
+    "fe_lost_irq": false,
+    "ram_mib": 496
+  },
+  "alcance": "Somente QEMU j33i-lab, acelerador qtest, sem kernel nem hardware físico",
+  "log": "qtest-20261230T200756630035Z.log",
+  "comandos_qtest": 1428,
+  "verificacoes": 941,
+  "grupos": {
+    "memoria_e_cache": "ok",
+    "pmgr": "ok",
+    "temporizador": "ok",
+    "interrupcoes": "ok",
+    "serial": "ok",
+    "contadores": "ok",
+    "compensacao_wdt": "ok",
+    "reinicio": "ok",
+    "desligamento": "ok"
+  },
+  "bordas_irq0": {
+    "raise": 10,
+    "lower": 10
+  },
+  "sha256": {
+    "fase2/testes/qtest.py": "911a144efc7cdf690b34a359d8bc4a2175af87e4ffb85f005d72411b4a918fc3",
+    ".trabalho/fase2/qemu/build/qemu-system-arm": "a20dd1b67888e690cd15953b66e094d7646138050d572b78e0802e64037ea75c",
+    "fase2/emulador/j33i-lab.c": "be86f16a77523c0b2af70fff14d3c41b91d471bc32db94b1e3e26ccedc2c50a7",
+    ".trabalho/fase2/qemu/src/hw/arm/j33i-lab.c": "be86f16a77523c0b2af70fff14d3c41b91d471bc32db94b1e3e26ccedc2c50a7",
+    "fase2/emulador/s5l-fe-lab.c": "d229652a5b234b1862acc1b85d12148e528f8654cbce54652cbdb282d7a240a3",
+    ".trabalho/fase2/qemu/src/hw/arm/s5l-fe-lab.c": "d229652a5b234b1862acc1b85d12148e528f8654cbce54652cbdb282d7a240a3",
+    "fase2/emulador/s5l-fe-lab.h": "4e9d495e998a5eb27619d4b12eeef934caeda7c29e11df2b17401acfe2c39ed7",
+    ".trabalho/fase2/qemu/src/hw/arm/s5l-fe-lab.h": "4e9d495e998a5eb27619d4b12eeef934caeda7c29e11df2b17401acfe2c39ed7",
+    "fase2/registros/qtest-20261230T200756630035Z.log": "c22a90d0420a5d29cb31f24583d16dac5a0b0e0bc7055769a4b9a0a02a9010c6"
+  },
+  "qemu": {
+    "qemu": {
+      "micro": 2,
+      "minor": 2,
+      "major": 8
+    },
+    "package": ""
+  },
+  "wdt": {
+    "rearmes_periodicos": 6,
+    "periodo_s": 30,
+    "ticks_periodicos": 4320000000,
+    "transbordos_naturais_iniciais": 2,
+    "somatorios_de_64_bits": "ok"
+  },
+  "evento_reset": {
+    "guest": true,
+    "reason": "guest-reset"
+  },
+  "evento_desligamento": {
+    "guest": true,
+    "reason": "guest-shutdown"
+  },
+  "saida_qemu": 0,
+  "fim_utc": "2026-12-30T20:07:56.746792+00:00"
+}

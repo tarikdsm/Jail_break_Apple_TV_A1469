@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// Só a área de diagnóstico. Sem usuários do CDMA central no perfil em RAM.
+&cdma { status = "disabled"; };
+// Sem o endereço fixo de exemplo. Respeitar dados efêmeros de firmware
+// quando disponíveis. O s5l_fe tem uma alternativa de endereço local.
+&eth0 { /delete-property/ local-mac-address; };
+// Não inicializar a alimentação do rádio por meio do controlador USB interno.
+&usb_phy {
+    /delete-property/ hsic-supply;
+    /delete-property/ host-ready-gpios;
+    /delete-property/ device-ready-gpios;
+};
+// Conservar a seleção de referência OTG de entrada, sem forçar OPHYCLK.
+// uart1 é a conexão com o controle remoto, os demais pads ficam ociosos.
+&uart0 { status = "disabled"; };
+&uart3 { status = "disabled"; };
+&uart4 { status = "disabled"; };
+// O equipamento informa ethphy,smsc8742, PHY de interface reduzida RMII.
+&eth0 { phy-mode = "rmii"; };

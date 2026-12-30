@@ -1,0 +1,4 @@
+Wed Dec 30 19:12:42 UTC 2026
+Bus 003 Device 005: ID 05ac:1281 Apple, Inc. Apple Mobile Device [Recovery Mode]
+crw-rw-r-- 1 root root 189, 260 Dec 30 19:12 /dev/bus/usb/003/005
+CPID:8947 BDID:00

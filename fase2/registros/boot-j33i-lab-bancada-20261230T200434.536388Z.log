@@ -1,0 +1,312 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 7.3.11-a1469-lab (linux@a1469) (arm-linux-gnueabihf-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 2026-12-30 00:00:00 UTC
+[    0.000000] CPU: ARMv7 Processor [410fc090] revision 0 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT nonaliasing instruction cache
+[    0.000000] OF: fdt: Machine model: J33i laboratorio QEMU
+[    0.000000] earlycon: pl11 MMIO32:0x32500000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] Memory policy: Data cache writeback
+[    0.000000] cma: Reserved 64 MiB at 0x9a000000
+[    0.000000] OF: reserved mem: 0x9e400000..0x9ebfffff (8192 KiB) nomap non-reusable framebuffer@9e400000
+[    0.000000] CPU: All CPU(s) started in SVC mode.
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000080000000-0x000000009effffff]
+[    0.000000]   HighMem  empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080000000-0x000000009e3fffff]
+[    0.000000]   node   0: [mem 0x000000009e400000-0x000000009ebfffff]
+[    0.000000]   node   0: [mem 0x000000009ec00000-0x000000009effffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080000000-0x000000009effffff]
+[    0.000000] Kernel command line: earlycon=pl011,mmio32,0x32500000 console=ttyAMA0,115200 rdinit=/init panic=-1 loglevel=7 g_cdc.host_addr=[MAC virtual omitido] g_cdc.dev_addr=[MAC virtual omitido]
+[    0.000000] printk: log buffer data + meta data: 131072 + 409600 = 540672 bytes
+[    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 126976
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] apple-aic1: aic,1: 192 IRQs, WHOAMI=0, CONFIG=0xe0000001
+[    0.000000] L2C-310 erratum 769419 enabled
+[    0.000000] L2C-310 enabling early BRESP for Cortex-A9
+[    0.000000] L2C-310 full line of zeros enabled for Cortex-A9
+[    0.000000] L2C-310 dynamic clock gating disabled, standby mode disabled
+[    0.000000] L2C-310 cache controller enabled, 8 ways, 128 kB
+[    0.000000] L2C-310: CACHE_ID 0x410000c8, AUX_CTRL 0x46020001
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] s5l8947x: PMGR CPU performance state 2 active (PLL1=0xa0000000, DOUBLER=0x00000001)
+[    0.000000] clocksource: apple-wdt-24m: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 79635851949 ns
+[    0.000137] sched_clock: 32 bits at 24MHz, resolution 41ns, wraps every 89478484971ns
+[    0.000471] Switching to timer-based delay loop, resolution 41ns
+[    0.000696] apple-wdt: 24 MHz watchdog counter registered as clocksource, sched_clock, and delay_timer
+[    0.001029] apple-wdt: restart handler registered (watchdog bite, 1 ms)
+[    0.003443] Console: colour dummy device 80x30
+[    0.004406] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=96000)
+[    0.004812] CPU: Testing write buffer coherency: ok
+[    0.005602] CPU0: Spectre v2: using BPIALL workaround
+[    0.005849] pid_max: default: 32768 minimum: 301
+[    0.008486] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.008761] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.014998] VFS: Finished mounting rootfs on nullfs
+[    0.029534] Setting up static identity map for 0x80100000 - 0x8010003c
+[    0.034540] Memory: 414692K/507904K available (5120K kernel code, 563K rwdata, 1352K rodata, 6144K init, 210K bss, 26904K reserved, 65536K cma-reserved, 0K highmem)
+[    0.041215] devtmpfs: initialized
+[    0.050412] VFP support v0.3: implementor 41 architecture 3 part 30 variant 9 rev 0
+[    0.064638] posixtimers hash table entries: 512 (order: 0, 2048 bytes, linear)
+[    0.065120] futex hash table entries: 256 (3072 bytes on 1 NUMA nodes, total 3 KiB, linear).
+[    0.083560] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.091746] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.094803] thermal_sys: Registered thermal governor 'step_wise'
+[    0.096111] clocksource: apple-aic1-time: mask: 0xffffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.098355] apple-aic1: AIC-TIMER: alias window 0x2000: 1 ms shot fired after 1268 us (CFG was 0xe)
+[    0.099382] apple-aic1: AIC-TIMER: clockevent registered at 24 MHz, rating 400
+[    0.100237] Serial: AMBA PL011 UART driver
+[    0.126281] 32500000.serial: ttyAMA0 MMIO:0x32500000 (irq = 16, base_baud = 0) is a PL011 rev1
+[    0.128279] printk: console [ttyAMA0] enabled
+[    0.128279] printk: console [ttyAMA0] enabled
+[    0.129351] printk: legacy bootconsole [pl11] disabled
+[    0.129351] printk: legacy bootconsole [pl11] disabled
+[    0.148191] usbcore: registered new interface driver usbfs
+[    0.148416] usbcore: registered new interface driver hub
+[    0.148553] usbcore: registered new device driver usb
+[    0.149015] pps_core: LinuxPPS API ver. 1 registered
+[    0.149063] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.149136] PTP clock support registered
+[    0.161169] clocksource: Switched to clocksource apple-aic1-time
+[    0.185543] NET: Registered PF_INET protocol family
+[    0.186710] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.189856] tcp_listen_portaddr_hash hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.190030] TCP established hash table entries: 4096 (order: 2, 16384 bytes, linear)
+[    0.190116] TCP bind hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.190239] TCP: Hash tables configured (established 4096 bind 4096)
+[    0.191202] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.192151] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.198945] Initialise system trusted keyrings
+[    0.205392] workingset: timestamp_bits=30 (anon: 25) max_order=17 bucket_order=0 (anon: 0)
+[    0.206310] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.207487] NET: Registered PF_ALG protocol family
+[    0.207602] Key type asymmetric registered
+[    0.207648] Asymmetric key parser 'x509' registered
+[    0.207888] io scheduler mq-deadline registered
+[    0.340226] loop: module loaded
+[    0.341546] zram: Added device: zram0
+[    0.410348] Microchip LAN8742 3b000000.ethernet:00: attached PHY driver (mii_bus:phy_addr=3b000000.ethernet:00, irq=POLL)
+[    0.412891] s5l-fe 3b000000.ethernet: Arasan 10/100 MAC at [mem 0x3b000000-0x3b00ffff], irq 17, [MAC virtual omitido]
+[    0.415121] pegasus: Pegasus/Pegasus II USB Ethernet driver
+[    0.415242] usbcore: registered new interface driver pegasus
+[    0.415323] usbcore: registered new interface driver cdc_ether
+[    0.415399] usbcore: registered new interface driver smsc75xx
+[    0.415471] usbcore: registered new interface driver smsc95xx
+[    0.415581] usbcore: registered new interface driver net1080
+[    0.415661] usbcore: registered new interface driver cdc_subset
+[    0.415735] usbcore: registered new interface driver zaurus
+[    0.415815] usbcore: registered new interface driver r8153_ecm
+[    0.416415] usbcore: registered new interface driver cdc_acm
+[    0.416444] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    0.421499] dummy_hcd dummy_hcd.0: USB Host+Gadget Emulator, driver 02 May 2005
+[    0.421840] dummy_hcd dummy_hcd.0: Dummy host controller
+[    0.421999] dummy_hcd dummy_hcd.0: new USB bus registered, assigned bus number 1
+[    0.429348] hub 1-0:1.0: USB hub found
+[    0.429800] hub 1-0:1.0: 1 port detected
+[    0.437060] using host ethernet address: [MAC virtual omitido]
+[    0.437139] using self ethernet address: [MAC virtual omitido]
+[    0.439028] g_cdc gadget.0 usb0: HOST MAC [MAC virtual omitido]
+[    0.439078] g_cdc gadget.0 usb0: MAC [MAC virtual omitido]
+[    0.440188] g_cdc gadget.0: CDC Composite Gadget, version: King Kamehameha Day 2008
+[    0.440263] g_cdc gadget.0: g_cdc ready
+[    0.445209] NET: Registered PF_PACKET protocol family
+[    0.445457] Key type dns_resolver registered
+[    0.445653] ThumbEE CPU extension supported.
+[    0.445706] Registering SWP/SWPB emulation handler
+[    0.447361] apple-wdt: /dev/watchdog registered (timeout 60 s, max 170 s)
+[    0.455524] Loading compiled-in X.509 certificates
+[    0.470635] s5l8947x-cpufreq: registered PMGR cpufreq driver (212.5 / 425.0 / 850.0 MHz, cur=850000 kHz)
+[    0.471155] clk: Disabling unused clocks
+[    0.471521] KTAP version 1
+[    0.471533] 1..1
+[    0.471676]     KTAP version 1
+[    0.471687]     # Subtest: s5l-fe-a1469
+[    0.471813]     # module: s5l_fe
+[    0.471934]     1..5
+[    0.477122]     ok 1 a1469_ring_wrap
+[    0.479431]     ok 2 a1469_frame_length
+[    0.480273]     ok 3 a1469_refill_failure
+[    0.480796]     ok 4 a1469_refill_success
+[    0.482200]     ok 5 a1469_mac_registers
+[    0.482255] # s5l-fe-a1469: pass:5 fail:0 skip:0 total:5
+[    0.482289] # Totals: pass:5 fail:0 skip:0 total:5
+[    0.482373] ok 1 s5l-fe-a1469
+[    0.513892] Freeing unused kernel image (initmem) memory: 6144K
+[    0.515239] Run /init as init process
+[    0.665477] usb 1-1: new high-speed USB device number 2 using dummy_hcd
+LAB_J33I_EMULADA
+Placa: J33i laboratorio QEMU
+Linux a1469-ram 7.3.11-a1469-lab #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+[    0.814235] usb 1-1: Dual-Role OTG device on HNP port
+[    0.832471] cdc_ether 1-1:1.0 usb1: register 'cdc_ether' at usb-dummy_hcd.0-1, CDC Ethernet Device, [MAC virtual omitido]
+MemTotal:         487144 kB
+[    0.842464] cdc_acm 1-1:1.2: ttyACM0: USB ACM device
+MemAvailable:     472308 kB
+Raiz em RAM. Alterações serão perdidas ao reiniciar.
+
+Placa: J33i laboratorio QEMU
+Linux a1469-ram 7.3.11-a1469-lab #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+MemTotal:         487144 kB
+MemAvailable:     472308 kB
+Raiz em RAM. Alterações serão perdidas ao reiniciar.
+Execute diagnostico para conferir o sistema.
+
+
+BusyBox v1.36.1 (Ubuntu 1:1.36.1-6ubuntu3.1) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+a1469-ram# test "$(cat /run/placa)" = "J33i laboratorio QEMU" && test "$(uname -
+r)" = 7.3.11-a1469-lab && test "$(uname -m)" = armv7l && diagnostico && printf '
+APROVADO_%s\n' IDENTIDADE || printf 'FALHA_%s\n' COMANDO
+Placa: J33i laboratorio QEMU
+Linux a1469-ram 7.3.11-a1469-lab #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+processor	: 0
+model name	: ARMv7 Processor rev 0 (v7l)
+BogoMIPS	: 1700.00
+Features	: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpd32 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc09
+CPU revision	: 0
+
+Hardware	: S5L8947X (Device Tree)
+Revision	: 0000
+              total        used        free      shared  buff/cache   available
+Mem:            476           6         465           5           5         461
+Swap:             0           0           0
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue qlen 1000
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+Sem dispositivo NAND exposto
+rootfs / rootfs rw,size=207732k,nr_inodes=51933 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=207732k,nr_inodes=51933,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+devpts /dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=000 0 0
+tmpfs /run tmpfs rw,nosuid,nodev,relatime,size=16384k,mode=755 0 0
+tmpfs /tmp tmpfs rw,nosuid,nodev,relatime,size=65536k 0 0
+/sys/devices/system/clocksource/clocksource0/current_clocksource = apple-aic1-time
+/sys/devices/system/clockevents/clockevent0/current_device = apple-aic1-timer
+/sys/class/udc/dummy_udc.0/state = configured
+/sys/class/net/eth0/operstate = down
+/sys/class/net/lo/operstate = unknown
+/sys/class/net/usb0/operstate = down
+/sys/class/net/usb1/operstate = down
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq = 850000
+/sys/class/net/eth0/device/driver -> /sys/bus/platform/drivers/s5l-fe
+/sys/class/net/usb0/device/driver -> /sys/bus/gadget/drivers/g_cdc
+/sys/class/net/usb1/device/driver -> /sys/bus/usb/drivers/cdc_ether
+/sys/class/udc/dummy_udc.0/device/driver -> /sys/bus/platform/drivers/dummy_udc
+            CPU0       
+  16:          1  APPLE-AIC1   21 Edge      uart-pl011
+ Err:          0
+APROVADO_IDENTIDADE
+a1469-ram# ls /dev/tty[A-Z]*; ls /sys/class/net; cat /proc/sys/kernel/tainted &&
+ printf 'APROVADO_%s\n' INVENTARIO || printf 'FALHA_%s\n' COMANDO
+/dev/ttyACM0  /dev/ttyAMA0  /dev/ttyGS0
+eth0  lo    usb0  usb1
+262144
+APROVADO_INVENTARIO
+a1469-ram# test "$(cat /proc/sys/kernel/tainted)" = 262144 && printf 'APROVADO_%
+s\n' TAINT || printf 'FALHA_%s\n' COMANDO
+APROVADO_TAINT
+a1469-ram# test "$(cat /sys/devices/system/clocksource/clocksource0/current_cloc
+ksource)" = apple-aic1-time && test "$(cat /sys/devices/system/clockevents/clock
+event0/current_device)" = apple-aic1-timer && printf 'APROVADO_%s\n' RELOGIOS ||
+ printf 'FALHA_%s\n' COMANDO
+APROVADO_RELOGIOS
+a1469-ram# cd /sys/devices/system/cpu/cpu0/cpufreq && echo userspace > scaling_g
+overnor && printf 'APROVADO_%s\n' GOVERNADOR || printf 'FALHA_%s\n' COMANDO
+APROVADO_GOVERNADOR
+a1469-ram# echo 212500 > scaling_setspeed && cat scaling_cur_freq && test "$(cat
+ scaling_cur_freq)" = 212500 && printf 'APROVADO_%s\n' PMGR_212500 || printf 'FA
+LHA_%s\n' COMANDO
+212500
+APROVADO_PMGR_212500
+a1469-ram# echo 425000 > scaling_setspeed && cat scaling_cur_freq && test "$(cat
+ scaling_cur_freq)" = 425000 && printf 'APROVADO_%s\n' PMGR_425000 || printf 'FA
+LHA_%s\n' COMANDO
+425000
+APROVADO_PMGR_425000
+a1469-ram# echo 850000 > scaling_setspeed && cat scaling_cur_freq && test "$(cat
+ scaling_cur_freq)" = 850000 && printf 'APROVADO_%s\n' PMGR_850000 || printf 'FA
+LHA_%s\n' COMANDO
+850000
+APROVADO_PMGR_850000
+a1469-ram# echo ondemand > scaling_governor && cd /root && printf 'APROVADO_%s\n
+' RESTAURA_PMGR || printf 'FALHA_%s\n' COMANDO
+APROVADO_RESTAURA_PMGR
+a1469-ram# teste-enlace && printf 'APROVADO_%s\n' USB || printf 'FALHA_%s\n' COM
+ANDO
+VIRTUAL_OK dummy_hcd dummy_udc usb0 usb1 ttyGS0 ttyACM0
+ACM_OK bytes_por_sentido=17996 transferencias_por_sentido=44
+ECM_OK UDP_por_sentido=88 bytes_por_sentido=35992 rx=89 tx=89 netns=2
+APROVADO_USB
+a1469-ram# test -e /sys/class/net/eth0 && ip link set dev eth0 up && printf 'APR
+OVADO_%s\n' MAC_UP || printf 'FALHA_%s\n' COMANDO
+APROVADO_MAC_UP
+a1469-ram# [    2.534694] s5l-fe 3b000000.ethernet eth0: Link is Up - 100Mbps/Full - flow control off
+for n in 1 2 3 4 5 6; do grep -qx 1 /sys/class/net/eth0/carrier && br
+eak; sleep 1; done; for item in carrier speed duplex; do echo "$item"; cat /sys/
+class/net/eth0/$item; done; grep -qx 1 /sys/class/net/eth0/carrier && grep -qx 1
+00 /sys/class/net/eth0/speed && grep -qx full /sys/class/net/eth0/duplex && prin
+tf 'APROVADO_%s\n' LINK_100_FULL || printf 'FALHA_%s\n' COMANDO
+carrier
+1
+speed
+100
+duplex
+full
+APROVADO_LINK_100_FULL
+a1469-ram# teste-mac && printf 'APROVADO_%s\n' FE_LOOPBACK || printf 'FALHA_%s\n
+' COMANDO
+FE_RESUMO tx=512 rx=512 bytes_tx=309280 bytes_rx=309280 previsto=309280
+FE_OK quadros=512 voltas=4 tamanhos=16 bytes_sem_fcs=309280
+APROVADO_FE_LOOPBACK
+a1469-ram# cat /proc/net/dev && cat /proc/interrupts && printf 'APROVADO_%s\n' C
+ONTADORES || printf 'FALHA_%s\n' COMANDO
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+  eth0:  309280     512    0    0    0     0          0         0   309280     512    0    0    0     0       0          0
+  usb0:   38484      89    0    0    0     0          0         0    39730      89    0    0    0     0       0          0
+  usb1:   38484      89    0    0    0     0          0         0    39730      89    0    0    0     0       0          0
+            CPU0       
+  16:         16  APPLE-AIC1   21 Edge      uart-pl011
+  17:        512  APPLE-AIC1   27 Edge      eth0
+ Err:          0
+APROVADO_CONTADORES
+a1469-ram# ip link set dev eth0 down && ip link set dev eth0 up && sleep 2 && gr
+ep -qx 1 /sys/class/net/eth0/carrier && printf 'APROVADO_%s\n' MAC_REABERTO || p
+rintf 'FALHA_%s\n' COMANDO
+[    3.240408] s5l-fe 3b000000.ethernet eth0: Link is Down
+[    3.250009] s5l-fe 3b000000.ethernet eth0: Link is Up - 100Mbps/Full - flow control off
+APROVADO_MAC_REABERTO
+a1469-ram# teste-mac && printf 'APROVADO_%s\n' FE_SEGUNDA_PASSAGEM || printf 'FA
+LHA_%s\n' COMANDO
+FE_RESUMO tx=512 rx=512 bytes_tx=309280 bytes_rx=309280 previsto=309280
+FE_OK quadros=512 voltas=4 tamanhos=16 bytes_sem_fcs=309280
+APROVADO_FE_SEGUNDA_PASSAGEM
+a1469-ram# ip link set dev eth0 down && printf 'APROVADO_%s\n' MAC_DOWN || print
+f 'FALHA_%s\n' COMANDO
+APROVADO_MAC_DOWN
+a1469-ram# [    5.530430] s5l-fe 3b000000.ethernet eth0: Link is Down
+cat /proc/uptime; sleep 2; cat /proc/uptime && printf 'APROVADO_%s\n'
+ TEMPO || printf 'FALHA_%s\n' COMANDO
+5.53 3.28
+7.54 5.28
+APROVADO_TEMPO
+a1469-ram# test ! -e /dev/mtd0 && test ! -e /dev/nand0 && printf 'APROVADO_%s\n'
+ SEM_NAND || printf 'FALHA_%s\n' COMANDO
+APROVADO_SEM_NAND
+a1469-ram# test "$(cat /proc/sys/kernel/tainted)" = 262144 && printf 'APROVADO_%
+s\n' TAINT_FINAL || printf 'FALHA_%s\n' COMANDO
+APROVADO_TAINT_FINAL
+a1469-ram# reboot -f
+[    7.933503] reboot: Restarting system

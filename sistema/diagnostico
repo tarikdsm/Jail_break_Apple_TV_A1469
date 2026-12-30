@@ -1,0 +1,15 @@
+#!/bin/sh
+echo "Placa: $(cat /run/placa)"
+uname -a
+head -n 12 /proc/cpuinfo
+free -m
+ip -4 addr show
+for x in /sys/class/thermal/thermal_zone*/temp; do
+    [ ! -r "$x" ] || printf '%s = %s m°C\n' "$x" "$(cat "$x")"
+done
+if [ -e /dev/mtd0 ] || [ -e /dev/nand0 ]; then
+    echo 'ERRO: armazenamento inesperado'
+    exit 1
+fi
+echo 'Sem dispositivo NAND exposto'
+cat /proc/mounts

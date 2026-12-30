@@ -1,0 +1,51 @@
+test_boot_exige_confirmacao (__main__.Unitarios.test_boot_exige_confirmacao) ... ok
+test_exec_e_retorno (__main__.Unitarios.test_exec_e_retorno) ... ok
+test_limite_de_escrita (__main__.Unitarios.test_limite_de_escrita) ... ok
+test_memc_layout (__main__.Unitarios.test_memc_layout) ... ok
+test_payload_s5l8947x (__main__.Unitarios.test_payload_s5l8947x) ... ok
+test_sonda_compilada (__main__.Unitarios.test_sonda_compilada) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.060s
+
+OK
+In file included from fase3/scripts/a1469-loader.c:11:
+.trabalho/fase3/fontes/checkm8_bootkit/src/libbootkit/config.h: In function ‘get_config’:
+.trabalho/fase3/fontes/checkm8_bootkit/src/libbootkit/config.h:233:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ [-Wsign-compare]
+  233 |     for (int i = 0; i < sizeof(rom_configs) / sizeof(rom_config_t); i++) {
+      |                       ^
+fase3/scripts/a1469-loader.c: In function ‘write_block’:
+fase3/scripts/a1469-loader.c:74:21: warning: multi-character character constant [-Wmultichar]
+   74 |     header->magic = USB_COMMAND_MEM_MAGIC;
+      |                     ^~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:75:22: warning: multi-character character constant [-Wmultichar]
+   75 |     header->magic2 = USB_COMMAND_MEM_MAGIC;
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c: In function ‘read_block’:
+fase3/scripts/a1469-loader.c:92:21: warning: multi-character character constant [-Wmultichar]
+   92 |     command.magic = USB_COMMAND_MEM_MAGIC;
+      |                     ^~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:93:22: warning: multi-character character constant [-Wmultichar]
+   93 |     command.magic2 = USB_COMMAND_MEM_MAGIC;
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:109:24: warning: multi-character character constant [-Wmultichar]
+  109 |     if (done->magic != USB_COMMAND_DONE_MAGIC || done->magic2 != USB_COMMAND_DONE_MAGIC) {
+      |                        ^~~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:109:66: warning: multi-character character constant [-Wmultichar]
+  109 |     if (done->magic != USB_COMMAND_DONE_MAGIC || done->magic2 != USB_COMMAND_DONE_MAGIC) {
+      |                                                                  ^~~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c: In function ‘execute_return’:
+fase3/scripts/a1469-loader.c:135:28: warning: multi-character character constant [-Wmultichar]
+  135 |     command.header.magic = USB_COMMAND_EXEC_MAGIC;
+      |                            ^~~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:136:29: warning: multi-character character constant [-Wmultichar]
+  136 |     command.header.magic2 = USB_COMMAND_EXEC_MAGIC;
+      |                             ^~~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:144:27: warning: multi-character character constant [-Wmultichar]
+  144 |     if (response.magic != USB_COMMAND_DONE_MAGIC || response.magic2 != USB_COMMAND_DONE_MAGIC)
+      |                           ^~~~~~~~~~~~~~~~~~~~~~
+fase3/scripts/a1469-loader.c:144:72: warning: multi-character character constant [-Wmultichar]
+  144 |     if (response.magic != USB_COMMAND_DONE_MAGIC || response.magic2 != USB_COMMAND_DONE_MAGIC)
+      |                                                                        ^~~~~~~~~~~~~~~~~~~~~~
+215 arquivos; 10749983 bytes; 9cc79b0f7757d62fd991fcd2cd4f7f32167b7d00e458179d527d9afba7dfe47c
+fase3/saida/AppleTV-A1469-fase3-macos.zip

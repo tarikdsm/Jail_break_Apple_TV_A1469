@@ -1,0 +1,28 @@
+Linux a1469-ram 7.3.11-a1469-ram #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+uid=0(root) gid=0(root) groups=0(root)
+V2P-CA9
+18
+              total        used        free      shared  buff/cache   available
+Mem:            499           7         486           5           5         482
+Swap:             0           0           0
+rootfs / rootfs rw,size=219432k,nr_inodes=54858 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=219432k,nr_inodes=54858,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+devpts /dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=000 0 0
+tmpfs /run tmpfs rw,nosuid,nodev,relatime,size=16384k,mode=755 0 0
+tmpfs /tmp tmpfs rw,nosuid,nodev,relatime,size=65536k 0 0
+   60 root     /bin/sh -i
+   63 root     /bin/sh -i
+   66 root     /bin/sh -i
+   74 root     /bin/sh -i
+   78 root     /bin/sh -i
+BusyBox v1.36.1 (Ubuntu 1:1.36.1-6ubuntu3.1) multi-call binary.
+
+Usage: setsid [-c] PROG ARGS
+
+Run PROG in a new session. PROG will have no controlling terminal
+and will not be affected by keyboard signals (^C etc).
+
+	-c	Set controlling terminal to stdin
+Connection to 127.0.0.1 closed by remote host.

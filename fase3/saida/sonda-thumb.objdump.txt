@@ -1,0 +1,11 @@
+
+/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase3/sonda/sonda.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+   0:	f249 0103 	movw	r1, #36867	@ 0x9003
+   4:	f2ca 1146 	movt	r1, #41286	@ 0xa146
+   8:	ea80 0001 	eor.w	r0, r0, r1
+   c:	4770      	bx	lr

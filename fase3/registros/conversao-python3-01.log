@@ -1,0 +1,1079 @@
+WARNING: --write-unchanged-files/-W implies -w.
+RefactoringTool: Skipping optional fixer: buffer
+RefactoringTool: Skipping optional fixer: idioms
+RefactoringTool: Skipping optional fixer: set_literal
+RefactoringTool: Skipping optional fixer: ws_comma
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/SHAtter.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/alloc8.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/checkm8.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/device_platform.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/dfu.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/dfuexec.py
+--- .trabalho/fase3/ipwndfu-py3/SHAtter.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/SHAtter.py	(refactored)
+@@ -14,22 +14,22 @@
+     return header + tags + shellcode
+ 
+ def exploit():
+-    print '*** based on SHAtter exploit (segment overflow) by posixninja and pod2g ***'
++    print('*** based on SHAtter exploit (segment overflow) by posixninja and pod2g ***')
+ 
+     device = dfu.acquire_device()
+-    print 'Found:', device.serial_number
++    print('Found:', device.serial_number)
+ 
+     if 'PWND:[' in device.serial_number:
+-        print 'Device is already in pwned DFU Mode. Not executing exploit.'
++        print('Device is already in pwned DFU Mode. Not executing exploit.')
+         return
+ 
+     if 'CPID:8930' not in device.serial_number:
+-        print 'ERROR: Not a compatible device. This exploit is for S5L8930 devices only. Exiting.'
++        print('ERROR: Not a compatible device. This exploit is for S5L8930 devices only. Exiting.')
+         sys.exit(1)
+ 
+     if 'SRTG:[iBoot-574.4]' not in device.serial_number:
+-        print 'ERROR: CPID is compatible, but serial number string does not match.'
+-        print 'Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.'
++        print('ERROR: CPID is compatible, but serial number string does not match.')
++        print('Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.')
+         sys.exit(1)
+ 
+     dfu.reset_counters(device)
+@@ -69,7 +69,7 @@
+     dfu.release_device(device)
+ 
+     if failed:
+-        print 'ERROR: Exploit failed. Device did not enter pwned DFU Mode.'
++        print('ERROR: Exploit failed. Device did not enter pwned DFU Mode.')
+         sys.exit(1)
+ 
+-    print 'Device is now in pwned DFU Mode.'
++    print('Device is now in pwned DFU Mode.')
+--- .trabalho/fase3/ipwndfu-py3/alloc8.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/alloc8.py	(refactored)
+@@ -68,7 +68,7 @@
+ 	    constants = alloc8_constants_359_3_2
+ 	    exceptions = [0x5628, 0x5638]
+ 	else:
+-	    print 'ERROR: SecureROM version %s is not supported by alloc8.' % version
++	    print('ERROR: SecureROM version %s is not supported by alloc8.' % version)
+ 	    sys.exit(1)
+ 
+ 	for c in nor.parts[1]:
+--- .trabalho/fase3/ipwndfu-py3/checkm8.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/checkm8.py	(refactored)
+@@ -26,7 +26,7 @@
+ 
+ def libusb1_async_ctrl_transfer(device, bmRequestType, bRequest, wValue, wIndex, data, timeout):
+   if usb.backend.libusb1._lib is not device._ctx.backend.lib:
+-    print 'ERROR: This exploit requires libusb1 backend, but another backend is being used. Exiting.'
++    print('ERROR: This exploit requires libusb1 backend, but another backend is being used. Exiting.')
+     sys.exit(1)
+ 
+   global request, transfer_ptr, never_free_device
+@@ -100,7 +100,7 @@
+     fmt = '<%sQ'
+     size = 8
+   else:
+-    print 'ERROR: Shellcode name "%s" does not end with known architecture. Exiting.' % name
++    print('ERROR: Shellcode name "%s" does not end with known architecture. Exiting.' % name)
+     sys.exit(1)
+ 
+   with open('bin/%s.bin' % name, 'rb') as f:
+@@ -454,20 +454,20 @@
+       return payload(config.cpid), config
+   for config in all_exploit_configs():
+     if 'CPID:%s' % config.cpid in serial_number:
+-      print 'ERROR: CPID is compatible, but serial number string does not match.'
+-      print 'Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.'
++      print('ERROR: CPID is compatible, but serial number string does not match.')
++      print('Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.')
+       sys.exit(1)
+-  print 'ERROR: This is not a compatible device. Exiting.'
++  print('ERROR: This is not a compatible device. Exiting.')
+   sys.exit(1)
+ 
+ def exploit():
+-  print '*** checkm8 exploit by axi0mX ***'
++  print('*** checkm8 exploit by axi0mX ***')
+ 
+   device = dfu.acquire_device()
+   start = time.time()
+-  print 'Found:', device.serial_number
++  print('Found:', device.serial_number)
+   if 'PWND:[' in device.serial_number:
+-    print 'Device is already in pwned DFU Mode. Not executing exploit.'
++    print('Device is already in pwned DFU Mode. Not executing exploit.')
+     return
+   payload, config = exploit_config(device.serial_number)
+ 
+@@ -508,8 +508,8 @@
+ 
+   device = dfu.acquire_device()
+   if 'PWND:[checkm8]' not in device.serial_number:
+-    print 'ERROR: Exploit failed. Device did not enter pwned DFU Mode.'
++    print('ERROR: Exploit failed. Device did not enter pwned DFU Mode.')
+     sys.exit(1)
+-  print 'Device is now in pwned DFU Mode.'
+-  print '(%0.2f seconds)' % (time.time() - start)
++  print('Device is now in pwned DFU Mode.')
++  print('(%0.2f seconds)' % (time.time() - start))
+   dfu.release_device(device)
+--- .trabalho/fase3/ipwndfu-py3/dfu.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/dfu.py	(refactored)
+@@ -19,7 +19,7 @@
+           return device
+       time.sleep(0.001)
+   if fatal:
+-      print 'ERROR: No Apple device in DFU Mode 0x1227 detected after %0.2f second timeout. Exiting.' % timeout
++      print('ERROR: No Apple device in DFU Mode 0x1227 detected after %0.2f second timeout. Exiting.' % timeout)
+       sys.exit(1)
+   return None
+ 
+--- .trabalho/fase3/ipwndfu-py3/dfuexec.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/dfuexec.py	(refactored)
+@@ -102,11 +102,11 @@
+         dfu.release_device(device)
+ 
+         if 'PWND:[' not in self.identifier:
+-            print 'ERROR: Device is not in pwned DFU Mode. Use -p flag to exploit device and then try again.'
++            print('ERROR: Device is not in pwned DFU Mode. Use -p flag to exploit device and then try again.')
+             sys.exit(1)
+ 
+         if 'CPID:8720' in self.identifier:
+-            print 'ERROR: This feature is not supported on iPod Touch (2nd generation).'
++            print('ERROR: This feature is not supported on iPod Touch (2nd generation).')
+             sys.exit(1)
+ 
+         self.config = None
+@@ -115,7 +115,7 @@
+                 self.config = config
+                 break
+         if self.config is None:
+-            print 'ERROR: Device seems to be in pwned DFU Mode, but a matching configuration was not found.'
++            print('ERROR: Device seems to be in pwned DFU Mode, but a matching configuration was not found.')
+             sys.exit(1)
+ 
+     def ecid_string(self):
+@@ -123,7 +123,7 @@
+         for token in tokens:
+             if token.startswith('ECID:'):
+                 return token[5:]
+-        print 'ERROR: ECID is missing from USB serial number string.'
++        print('ERROR: ECID is missing from USB serial number string.')
+         sys.exit(1)
+ 
+     def execute(self, cmd, receiveLength):
+@@ -152,13 +152,13 @@
+     def securerom_dump(self):
+         securerom = self.read_memory(self.config.rom_address, self.config.rom_size)
+         if hashlib.sha256(securerom).hexdigest() != self.config.rom_sha256:
+-            print 'ERROR: SecureROM was dumped, but the SHA256 hash does not match. Exiting.'
++            print('ERROR: SecureROM was dumped, but the SHA256 hash does not match. Exiting.')
+             sys.exit(1)
+         return securerom
+ 
+     def aes(self, data, action, key):
+         if len(data) % AES_BLOCK_SIZE != 0:
+-            print 'ERROR: Length of data for AES encryption/decryption must be a multiple of %s.' % AES_BLOCK_SIZE
++            print('ERROR: Length of data for AES encryption/decryption must be a multiple of %s.' % AES_BLOCK_SIZE)
+             sys.exit(1)
+ 
+         cmd = struct.pack('<8I', self.config.aes_crypto_cmd, action, self.config.load_address + 36, self.config.load_address + 0x8, len(data), key, 0, 0)
+@@ -167,7 +167,7 @@
+ 
+     def aes_hex(self, hexdata, action, key):
+         if len(hexdata) % 32 != 0:
+-            print 'ERROR: Length of hex data for AES encryption/decryption must be a multiple of %s.' % (2 * AES_BLOCK_SIZE)
++            print('ERROR: Length of hex data for AES encryption/decryption must be a multiple of %s.' % (2 * AES_BLOCK_SIZE))
+             sys.exit(1)
+ 
+         return binascii.hexlify(self.aes(binascii.unhexlify(hexdata), action, key))
+@@ -183,20 +183,20 @@
+     def nor_dump(self, saveBackup):
+         (bdev, empty) = self.execute(struct.pack('<2I5s', self.config.get_block_device, self.config.load_address + 12, 'nor0\x00'), 0)RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/image3.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/image3_24Kpwn.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/limera1n.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/nor.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/recovery.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/steaks4uce.py
+
+         if bdev == 0:
+-            print 'ERROR: Unable to dump NOR. Pointer to nor0 block device was NULL.'
++            print('ERROR: Unable to dump NOR. Pointer to nor0 block device was NULL.')
+             sys.exit(1)
+ 
+         data = self.read_memory(bdev + 28, 4)
+         (read,) = struct.unpack('<I', data)
+         if read == 0:
+-            print 'ERROR: Unable to dump NOR. Function pointer for reading was NULL.'
++            print('ERROR: Unable to dump NOR. Function pointer for reading was NULL.')
+             sys.exit(1)
+ 
+         NOR_PART_SIZE = 0x20000
+         NOR_PARTS = 8
+         nor = str()
+         for i in range(NOR_PARTS):
+-            print 'Dumping NOR, part %s/%s.' % (i+1, NOR_PARTS)
++            print('Dumping NOR, part %s/%s.' % (i+1, NOR_PARTS))
+             (retval, received) = self.execute(struct.pack('<6I', read, bdev, self.config.load_address + 8, i * NOR_PART_SIZE, 0, NOR_PART_SIZE), NOR_PART_SIZE)
+             nor += received
+ 
+@@ -206,14 +206,14 @@
+             f = open(filename, 'wb')
+             f.write(nor)
+             f.close()
+-            print 'NOR backed up to file: %s' % filename
++            print('NOR backed up to file: %s' % filename)
+ 
+         return nor
+ 
+     def boot_ibss(self):
+-        print 'Sending iBSS.'
++        print('Sending iBSS.')
+         if self.config.cpid != '8920':
+-            print 'ERROR: Boot iBSS is currently only supported on iPhone 3GS.'
++            print('ERROR: Boot iBSS is currently only supported on iPhone 3GS.')
+             sys.exit(1)
+ 
+         help1 = 'Download iPhone2,1_4.3.5_8L1_Restore.ipsw and use the following command to extract iBSS:'
+@@ -223,19 +223,19 @@
+             data = f.read()
+             f.close()
+         except:
+-            print 'ERROR: n88ap-iBSS-4.3.5.img3 is missing.'
+-            print help1
+-            print help2
++            print('ERROR: n88ap-iBSS-4.3.5.img3 is missing.')
++            print(help1)
++            print(help2)
+             sys.exit(1)
+         if len(data) == 0:
+-            print 'ERROR: n88ap-iBSS-4.3.5.img3 exists, but is empty (size: 0 bytes).'
+-            print help1
+-            print help2
++            print('ERROR: n88ap-iBSS-4.3.5.img3 exists, but is empty (size: 0 bytes).')
++            print(help1)
++            print(help2)
+             sys.exit(1)
+         if hashlib.sha256(data).hexdigest() != 'b47816105ce97ef02637ec113acdefcdee32336a11e04eda0a6f4fc5e6617e61':
+-            print 'ERROR: n88ap-iBSS-4.3.5.img3 exists, but is from the wrong IPSW or corrupted.'
+-            print help1
+-            print help2
++            print('ERROR: n88ap-iBSS-4.3.5.img3 exists, but is from the wrong IPSW or corrupted.')
++            print(help1)
++            print(help2)
+             sys.exit(1)
+ 
+         iBSS = image3.Image3(data)
+@@ -262,13 +262,13 @@
+ 
+         time.sleep(0.5)
+ 
+-        print 'Waiting for iBSS to enter Recovery Mode.'
++        print('Waiting for iBSS to enter Recovery Mode.')
+         device = recovery.acquire_device()
+         recovery.release_device(device)
+ 
+     def flash_nor(self, nor):
+         self.boot_ibss()
+-        print 'Sending iBSS payload to flash NOR.'
++        print('Sending iBSS payload to flash NOR.')
+         MAX_SHELLCODE_LENGTH = 128
+         payload = open('bin/ibss-flash-nor-shellcode.bin', 'rb').read()
+         assert len(payload) <= MAX_SHELLCODE_LENGTH
+@@ -278,14 +278,14 @@
+         assert 'CPID:8920' in device.serial_number
+         recovery.send_data(device, payload)
+         try:
+-            print 'Sending run command.'
++            print('Sending run command.')
+             recovery.send_command(device, 'run')
+         except usb.core.USBError:
+             # OK
+             pass
+             #print 'Caught USBError; should still work.'
+         recovery.release_device(device)
+-        print 'If screen is not red, NOR was flashed successfully and device will reboot.'
++        print('If screen is not red, NOR was flashed successfully and device will reboot.')
+ 
+     def decrypt_keybag(self, keybag):
+         KEYBAG_LENGTH = 48
+--- .trabalho/fase3/ipwndfu-py3/image3_24Kpwn.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/image3_24Kpwn.py	(refactored)
+@@ -40,7 +40,7 @@
+ 
+         # Try to find the correct value for the first dword.
+         found = False
+-        for pos in xrange(shellcode_address - 0x84000000, len(img3)):
++        for pos in range(shellcode_address - 0x84000000, len(img3)):
+             obj = image3.Image3(img3[:64] + img3[pos:pos + 4] + img3[68:])
+             if obj.getDecryptedPayload()[:4] == '\x0e\x00\x00\xea':
+                 found = True
+--- .trabalho/fase3/ipwndfu-py3/limera1n.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/limera1n.py	(refactored)
+@@ -142,7 +142,7 @@
+ 
+ def limera1n_libusb1_async_ctrl_transfer(device, bmRequestType, bRequest, wValue, wIndex, data, timeout):
+     if usb.backend.libusb1._lib is not device._ctx.backend.lib:
+-        print 'ERROR: This exploit requires libusb1 backend, but another backend is being used. Exiting.'
++        print('ERROR: This exploit requires libusb1 backend, but another backend is being used. Exiting.')
+         sys.exit(1)
+ 
+     request = array.array('B', struct.pack('<BBHHH', bmRequestType, bRequest, wValue, wIndex, len(data)) + data)
+@@ -171,13 +171,13 @@
+     return heap_block * 16 + shellcode[:placeholders_offset] + struct.pack('<%sI' % len(constants), *constants)
+ 
+ def exploit():
+-    print '*** based on limera1n exploit (heap overflow) by geohot ***'
++    print('*** based on limera1n exploit (heap overflow) by geohot ***')
+ 
+     device = dfu.acquire_device()
+-    print 'Found:', device.serial_number
++    print('Found:', device.serial_number)
+ 
+     if 'PWND:[' in device.serial_number:
+-        print 'Device is already in pwned DFU Mode. Not executing exploit.'
++        print('Device is already in pwned DFU Mode. Not executing exploit.')
+         return
+     
+     chosenConfig = None
+@@ -188,10 +188,10 @@
+     if chosenConfig is None:
+         for config in configs:
+             if 'CPID:%s' % config.cpid in device.serial_number:
+-                print 'ERROR: CPID is compatible, but serial number string does not match.'
+-                print 'Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.'
++                print('ERROR: CPID is compatible, but serial number string does not match.')
++                print('Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.')
+                 sys.exit(1)
+-        print 'ERROR: Not a compatible device. This exploit is for S5L8920/S5L8922/S5L8930 devices only. Exiting.'
++        print('ERROR: Not a compatible device. This exploit is for S5L8920/S5L8922/S5L8930 devices only. Exiting.')
+         sys.exit(1)
+     
+     dfu.send_data(device, generate_payload(chosenConfig.constants, chosenConfig.exploit_lr))
+@@ -202,7 +202,7 @@
+ 
+     try:
+         device.ctrl_transfer(0x21, 2, 0, 0, 0, 10)
+-        print 'ERROR: This request succeeded, but it should have raised an exception. Exiting.'
++        print('ERROR: This request succeeded, but it should have raised an exception. Exiting.')
+         sys.exit(1)
+     except usb.core.USBError:
+         # OK: This request should have raised USBError.
+@@ -222,7 +222,7 @@
+     dfu.release_device(device)
+ 
+     if failed:
+-        print 'ERROR: Exploit failed. Device did not enter pwned DFU Mode.'
+-        sys.exit(1)
+-
+-    print 'Device is now in pwned DFU Mode.'
++        print('ERROR: Exploit failed. Device did not enter pwned DFU Mode.')
++        sys.exit(1)
++
++    print('Device is now in pwned DFU Mode.')
+--- .trabalho/fase3/ipwndfu-py3/recovery.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/recovery.py	(refactored)
+@@ -16,7 +16,7 @@
+             return device
+         sys.stdout.flush()
+         time.sleep(0.1)
+-    print 'ERROR: No Apple device in Recovery Mode 0x1281 detected. Exiting.'
++    print('ERROR: No Apple device in Recovery Mode 0x1281 detected. Exiting.')
+     sys.exit(1)
+ 
+ def release_device(device):
+--- .trabalho/fase3/ipwndfu-py3/steaks4uce.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/steaks4uce.py	(refactored)
+@@ -110,17 +110,17 @@
+   return shellcode[:placeholders_offset] + struct.pack('<%sI' % len(constants), *constants)RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/usbexec.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/utilities.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/libusbfinder/__init__.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/__init__.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/usb/_debug.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/usb/_interop.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/_lookup.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/_objfinalizer.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/control.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/usb/core.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/legacy.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/libloader.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/usb/util.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/backend/__init__.py
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/usb/backend/libusb0.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/backend/libusb1.py
+RefactoringTool: No changes to .trabalho/fase3/ipwndfu-py3/usb/backend/openusb.py
+RefactoringTool: Files that were modified:
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/SHAtter.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/alloc8.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/checkm8.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/device_platform.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/dfu.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/dfuexec.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/image3.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/image3_24Kpwn.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/limera1n.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/nor.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/recovery.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/steaks4uce.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usbexec.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/utilities.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/libusbfinder/__init__.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/__init__.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/_debug.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/_interop.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/_lookup.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/_objfinalizer.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/control.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/core.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/legacy.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/libloader.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/util.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/backend/__init__.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/backend/libusb0.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/backend/libusb1.py
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/usb/backend/openusb.py
+
+ 
+ def exploit():
+-  print '*** based on steaks4uce exploit (heap overflow) by pod2g ***'
++  print('*** based on steaks4uce exploit (heap overflow) by pod2g ***')
+ 
+   device = dfu.acquire_device()
+-  print 'Found:', device.serial_number
++  print('Found:', device.serial_number)
+ 
+   if 'PWND:[' in device.serial_number:
+-    print 'Device is already in pwned DFU Mode. Not executing exploit.'
++    print('Device is already in pwned DFU Mode. Not executing exploit.')
+     return
+ 
+   if 'CPID:8720' not in device.serial_number:
+-    print 'ERROR: Not a compatible device. This exploit is for S5L8720 devices only. Exiting.'
++    print('ERROR: Not a compatible device. This exploit is for S5L8720 devices only. Exiting.')
+     sys.exit(1)
+ 
+   chosenConfig = None
+@@ -130,8 +130,8 @@
+       break
+ 
+   if chosenConfig is None:
+-    print 'ERROR: CPID is compatible, but serial number string does not match.'
+-    print 'Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.'
++    print('ERROR: CPID is compatible, but serial number string does not match.')
++    print('Make sure device is in SecureROM DFU Mode and not LLB/iBSS DFU Mode. Exiting.')
+     sys.exit(1)
+ 
+   dfu.reset_counters(device)
+@@ -151,7 +151,7 @@
+   dfu.release_device(device)
+ 
+   if failed:
+-    print 'ERROR: Exploit failed. Device did not enter pwned DFU Mode.'
++    print('ERROR: Exploit failed. Device did not enter pwned DFU Mode.')
+     sys.exit(1)
+ 
+-  print 'Device is now in pwned DFU Mode.'
++  print('Device is now in pwned DFU Mode.')
+--- .trabalho/fase3/ipwndfu-py3/usbexec.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/usbexec.py	(refactored)
+@@ -113,12 +113,12 @@
+   def execute(self, response_length, *args):
+     cmd = str()
+     for i in range(len(args)):
+-      if isinstance(args[i], (int, long)):
++      if isinstance(args[i], int):
+         cmd += struct.pack('<%s' % self.cmd_arg_type(), args[i])
+-      elif isinstance(args[i], basestring) and i == len(args) - 1:
++      elif isinstance(args[i], str) and i == len(args) - 1:
+         cmd += args[i]
+       else:
+-        print 'ERROR: usbexec.execute: invalid argument at position %s' % i
++        print('ERROR: usbexec.execute: invalid argument at position %s' % i)
+         sys.exit(1)
+       if i == 0 and self.platform.arch != 'arm64':
+         cmd += '\0' * 4
+@@ -140,8 +140,8 @@
+         self.platform = dp
+         break
+     if self.platform is None:
+-      print self.serial_number
+-      print 'ERROR: No matching usbexec.platform found for this device.'
++      print(self.serial_number)
++      print('ERROR: No matching usbexec.platform found for this device.')
+       sys.exit(1)
+ 
+     info = self.read_memory(self.image_base() + 0x200, 0x100)
+@@ -150,6 +150,6 @@
+         self.config = config
+         break
+     if self.config is None:
+-      print info
+-      print 'ERROR: No matching usbexec.config found for this image.'
++      print(info)
++      print('ERROR: No matching usbexec.config found for this image.')
+       sys.exit(1)
+--- .trabalho/fase3/ipwndfu-py3/utilities.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/utilities.py	(refactored)
+@@ -11,7 +11,7 @@
+   elif len(key) == 64:
+     aes = 256
+   else:
+-    print 'ERROR: Bad AES key given to aes_decrypt. Exiting.'
++    print('ERROR: Bad AES key given to aes_decrypt. Exiting.')
+     sys.exit(1)
+ 
+   p = subprocess.Popen(['openssl', 'enc', '-aes-%s-cbc' % aes, '-d', '-nopad', '-iv', iv, '-K', key],
+@@ -21,7 +21,7 @@
+   (stdout, stderr) = p.communicate(input=data)
+ 
+   if p.returncode != 0 or len(stderr) > 0:
+-    print 'ERROR: openssl failed: %s' % stderr
++    print('ERROR: openssl failed: %s' % stderr)
+     sys.exit(1)
+ 
+   return stdout
+@@ -31,7 +31,7 @@
+   (stdout, stderr) = p.communicate(input=data)
+ 
+   if p.returncode != 0 or len(stderr) > 0:
+-    print 'ERROR: xxd failed: %s' % stderr
++    print('ERROR: xxd failed: %s' % stderr)
+     sys.exit(1)
+ 
+   return stdout
+--- .trabalho/fase3/ipwndfu-py3/libusbfinder/__init__.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/libusbfinder/__init__.py	(refactored)
+@@ -1,4 +1,4 @@
+-import hashlib, os, platform, cStringIO, tarfile
++import hashlib, os, platform, io, tarfile
+ 
+ class VersionConfig:
+     def __init__(self, version, bottle, bottle_sha256, dylib_patches, dylib_sha256):
+@@ -81,7 +81,7 @@
+                 f.close()
+                 if hashlib.sha256(dylib).hexdigest() == config.dylib_sha256:
+                     return path
+-                print 'WARNING: SHA256 hash of existing dylib does not match.'
++                print('WARNING: SHA256 hash of existing dylib does not match.')
+             except IOError:
+                 pass
+ 
+@@ -89,15 +89,15 @@
+             bottle = f.read()
+             f.close()
+             if hashlib.sha256(bottle).hexdigest() != config.bottle_sha256:
+-                print 'ERROR: SHA256 hash of bottle does not match.'
++                print('ERROR: SHA256 hash of bottle does not match.')
+                 sys.exit(1)
+ 
+-            tar = tarfile.open(fileobj=cStringIO.StringIO(bottle))
++            tar = tarfile.open(fileobj=io.StringIO(bottle))
+             for member in tar.getmembers():
+                 if member.name.endswith(DYLIB_NAME):
+                     patched_dylib = apply_patches(tar.extractfile(member.name).read(), config.dylib_patches)
+                     if hashlib.sha256(patched_dylib).hexdigest() != config.dylib_sha256:
+-                        print 'ERROR: SHA256 hash of new dylib does not match.'
++                        print('ERROR: SHA256 hash of new dylib does not match.')
+                         sys.exit(1)
+                     f = open(path, 'wb')
+                     f.write(patched_dylib)
+--- .trabalho/fase3/ipwndfu-py3/usb/_debug.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/usb/_debug.py	(refactored)
+@@ -44,7 +44,7 @@
+                 # TODO: check if 'f' is a method or a free function
+                 fname + '(' + \
+                 ', '.join((str(val) for val in args)) + \
+-                ', '.join((name + '=' + str(val) for name, val in named_args.items())) + ')'
++                ', '.join((name + '=' + str(val) for name, val in list(named_args.items()))) + ')'
+             )
+ 
+ # decorator for methods calls tracing
+--- .trabalho/fase3/ipwndfu-py3/usb/_interop.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/usb/_interop.py	(refactored)
+@@ -65,7 +65,7 @@
+     try:
+         return next(iter)
+     except NameError:
+-        return iter.next()
++        return next(iter)
+ 
+ # functools appeared in 2.5
+ try:
+--- .trabalho/fase3/ipwndfu-py3/usb/core.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/usb/core.py	(refactored)
+@@ -1245,7 +1245,7 @@
+     def device_iter(**kwargs):
+         for dev in backend.enumerate_devices():
+             d = Device(dev, backend)
+-            tests = (val == getattr(d, key) for key, val in kwargs.items())
++            tests = (val == getattr(d, key) for key, val in list(kwargs.items()))
+             if _interop._all(tests) and (custom_match is None or custom_match(d)):
+                 yield d
+ 
+--- .trabalho/fase3/ipwndfu-py3/usb/util.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/usb/util.py	(refactored)
+@@ -179,7 +179,7 @@
+     """
+     def desc_iter(**kwargs):
+         for d in desc:
+-            tests = (val == getattr(d, key) for key, val in kwargs.items())
++            tests = (val == getattr(d, key) for key, val in list(kwargs.items()))
+             if _interop._all(tests) and (custom_match is None or custom_match(d)):
+                 yield d
+ 
+--- .trabalho/fase3/ipwndfu-py3/usb/backend/libusb0.py	(original)
++++ .trabalho/fase3/ipwndfu-py3/usb/backend/libusb0.py	(refactored)
+@@ -444,8 +444,8 @@
+             dev = bus[0].devices
+             while bool(dev):
+                 yield dev[0]
+-                dev = dev[0].next
+-            bus = bus[0].next
++                dev = dev[0].__next__
++            bus = bus[0].__next__
+ 
+     @methodtrace(_logger)
+     def get_device_descriptor(self, dev):
+WARNING: --write-unchanged-files/-W implies -w.
+RefactoringTool: Skipping optional fixer: buffer
+RefactoringTool: Skipping optional fixer: idioms
+RefactoringTool: Skipping optional fixer: set_literal
+RefactoringTool: Skipping optional fixer: ws_comma
+RefactoringTool: Refactored .trabalho/fase3/ipwndfu-py3/ipwndfu
+--- .trabalho/fase3/ipwndfu-py3/ipwndfu	(original)
++++ .trabalho/fase3/ipwndfu-py3/ipwndfu	(refactored)
+@@ -8,34 +8,34 @@
+ from dfuexec import *
+ 
+ def print_help():
+-    print 'USAGE: ipwndfu [options]'
+-    print 'Interact with an iOS device in DFU Mode.\n'
+-    print 'Basic options:'
+-    print '  -p\t\t\t\tUSB exploit for pwned DFU Mode'
+-    print '  -x\t\t\t\tinstall alloc8 exploit to NOR'
+-    print '  -f file\t\t\tsend file to device in DFU Mode'
+-    print 'Advanced options:'
+-    print '  --demote\t\t\tdemote device to enable JTAG'
+-    print '  --boot\t\t\tboot device'
+-    print '  --dump=address,length\t\tdump memory to stdout'
+-    print '  --hexdump=address,length\thexdump memory to stdout'
+-    print '  --dump-rom\t\t\tdump SecureROM'
+-    print '  --dump-nor=file\t\tdump NOR to file'
+-    print '  --flash-nor=file\t\tflash NOR (header and firmware only) from file'
+-    print '  --24kpwn\t\t\tinstall 24Kpwn exploit to NOR'
+-    print '  --remove-24kpwn\t\tremove 24Kpwn exploit from NOR'
+-    print '  --remove-alloc8\t\tremove alloc8 exploit from NOR'
+-    print '  --decrypt-gid=hexdata\t\tAES decrypt with GID key'
+-    print '  --encrypt-gid=hexdata\t\tAES encrypt with GID key'
+-    print '  --decrypt-uid=hexdata\t\tAES decrypt with UID key'
+-    print '  --encrypt-uid=hexdata\t\tAES encrypt with UID key'
++    print('USAGE: ipwndfu [options]')
++    print('Interact with an iOS device in DFU Mode.\n')
++    print('Basic options:')
++    print('  -p\t\t\t\tUSB exploit for pwned DFU Mode')
++    print('  -x\t\t\t\tinstall alloc8 exploit to NOR')
++    print('  -f file\t\t\tsend file to device in DFU Mode')
++    print('Advanced options:')
++    print('  --demote\t\t\tdemote device to enable JTAG')
++    print('  --boot\t\t\tboot device')
++    print('  --dump=address,length\t\tdump memory to stdout')
++    print('  --hexdump=address,length\thexdump memory to stdout')
++    print('  --dump-rom\t\t\tdump SecureROM')
++    print('  --dump-nor=file\t\tdump NOR to file')
++    print('  --flash-nor=file\t\tflash NOR (header and firmware only) from file')
++    print('  --24kpwn\t\t\tinstall 24Kpwn exploit to NOR')
++    print('  --remove-24kpwn\t\tremove 24Kpwn exploit from NOR')
++    print('  --remove-alloc8\t\tremove alloc8 exploit from NOR')
++    print('  --decrypt-gid=hexdata\t\tAES decrypt with GID key')
++    print('  --encrypt-gid=hexdata\t\tAES encrypt with GID key')
++    print('  --decrypt-uid=hexdata\t\tAES decrypt with UID key')
++    print('  --encrypt-uid=hexdata\t\tAES encrypt with UID key')
+ 
+ if __name__ == '__main__':
+     try:
+         advanced = ['demote', 'boot', 'dump=', 'hexdump=', 'dump-rom', 'dump-nor=', 'flash-nor=', '24kpwn', 'remove-24kpwn', 'remove-alloc8', 'decrypt-gid=', 'encrypt-gid=', 'decrypt-uid=', 'encrypt-uid=']
+         opts, args = getopt.getopt(sys.argv[1:], 'pxf:', advanced)
+     except getopt.GetoptError:
+-        print 'ERROR: Invalid arguments provided.'
++        print('ERROR: Invalid arguments provided.')
+         print_help()
+         sys.exit(2)
+ 
+@@ -76,21 +76,21 @@
+             elif 'CPID:8015' in serial_number:
+                 checkm8.exploit()
+             else:
+-                print 'Found:', serial_number
+-                print 'ERROR: This device is not supported.'
++                print('Found:', serial_number)
++                print('ERROR: This device is not supported.')
+                 sys.exit(1)
+ 
+         if opt == '-x':
+             device = PwnedDFUDevice()
+             if device.config.cpid != '8920':
+-                print 'This is not a compatible device. alloc8 exploit is for iPhone 3GS only.'
++                print('This is not a compatible device. alloc8 exploit is for iPhone 3GS only.')
+                 sys.exit(1)
+ 
+             if device.config.version == '359.3':
+-                print 'WARNING: iPhone 3GS (old bootrom) was detected. Use 24Kpwn exploit for faster boots, alloc8 exploit is for testing purposes only.'
+-                raw_input("Press ENTER to continue.")
+-
+-            print 'Installing alloc8 exploit to NOR.'
++                print('WARNING: iPhone 3GS (old bootrom) was detected. Use 24Kpwn exploit for faster boots, alloc8 exploit is for testing purposes only.')
++                input("Press ENTER to continue.")
++
++            print('Installing alloc8 exploit to NOR.')
+ 
+             dump = device.nor_dump(saveBackup=True)
+ 
+@@ -98,13 +98,13 @@
+ 
+             for byte in nor.parts[1]:
+                 if byte != '\x00':
+-                    print 'ERROR: Bytes following IMG2 header in NOR are not zero. alloc8 exploit was likely previously installed. Exiting.'
++                    print('ERROR: Bytes following IMG2 header in NOR are not zero. alloc8 exploit was likely previously installed. Exiting.')
+                     sys.exit(1)
+             if len(nor.images) == 0 or len(nor.images[0]) < 0x24000:
+-                print 'ERROR: 24Kpwn LLB was not found. You must restore a custom 24Kpwn IPSW before using this exploit.'
+-                sys.exit(1)
+-
+-            print 'Preparing modified NOR with alloc8 exploit.'
++                print('ERROR: 24Kpwn LLB was not found. You must restore a custom 24Kpwn IPSW before using this exploit.')
++                sys.exit(1)
++
++            print('Preparing modified NOR with alloc8 exploit.')
+             # Remove 24Kpwn first.
+             nor.images[0] = image3_24Kpwn.remove_exploit(nor.images[0])
+             new_nor = alloc8.exploit(nor, device.config.version)
+@@ -115,7 +115,7 @@
+                 with open(arg, 'rb') as f:
+                     data = f.read()
+             except IOError:
+-                print 'ERROR: Could not read file:', arg
++                print('ERROR: Could not read file:', arg)
+                 sys.exit(1)
+ 
+             device = dfu.acquire_device()
+@@ -132,25 +132,25 @@
+             if 'PWND:[checkm8]' in serial_number:
+                 pwned = usbexec.PwnedUSBDevice()
+                 old_value = pwned.read_memory_uint32(pwned.platform.demotion_reg)
+-                print 'Demotion register: 0x%x' % old_value
++                print('Demotion register: 0x%x' % old_value)
+                 if old_value & 1:
+-                    print 'Attempting to demote device.'
++                    print('Attempting to demote device.')
+                     pwned.write_memory_uint32(pwned.platform.demotion_reg, old_value & 0xFFFFFFFE)
+                     new_value = pwned.read_memory_uint32(pwned.platform.demotion_reg)
+-                    print 'Demotion register: 0x%x' % new_value
++                    print('Demotion register: 0x%x' % new_value)
+                     if old_value != new_value:
+-                        print 'Success!'
++                        print('Success!')
+                     else:
+-                        print 'Failed.'
++                        print('Failed.')
+                 else:
+-                    print 'WARNING: Device is already demoted.'
+-            else:
+-                print 'ERROR: Demotion is only supported on devices pwned with checkm8 exploit.'
++                    print('WARNING: Device is already demoted.')
++            else:
++                print('ERROR: Demotion is only supported on devices pwned with checkm8 exploit.')
+                 sys.exit(1)
+ 
+         if opt == '--dump':
+             if arg.count(',') != 1:
+-                print 'ERROR: You must provide exactly 2 comma separated values: address,length'
++                print('ERROR: You must provide exactly 2 comma separated values: address,length')
+                 sys.exit(1)
+             raw_address, raw_length = arg.split(',')
+             address = int(raw_address, 16) if raw_address.startswith('0x') else int(raw_address, 10)
+@@ -165,11 +165,11 @@
+                 sys.stdout.write(device.read_memory(address, length))
+             else:
+                 device = PwnedDFUDevice()
+-                print device.read_memory(address, length)
++                print(device.read_memory(address, length))
+ 
+         if opt == '--hexdump':
+             if arg.count(',') != 1:
+-                print 'ERROR: You must provide exactly 2 comma separated values: address,length'
++                print('ERROR: You must provide exactly 2 comma separated values: address,length')
+                 sys.exit(1)
+             raw_address, raw_length = arg.split(',')
+             address = int(raw_address, 16) if raw_address.startswith('0x') else int(raw_address, 10)
+@@ -183,12 +183,12 @@
+                 device = usbexec.PwnedUSBDevice()
+                 dump = device.read_memory(address, length)
+                 for line in utilities.hex_dump(dump, address).splitlines():
+-                    print '%x: %s' % (address, line[10:])
++                    print('%x: %s' % (address, line[10:]))
+                     address += 16
+             else:
+                 device = PwnedDFUDevice()
+                 dump = device.read_memory(address, length)
+-                print utilities.hex_dump(dump, address),
++                print(utilities.hex_dump(dump, address), end=' ')
+ 
+         if opt == '--dump-rom':
+             device = dfu.acquire_device()
+@@ -199,8 +199,8 @@
+                 pwned = usbexec.PwnedUSBDevice()
+                 securerom = pwned.read_memory(pwned.platform.rom_base, pwned.platform.rom_size)
+                 if hashlib.sha1(securerom).hexdigest() != pwned.platform.rom_sha1:
+-                    print hashlib.sha1(securerom).hexdigest()
+-                    print 'ERROR: SecureROM was dumped, but the SHA1 hash does not match. Exiting.'
++                    print(hashlib.sha1(securerom).hexdigest())
++                    print('ERROR: SecureROM was dumped, but the SHA1 hash does not match. Exiting.')
+                     sys.exit(1)
+                 chip    = securerom[0x200:0x240].split(' ')[2][:-1]
+                 kind    = securerom[0x240:0x280].split('\0')[0]
+@@ -208,7 +208,7 @@
+                 filename = 'SecureROM-%s-%s-%s.dump' % (chip, version, kind)
+                 with open(filename, 'wb') as f:
+                     f.write(securerom)
+-                print 'Saved:', filename
++                print('Saved:', filename)
+             else:
+                 device = PwnedDFUDevice()
+                 securerom = device.securerom_dump()
+@@ -216,53 +216,53 @@
+                 f = open(filename, 'wb')
+                 f.write(securerom)
+                 f.close()
+-                print 'SecureROM dumped to file:', filename
++                print('SecureROM dumped to file:', filename)
+ 
+         if opt == '--dump-nor':
+             device = PwnedDFUDevice()
+             if device.config.cpid != '8920':
+-                print 'This is not a compatible device. Dumping NOR is only supported on iPhone 3GS.'
++                print('This is not a compatible device. Dumping NOR is only supported on iPhone 3GS.')
+                 sys.exit(1)
+             nor = device.nor_dump(saveBackup=False)
+             f = open(arg, 'wb')
+             f.write(nor)
+             f.close()
+-            print 'NOR dumped to file: %s' % arg
++            print('NOR dumped to file: %s' % arg)
+ 
+         if opt == '--flash-nor':
+-            print 'Flashing NOR from file:', arg
++            print('Flashing NOR from file:', arg)
+             f = open(arg, 'rb')
+             new_nor = f.read()
+             f.close()
+             if new_nor[:4] != 'IMG2'[::-1]:
+-                print 'ERROR: Bad IMG2 header magic. This is not a valid NOR. Exiting.'
++                print('ERROR: Bad IMG2 header magic. This is not a valid NOR. Exiting.')
+                 sys.exit(1)
+ 
+             device = PwnedDFUDevice()
+             if device.config.cpid != '8920':
+-                print 'This is not a compatible device. Flashing NOR is only supported on iPhone 3GS.'
++                print('This is not a compatible device. Flashing NOR is only supported on iPhone 3GS.')
+                 sys.exit(1)
+             device.nor_dump(saveBackup=True)
+             device.flash_nor(new_nor)
+ 
+         if opt == '--24kpwn':
+-            print '*** based on 24Kpwn exploit (segment overflow) by chronic, CPICH, ius, MuscleNerd, Planetbeing, pod2g, posixninja, et al. ***'
++            print('*** based on 24Kpwn exploit (segment overflow) by chronic, CPICH, ius, MuscleNerd, Planetbeing, pod2g, posixninja, et al. ***')
+ 
+             device = PwnedDFUDevice()
+             if device.config.version != '359.3':
+-                print 'Only iPhone 3GS (old bootrom) is supported.'
++                print('Only iPhone 3GS (old bootrom) is supported.')
+                 sys.exit(1)
+ 
+             dump = device.nor_dump(saveBackup=True)
+ 
+-            print 'Preparing modified NOR with 24Kpwn exploit.'
++            print('Preparing modified NOR with 24Kpwn exploit.')
+             nor = nor.NorData(dump)
+             for byte in nor.parts[1]:
+                 if byte != '\x00':
+-                    print 'ERROR: Bytes following IMG2 header in NOR are not zero. alloc8 exploit was likely previously installed. Exiting.'
++                    print('ERROR: Bytes following IMG2 header in NOR are not zero. alloc8 exploit was likely previously installed. Exiting.')
+                     sys.exit(1)
+             if len(nor.images) == 0:
+-                print 'ERROR: 24Kpwn exploit cannot be installed, because NOR has no valid LLB. Exiting.'
++                print('ERROR: 24Kpwn exploit cannot be installed, because NOR has no valid LLB. Exiting.')
+                 sys.exit(1)
+ 
+             # Remove existing 24Kpwn exploit.
+@@ -274,45 +274,45 @@
+         if opt == '--remove-24kpwn':
+             device = PwnedDFUDevice()
+             if device.config.cpid != '8920':
+-                print 'This is not a compatible device. 24Kpwn exploit is only supported on iPhone 3GS.'
+-                sys.exit(1)
+-
+-            print 'WARNING: This feature is for researchers only. Device will probably not boot into iOS until it is restored in iTunes.'
+-            raw_input("Press ENTER to continue.")
++                print('This is not a compatible device. 24Kpwn exploit is only supported on iPhone 3GS.')
++                sys.exit(1)
++
++            print('WARNING: This feature is for researchers only. Device will probably not boot into iOS until it is restored in iTunes.')
++            input("Press ENTER to continue.")
+ 
+             dump = device.nor_dump(saveBackup=True)
+ 
+             nor = nor.NorData(dump)
+ 
+             if len(nor.images) == 0:
+-                print 'ERROR: NOR has no valid LLB. It seems that 24Kpwn exploit is not installed. Exiting.'
++                print('ERROR: NOR has no valid LLB. It seems that 24Kpwn exploit is not installed. Exiting.')
+                 sys.exit(1)
+             if len(nor.images[0]) <= 0x24000:
+-                print 'ERROR: LLB is not oversized. It seems that 24Kpwn exploit is not installed. Exiting.'
+-                sys.exit(1)
+-
+-            print 'Preparing modified NOR without 24Kpwn exploit.'
++                print('ERROR: LLB is not oversized. It seems that 24Kpwn exploit is not installed. Exiting.')
++                sys.exit(1)
++
++            print('Preparing modified NOR without 24Kpwn exploit.')
+             nor.images[0] = image3_24Kpwn.remove_exploit(nor.images[0])
+             device.flash_nor(nor.dump())
+ 
+         if opt == '--remove-alloc8':
+             device = PwnedDFUDevice()
+             if device.config.cpid != '8920':
+-                print 'This is not a compatible device. alloc8 exploit is for iPhone 3GS only.'
+-                sys.exit(1)
+-
+-            print 'WARNING: This feature is for researchers only. Device will probably not boot into iOS until it is restored in iTunes.'
+-            raw_input("Press ENTER to continue.")
++                print('This is not a compatible device. alloc8 exploit is for iPhone 3GS only.')
++                sys.exit(1)
++
++            print('WARNING: This feature is for researchers only. Device will probably not boot into iOS until it is restored in iTunes.')
++            input("Press ENTER to continue.")
+ 
+             dump = device.nor_dump(saveBackup=True)
+ 
+             nor = nor.NorData(dump)
+ 
+             if len(nor.images) < 700:
+-                print 'ERROR: It seems that alloc8 exploit is not installed. There are less than 700 images in NOR. Exiting.'
+-                sys.exit(1)
+-
+-            print 'Preparing modified NOR without alloc8 exploit.'
++                print('ERROR: It seems that alloc8 exploit is not installed. There are less than 700 images in NOR. Exiting.')RefactoringTool: Files that were modified:
+RefactoringTool: .trabalho/fase3/ipwndfu-py3/ipwndfu
+
++                sys.exit(1)
++
++            print('Preparing modified NOR without alloc8 exploit.')
+             new_nor = alloc8.remove_exploit(nor)
+             device.flash_nor(new_nor.dump())
+ 
+@@ -323,12 +323,12 @@
+ 
+             if 'PWND:[checkm8]' in serial_number:
+                 pwned = usbexec.PwnedUSBDevice()
+-                print 'Decrypting with %s GID key.' % pwned.platform.name()
+-                print pwned.aes(arg.decode('hex'), usbexec.AES_DECRYPT, usbexec.AES_GID_KEY).encode('hex')
+-            else:
+-                device = PwnedDFUDevice()
+-                print 'Decrypting with S5L%s GID key.' % device.config.cpid
+-                print device.aes_hex(arg, AES_DECRYPT, AES_GID_KEY)
++                print('Decrypting with %s GID key.' % pwned.platform.name())
++                print(pwned.aes(arg.decode('hex'), usbexec.AES_DECRYPT, usbexec.AES_GID_KEY).encode('hex'))
++            else:
++                device = PwnedDFUDevice()
++                print('Decrypting with S5L%s GID key.' % device.config.cpid)
++                print(device.aes_hex(arg, AES_DECRYPT, AES_GID_KEY))
+ 
+         if opt == '--encrypt-gid':
+             device = dfu.acquire_device()
+@@ -337,12 +337,12 @@
+ 
+             if 'PWND:[checkm8]' in serial_number:
+                 pwned = usbexec.PwnedUSBDevice()
+-                print 'Encrypting with %s GID key.' % pwned.platform.name()
+-                print pwned.aes(arg.decode('hex'), usbexec.AES_ENCRYPT, usbexec.AES_GID_KEY).encode('hex')
+-            else:
+-                device = PwnedDFUDevice()
+-                print 'Encrypting with S5L%s GID key.' % device.config.cpid
+-                print device.aes_hex(arg, AES_ENCRYPT, AES_GID_KEY)
++                print('Encrypting with %s GID key.' % pwned.platform.name())
++                print(pwned.aes(arg.decode('hex'), usbexec.AES_ENCRYPT, usbexec.AES_GID_KEY).encode('hex'))
++            else:
++                device = PwnedDFUDevice()
++                print('Encrypting with S5L%s GID key.' % device.config.cpid)
++                print(device.aes_hex(arg, AES_ENCRYPT, AES_GID_KEY))
+ 
+         if opt == '--decrypt-uid':
+             device = dfu.acquire_device()
+@@ -351,12 +351,12 @@
+ 
+             if 'PWND:[checkm8]' in serial_number:
+                 pwned = usbexec.PwnedUSBDevice()
+-                print 'Decrypting with %s device-specific UID key.' % pwned.platform.name()
+-                print pwned.aes(arg.decode('hex'), usbexec.AES_DECRYPT, usbexec.AES_UID_KEY).encode('hex')
+-            else:
+-                device = PwnedDFUDevice()
+-                print 'Decrypting with device-specific UID key.'
+-                print device.aes_hex(arg, AES_DECRYPT, AES_UID_KEY)
++                print('Decrypting with %s device-specific UID key.' % pwned.platform.name())
++                print(pwned.aes(arg.decode('hex'), usbexec.AES_DECRYPT, usbexec.AES_UID_KEY).encode('hex'))
++            else:
++                device = PwnedDFUDevice()
++                print('Decrypting with device-specific UID key.')
++                print(device.aes_hex(arg, AES_DECRYPT, AES_UID_KEY))
+ 
+         if opt == '--encrypt-uid':
+             device = dfu.acquire_device()
+@@ -365,12 +365,12 @@
+ 
+             if 'PWND:[checkm8]' in serial_number:
+                 pwned = usbexec.PwnedUSBDevice()
+-                print 'Encrypting with %s device-specific UID key.' % pwned.platform.name()
+-                print pwned.aes(arg.decode('hex'), usbexec.AES_ENCRYPT, usbexec.AES_UID_KEY).encode('hex')
+-            else:
+-                device = PwnedDFUDevice()
+-                print 'Encrypting with device-specific UID key.'
+-                print device.aes_hex(arg, AES_ENCRYPT, AES_UID_KEY)
++                print('Encrypting with %s device-specific UID key.' % pwned.platform.name())
++                print(pwned.aes(arg.decode('hex'), usbexec.AES_ENCRYPT, usbexec.AES_UID_KEY).encode('hex'))
++            else:
++                device = PwnedDFUDevice()
++                print('Encrypting with device-specific UID key.')
++                print(device.aes_hex(arg, AES_ENCRYPT, AES_UID_KEY))
+ 
+         if opt == '--boot':
+             device = dfu.acquire_device()
+@@ -378,8 +378,8 @@
+             dfu.release_device(device)
+ 
+             if 'CPID:8015' not in serial_number or 'PWND:[checkm8]' not in serial_number:
+-                print serial_number
+-                print 'ERROR: Option --boot is currently only supported on iPhone X pwned with checkm8.'
++                print(serial_number)
++                print('ERROR: Option --boot is currently only supported on iPhone X pwned with checkm8.')
+             else:
+                 HEAP_BASE         = 0x1801E8000
+                 HEAP_WRITE_OFFSET = 0x5000
+@@ -404,7 +404,7 @@
+                 device.execute(0, HEAP_WRITE_HASH, HEAP_BASE + HEAP_WRITE_OFFSET + 0x100)
+                 device.execute(0, HEAP_WRITE_HASH, HEAP_BASE + HEAP_WRITE_OFFSET + 0x180)
+                 device.execute(0, HEAP_CHECK_ALL)
+-                print 'Heap repaired.'
++                print('Heap repaired.')
+ 
+                 device.write_memory(TRAMPOLINE, checkm8.asm_arm64_branch(TRAMPOLINE, TRAMPOLINE + 0x400))
+                 device.write_memory(TRAMPOLINE + 0x400, open('bin/t8015_shellcode_arm64.bin').read())
+@@ -412,4 +412,4 @@
+                 device.write_memory_ptr(BOOTSTRAP_TASK_LR, NAND_BOOT_JUMP)
+                 device.write_memory(DFU_BOOL, '\x01')
+                 device.execute(0, DFU_NOTIFY, DFU_STATE)
+-                print 'Booted.'
++                print('Booted.')

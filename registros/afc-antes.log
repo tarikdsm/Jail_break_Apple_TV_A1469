@@ -1,0 +1,16 @@
+afc:/ > {
+  "Model": "AppleTV3,2",
+  "FSTotalBytes": 6523650048,
+  "FSFreeBytes": 4733444096,
+  "FSBlockSize": 4096
+}
+afc:/ > Error: Failed to get file info for /Linux-A1469: Not found (8)
+afc:/ > {
+  "st_size": 272,
+  "st_blocks": 0,
+  "st_nlink": 8,
+  "st_ifmt": "S_IFDIR",
+  "st_mtime": (omitido),
+  "st_birthtime": (omitido)
+}
+afc:/ > 

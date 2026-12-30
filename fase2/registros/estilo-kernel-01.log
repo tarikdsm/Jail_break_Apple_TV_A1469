@@ -1,0 +1,85 @@
+Wed Dec 30 20:10:26 UTC 2026
+fase2/config/0100-ethernet.patch
+WARNING: Missing commit description - Add an appropriate one
+
+total: 0 errors, 1 warnings, 0 checks, 218 lines checked
+
+NOTE: For some of the reported defects, checkpatch may be able to
+      mechanically convert to the typical style using --fix or --fix-inplace.
+
+fase2/config/0100-ethernet.patch has style problems, please review.
+
+NOTE: Ignored message types: FILE_PATH_CHANGES
+
+NOTE: If any of the errors are false positives, please report
+      them to the maintainer, see CHECKPATCH in MAINTAINERS.
+fase2/config/0101-phy-usb.patch
+WARNING: Missing commit description - Add an appropriate one
+
+total: 0 errors, 1 warnings, 20 lines checked
+
+NOTE: For some of the reported defects, checkpatch may be able to
+      mechanically convert to the typical style using --fix or --fix-inplace.
+
+fase2/config/0101-phy-usb.patch has style problems, please review.
+
+NOTE: Ignored message types: FILE_PATH_CHANGES
+
+NOTE: If any of the errors are false positives, please report
+      them to the maintainer, see CHECKPATCH in MAINTAINERS.
+fase2/config/0102-estado-phy.patch
+WARNING: Missing commit description - Add an appropriate one
+
+total: 0 errors, 1 warnings, 0 checks, 26 lines checked
+
+NOTE: For some of the reported defects, checkpatch may be able to
+      mechanically convert to the typical style using --fix or --fix-inplace.
+
+fase2/config/0102-estado-phy.patch has style problems, please review.
+
+NOTE: Ignored message types: FILE_PATH_CHANGES
+
+NOTE: If any of the errors are false positives, please report
+      them to the maintainer, see CHECKPATCH in MAINTAINERS.
+fase2/config/0103-retomada-napi.patch
+WARNING: Missing commit description - Add an appropriate one
+
+total: 0 errors, 1 warnings, 0 checks, 43 lines checked
+
+NOTE: For some of the reported defects, checkpatch may be able to
+      mechanically convert to the typical style using --fix or --fix-inplace.
+
+fase2/config/0103-retomada-napi.patch has style problems, please review.
+
+NOTE: Ignored message types: FILE_PATH_CHANGES
+
+NOTE: If any of the errors are false positives, please report
+      them to the maintainer, see CHECKPATCH in MAINTAINERS.
+fase2/config/0104-wdt-registro.patch
+WARNING: Missing commit description - Add an appropriate one
+
+total: 0 errors, 1 warnings, 9 lines checked
+
+NOTE: For some of the reported defects, checkpatch may be able to
+      mechanically convert to the typical style using --fix or --fix-inplace.
+
+fase2/config/0104-wdt-registro.patch has style problems, please review.
+
+NOTE: Ignored message types: FILE_PATH_CHANGES
+
+NOTE: If any of the errors are false positives, please report
+      them to the maintainer, see CHECKPATCH in MAINTAINERS.
+fase2/testes/registro-wdt.patch
+WARNING: Missing commit description - Add an appropriate one
+
+total: 0 errors, 1 warnings, 22 lines checked
+
+NOTE: For some of the reported defects, checkpatch may be able to
+      mechanically convert to the typical style using --fix or --fix-inplace.
+
+fase2/testes/registro-wdt.patch has style problems, please review.
+
+NOTE: Ignored message types: FILE_PATH_CHANGES
+
+NOTE: If any of the errors are false positives, please report
+      them to the maintainer, see CHECKPATCH in MAINTAINERS.

@@ -1,0 +1,39 @@
+Executor: Kimi K3.1 Pro
+Ação: pwn-ipwnder; nenhuma escrita NAND solicitada.
+[DEBUG] checkm8
+[usb 23:02:45] Using exact axi0mX/ipwndfu 0x8947 (S5L8947 / iBoot-1458.2) payload (676 bytes) and USB sequence.
+[usb 23:02:45] Stage 1/6: Heap grooming (usb_req_stall + 626 usb_req_leak + usb_req_no_leak)...
+[usb 23:02:45]   leak progress: 200/626
+[usb 23:02:45]   leak progress: 400/626
+[usb 23:02:46]   leak progress: 600/626
+[usb 23:02:46] Heap grooming complete.
+[usb 23:02:46] Stage 2/6: USB reset and clean re-acquire...
+[usb 23:02:46] Sending USB reset ioctl now (watchdog limit 6s before asking you to replug)...
+[usb 23:02:46] USB reset ioctl returned (exit=0, open/ioctl failed codes 200/201). Device should now re-enumerate.
+[usb 23:02:46] Released old USB handle; scanning for newly enumerated DFU device...
+[usb 23:02:46] Stage 3/6: Triggering UaF (async 0x21/1 cancel + immediate 0x21/4)...
+[usb 23:02:46] UaF async transfer submitted (ret=0) and cancelled immediately (cancel_ret=0) without handle_events wait.
+[usb 23:02:46] Released USB handle after UaF; settling 0.5s before reopening...
+[usb 23:02:46] Stage 4/6: Sending stall, 1 leak, overwrite, and shellcode payload...
+[usb 23:02:47] Overwrite transfer (1660 bytes) result: -7
+[usb 23:02:47] Payload upload chunk (676 bytes) result: -7
+[usb 23:02:47] Stage 5/6: Final USB reset and reopening DFU handle...
+[usb 23:02:47] Sending USB reset ioctl now (watchdog limit 6s before asking you to replug)...
+[usb 23:02:47] USB reset ioctl returned (exit=0, open/ioctl failed codes 200/201). Device should now re-enumerate.
+[usb 23:02:47] Released old USB handle; scanning for newly enumerated DFU device...
+[usb 23:02:47] Stage 6/6: Verifying PWND in device serial string...
+[usb 23:02:47] Waiting for PWND serial... 0s/20s. Status: ok
+[usb 23:02:49] Waiting for PWND serial... 2s/20s. Status: ok
+[usb 23:02:51] Waiting for PWND serial... 4s/20s. Status: ok
+[usb 23:02:53] Waiting for PWND serial... 6s/20s. Status: ok
+[usb 23:02:55] Waiting for PWND serial... 8s/20s. Status: ok
+[usb 23:02:57] Waiting for PWND serial... 10s/20s. Status: ok
+[usb 23:02:59] Waiting for PWND serial... 12s/20s. Status: ok
+[usb 23:03:01] Waiting for PWND serial... 14s/20s. Status: ok
+[usb 23:03:03] Waiting for PWND serial... 16s/20s. Status: ok
+[usb 23:03:05] Waiting for PWND serial... 18s/20s. Status: ok
+[usb 23:03:07] FAILURE: Exploit ran but device did not show PWND serial. Next step: power cycle Apple TV to clean DFU and retry, or use checkm8-a5/kDFU.
+
+ERROR: failed to enter pwned DFU mode.
+failed to enter pwned DFU mode
+RuntimeError: pwnedDFU retornou 255

@@ -1,0 +1,144 @@
+Wed Dec 30 20:10:55 UTC 2026
+Perfil j33i
+make: Entering directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11'
+make[1]: a entrar na pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/avisos-vIzLqr"
+  SYNC    include/config/auto.conf.cmd
+  UPD     /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/avisos-vIzLqr/Makefile
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  LEX     scripts/kconfig/lexer.lex.c
+  YACC    scripts/kconfig/parser.tab.[ch]
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTLD  scripts/kconfig/conf
+  SYSHDR  arch/arm/include/generated/uapi/asm/unistd-oabi.h
+  UPD     arch/arm/include/generated/uapi/asm/kvm_para.h
+  HOSTCC  scripts/dtc/dtc.o
+  UPD     arch/arm/include/generated/uapi/asm/bitsperlong.h
+  SYSHDR  arch/arm/include/generated/uapi/asm/unistd-eabi.h
+  UPD     arch/arm/include/generated/uapi/asm/bpf_perf_event.h
+  UPD     arch/arm/include/generated/uapi/asm/errno.h
+  UPD     arch/arm/include/generated/uapi/asm/ioctl.h
+  UPD     arch/arm/include/generated/uapi/asm/ipcbuf.h
+  UPD     arch/arm/include/generated/uapi/asm/msgbuf.h
+  UPD     include/config/kernel.release
+  HOSTCC  scripts/dtc/flattree.o
+  UPD     arch/arm/include/generated/uapi/asm/param.h
+  UPD     arch/arm/include/generated/uapi/asm/poll.h
+  UPD     arch/arm/include/generated/uapi/asm/resource.h
+  UPD     arch/arm/include/generated/uapi/asm/sembuf.h
+  UPD     arch/arm/include/generated/uapi/asm/shmbuf.h
+  UPD     arch/arm/include/generated/uapi/asm/siginfo.h
+  UPD     arch/arm/include/generated/uapi/asm/socket.h
+  UPD     arch/arm/include/generated/uapi/asm/sockios.h
+  UPD     include/generated/uapi/linux/version.h
+  UPD     arch/arm/include/generated/uapi/asm/termbits.h
+  UPD     arch/arm/include/generated/uapi/asm/termios.h
+  HOSTCC  scripts/dtc/fstree.o
+  UPD     include/generated/utsrelease.h
+  UPD     include/generated/compile.h
+  HOSTCC  scripts/dtc/data.o
+  HOSTCC  scripts/dtc/livetree.o
+  HOSTCC  scripts/dtc/treesource.o
+  HOSTCC  scripts/dtc/srcpos.o
+  HOSTCC  scripts/dtc/checks.o
+  HOSTCC  scripts/dtc/util.o
+  LEX     scripts/dtc/dtc-lexer.lex.c
+  UPD     arch/arm/include/generated/asm/early_ioremap.h
+  UPD     arch/arm/include/generated/asm/extable.h
+  UPD     arch/arm/include/generated/asm/flat.h
+  UPD     arch/arm/include/generated/asm/parport.h
+  YACC    scripts/dtc/dtc-parser.tab.[ch]
+  UPD     arch/arm/include/generated/asm/ring_buffer.h
+  UPD     arch/arm/include/generated/asm/cfi.h
+  UPD     arch/arm/include/generated/asm/compat.h
+  UPD     arch/arm/include/generated/asm/dma-mapping.h
+  UPD     arch/arm/include/generated/asm/emergency-restart.h
+  UPD     arch/arm/include/generated/asm/exec.h
+  UPD     arch/arm/include/generated/asm/irq_regs.h
+  UPD     arch/arm/include/generated/asm/kdebug.h
+  UPD     arch/arm/include/generated/asm/kmap_size.h
+  UPD     arch/arm/include/generated/asm/kvm_types.h
+  UPD     arch/arm/include/generated/asm/local.h
+  UPD     arch/arm/include/generated/asm/local64.h
+  UPD     arch/arm/include/generated/asm/mmiowb.h
+  UPD     arch/arm/include/generated/asm/msi.h
+  UPD     arch/arm/include/generated/asm/percpu_types.h
+  UPD     arch/arm/include/generated/asm/preempt.h
+  UPD     arch/arm/include/generated/asm/rqspinlock.h
+  HOSTCC  scripts/dtc/libfdt/fdt.o
+  UPD     arch/arm/include/generated/asm/runtime-const.h
+  UPD     arch/arm/include/generated/asm/rwonce.h
+  UPD     arch/arm/include/generated/asm/serial.h
+  UPD     arch/arm/include/generated/asm/softirq_stack.h
+  UPD     arch/arm/include/generated/asm/trace_clock.h
+  UPD     arch/arm/include/generated/asm/unwind_user.h
+  UPD     arch/arm/include/generated/asm/video.h
+  HOSTCC  scripts/dtc/libfdt/fdt_ro.o
+  HOSTCC  scripts/dtc/libfdt/fdt_wip.o
+  HOSTCC  scripts/dtc/libfdt/fdt_sw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_rw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_strerror.o
+  HOSTCC  scripts/dtc/libfdt/fdt_empty_tree.o
+  HOSTCC  scripts/dtc/libfdt/fdt_addresses.o
+  HOSTCC  scripts/dtc/libfdt/fdt_overlay.o
+  HOSTCC  scripts/dtc/fdtoverlay.o
+  HOSTCC  scripts/dtc/dtc-lexer.lex.o
+  HOSTCC  scripts/dtc/dtc-parser.tab.o
+  HOSTLD  scripts/dtc/fdtoverlay
+  HOSTLD  scripts/dtc/dtc
+  HOSTCC  scripts/kallsyms
+  HOSTCC  scripts/elf-parse.o
+  HOSTCC  scripts/sorttable.o
+  HOSTCC  scripts/asn1_compiler
+  HOSTLD  scripts/sorttable
+  SYSNR   arch/arm/include/generated/asm/unistd-nr.h
+  GEN     arch/arm/include/generated/asm/mach-types.h
+  SYSTBL  arch/arm/include/generated/calls-oabi.S
+  SYSTBL  arch/arm/include/generated/calls-eabi.S
+  CC      scripts/mod/empty.o
+  HOSTCC  scripts/mod/mk_elfconfig
+  CC      scripts/mod/devicetable-offsets.s
+  UPD     scripts/mod/devicetable-offsets.h
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTCC  scripts/mod/sumversion.o
+  HOSTCC  scripts/mod/symsearch.o
+  HOSTLD  scripts/mod/modpost
+  CC      kernel/bounds.s
+  UPD     include/generated/timeconst.h
+  CHKSHA1 /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/include/linux/atomic/atomic-arch-fallback.h
+  CHKSHA1 /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/include/linux/atomic/atomic-instrumented.h
+  CHKSHA1 /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/include/linux/atomic/atomic-long.h
+  UPD     include/generated/bounds.h
+  CC      arch/arm/kernel/asm-offsets.s
+  UPD     include/generated/asm-offsets.h
+  CC      kernel/sched/rq-offsets.s
+  UPD     include/generated/rq-offsets.h
+  CALL    /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/scripts/checksyscalls.sh 
+  CC      arch/arm/mach-apple/wdt-dev.o
+  CC      arch/arm/mach-apple/wdt-dev.o
+  CC      drivers/clk/clk-s5l8940x-pmgr.o
+fixdep: error opening file: arch/arm/mach-apple/.wdt-dev.o.d: No such file or directory
+make[4]: *** [/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/scripts/Makefile.build:290: arch/arm/mach-apple/wdt-dev.o] Erro 2
+make[4]: *** a eliminar ficheiro "arch/arm/mach-apple/wdt-dev.o"
+make[3]: *** [/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/scripts/Makefile.build:551: arch/arm] Erro 2
+make[3]: *** A aguardar por trabalhos não terminados....
+  CC      arch/arm/mach-apple/wdt-clocksource.o
+  CC      drivers/gpu/drm/s5l8947x/s5l8947x_drm.o
+  CC      drivers/irqchip/irq-apple-aic1.o
+  CC      arch/arm/mach-apple/s5l8947x.o
+  CC      drivers/net/ethernet/apple/s5l_fe.o
+  CC      drivers/phy/phy-apple-s5l-usb.o
+make[2]: *** [/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/Makefile:2233: .] Erro 2
+make[1]: *** [/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11/Makefile:248: __sub-make] Erro 2
+make[1]: a sair da pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/avisos-vIzLqr"
+make: *** [Makefile:248: __sub-make] Error 2
+make: Leaving directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11'

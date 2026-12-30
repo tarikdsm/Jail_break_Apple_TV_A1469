@@ -1,0 +1,31 @@
+{
+  "data_utc": "20261230T201027.342909Z",
+  "maquina": "vexpress-a9",
+  "perfil": "bancada",
+  "usb": true,
+  "duracao": 2,
+  "resultado": "aprovado",
+  "zImage": "87abd23ef634051e18981b168de1f0a4a90b44d428a2f9c83bd384802a9be5ca",
+  "dtb": "616dda6a9e51f9791a343360a97fee5d19a12e8b0c8ccf549abcd16277c16dd9",
+  "qemu": "a510d6628fee86bbffc41e8c828b9bfdab83c771583c01f2dcd0abe8013f8615",
+  "versao": "7.3.11-a1469-lab",
+  "wdt": false,
+  "frequencias": false,
+  "ethernet": false,
+  "perder_irq": false,
+  "falha_wdt": false,
+  "prompt_s": 5.127,
+  "intervalo_host_s": 2.21,
+  "uptime_s": [
+    5.15,
+    7.18
+  ],
+  "saida_qemu": 0,
+  "kunit": {
+    "s5l-fe-a1469": 5,
+    "s5l-usb-phy-a1469": 3,
+    "s5l-video-a1469": 4
+  },
+  "tempo_real_s": 10.118,
+  "sha256_log": "b6ecb46a483270cb1d42d19460fe6182593397aece9b905882dbf2f4c4f80c25"
+}

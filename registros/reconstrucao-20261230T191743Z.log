@@ -1,0 +1,12 @@
+Wed Dec 30 19:17:43 UTC 2026
+Verificação da saída de referência
+zImage: OK
+s5l8947x-j33iap.dtb: OK
+kernel.config: OK
+boot-bundle-s5l8947x-j33iap.bin: OK
+vexpress-v2p-ca9.dtb: OK
+Pacotes verificados e extraídos em diretório novo (ferramentas)
+Pacotes verificados e extraídos em diretório novo (ubuntu-armhf)
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+_lzma.LZMAError: Memory usage limit exceeded

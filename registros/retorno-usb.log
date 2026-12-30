@@ -1,0 +1,32 @@
+Checando o retorno do USB em modo normal (somente leitura)
+Wed Dec 30 19:14:45 UTC 2026
+2026-12-30T19:15:46Z {'porta': '3-1', 'id': '05ac:12a7', 'velocidade_Mbps': '480'}
+{'ProductType': 'AppleTV3,2', 'HardwareModel': 'J33iAP', 'HardwarePlatform': 's5l8947x', 'ChipID': 35143, 'BoardId': 0, 'DeviceClass': 'AppleTV', 'CPUArchitecture': 'armv7f', 'ProductVersion': '8.4.4', 'BuildVersion': '12H1006', 'FirmwareVersion': 'iBoot-2261.30.37', 'ModelNumber': 'MD199', 'HostAttached': True, 'TrustedHostAttached': True, 'ProductionSOC': True}
+{'tipo': 'Cortex-A9', 'quantidade': 1, 'frequencia_hz': 850000000, 'base_de_tempo_hz': 24000000}
+Blocos com primeira faixa conferida: 15
+Blocos com IRQs conferidos: 12
+registros/aparelho-20261230T191546Z.json
+registros/afc-20261230T191548Z.json
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 104, in <module>
+    verify(uid, args.copiar)
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 39, in verify
+    dev = json.loads(afc(uid, 'devinfo'))
+                     ^^^^^^^^^^^^^^^^^^^
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 24, in afc
+    raise RuntimeError('Falha AFC ao executar ' + args[0] + ' no diretório do projeto')
+RuntimeError: Falha AFC ao executar devinfo no diretório do projeto
+2026-12-30T19:16:26Z {'porta': '3-1', 'id': '05ac:12a7', 'velocidade_Mbps': '480'}
+{'ProductType': 'AppleTV3,2', 'HardwareModel': 'J33iAP', 'HardwarePlatform': 's5l8947x', 'ChipID': 35143, 'BoardId': 0, 'DeviceClass': 'AppleTV', 'CPUArchitecture': 'armv7f', 'ProductVersion': '8.4.4', 'BuildVersion': '12H1006', 'FirmwareVersion': 'iBoot-2261.30.37', 'ModelNumber': 'MD199', 'HostAttached': True, 'TrustedHostAttached': True, 'ProductionSOC': True}
+{'tipo': 'Cortex-A9', 'quantidade': 1, 'frequencia_hz': 850000000, 'base_de_tempo_hz': 24000000}
+Blocos com primeira faixa conferida: 15
+Blocos com IRQs conferidos: 12
+registros/aparelho-20261230T191626Z.json
+2026-12-30T19:16:28Z AppleTV3,2 somente reler e conferir /Linux-A1469
+OK zImage 4913968 bytes b5445b34de60eb964d201dc2efaa238bd883a6e902ac29efd3a000b54387018c
+OK s5l8947x-j33iap.dtb 11210 bytes 88e8536fb89cb1b525873f905bb12176601f3e9df72a8474dca45c7521e9b664
+OK boot-bundle-s5l8947x-j33iap.bin 4958432 bytes 0153b161d4b3a18da45cef09b16319631a33f5701bcb624287a8fe31f6f0bf8a
+OK LEIA-ME.txt 885 bytes 4ae1e4c35fd3054ee1643c1f8d7f13bb53d34420e54b545b80df940a31472f4b
+OK SHA256SUMS 335 bytes 239ebce6833fed239260316e632c1a87559a7231c1d000413a6bb57517c91b73
+Cópia de dados íntegra. Não comprova boot.
+registros/afc-20261230T191628Z.json

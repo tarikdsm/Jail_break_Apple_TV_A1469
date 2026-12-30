@@ -1,0 +1,47 @@
+{
+  "inicio_utc": "2026-12-30T19:59:13.225539+00:00",
+  "resultado": "ok",
+  "alcance": "Somente QEMU j33i-lab, acelerador qtest, sem kernel nem hardware físico",
+  "log": "qtest-20261230T195913225539Z.log",
+  "comandos_qtest": 1299,
+  "verificacoes": 839,
+  "grupos": {
+    "memoria_e_cache": "ok",
+    "pmgr": "ok",
+    "temporizador": "ok",
+    "interrupcoes": "ok",
+    "serial": "ok",
+    "contadores": "ok",
+    "reinicio": "ok",
+    "desligamento": "ok"
+  },
+  "bordas_irq0": {
+    "raise": 10,
+    "lower": 10
+  },
+  "sha256": {
+    "fase2/testes/qtest.py": "87a79b840572c986f04f79c2da01c50c73b8020f0e6bcb6cf788f26997de13be",
+    "fase2/emulador/j33i-lab.c": "2d797a909efcc21c35c9cf1b393ed0f7babb8c0df9127c2b882f46e042225bf4",
+    ".trabalho/fase2/qemu/src/hw/arm/j33i-lab.c": "2d797a909efcc21c35c9cf1b393ed0f7babb8c0df9127c2b882f46e042225bf4",
+    ".trabalho/fase2/qemu/build/qemu-system-arm": "255b3f14b6d2bfcf0fcbb46e096998e0205352bb3c7cef1ee04ae627631b7d4d",
+    "fase2/registros/qtest-20261230T195913225539Z.log": "a0a6fd65a27f69f1c4d45317bf13463c15e0fd3a5dc1747ac601671769db3f8e"
+  },
+  "qemu": {
+    "qemu": {
+      "micro": 2,
+      "minor": 2,
+      "major": 8
+    },
+    "package": ""
+  },
+  "evento_reset": {
+    "guest": true,
+    "reason": "guest-reset"
+  },
+  "evento_desligamento": {
+    "guest": true,
+    "reason": "guest-shutdown"
+  },
+  "saida_qemu": 0,
+  "fim_utc": "2026-12-30T19:59:13.338415+00:00"
+}

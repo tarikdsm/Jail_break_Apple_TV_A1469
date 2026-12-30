@@ -1,0 +1,56 @@
+Subject: [PATCH] net: s5l_fe: schedule NAPI on a TX timeout
+
+A completion notification can be lost after DMA has returned ownership.
+The ARM fixture reproduced a stopped queue with 127 completed entries.
+Use the same protected NAPI scheduling path from the IRQ handler and
+the timeout callback so completed descriptors can be reclaimed.
+
+---
+--- a/drivers/net/ethernet/apple/s5l_fe.c
++++ b/drivers/net/ethernet/apple/s5l_fe.c
+@@ -551,6 +551,20 @@
+ 	return done;
+ }
+ 
++static void s5l_fe_schedule_poll(struct s5l_fe *p)
++{
++	unsigned long flags;
++
++	if (!napi_schedule_prep(&p->napi))
++		return;
++
++	spin_lock_irqsave(&p->lock, flags);
++	p->int_mask &= ~(DMA_INT_RX | DMA_INT_TX_DONE);
++	fe_wr(p, DMA_INT_ENABLE, p->int_mask);
++	spin_unlock_irqrestore(&p->lock, flags);
++	__napi_schedule(&p->napi);
++}
++
+ static irqreturn_t s5l_fe_interrupt(int irq, void *dev_id)
+ {
+ 	struct s5l_fe *p = dev_id;
+@@ -562,13 +576,8 @@
+ 
+ 	if (status & DMA_INT_MAC)
+ 		fe_wr(p, MAC_INT_STATUS, fe_rd(p, MAC_INT_STATUS));
+-	if (status & (DMA_INT_RX | DMA_INT_TX_DONE)) {
+-		spin_lock(&p->lock);
+-		p->int_mask &= ~(DMA_INT_RX | DMA_INT_TX_DONE);
+-		fe_wr(p, DMA_INT_ENABLE, p->int_mask);
+-		spin_unlock(&p->lock);
+-		napi_schedule(&p->napi);
+-	}
++	if (status & (DMA_INT_RX | DMA_INT_TX_DONE))
++		s5l_fe_schedule_poll(p);
+ 	if (status & (DMA_INT_BIT6 | DMA_INT_BIT7))
+ 		net_warn_ratelimited("%s: DMA status 0x%08x\n", p->ndev->name, status);
+ 	return IRQ_HANDLED;
+@@ -620,6 +629,8 @@
+ 		    fe_rd(p, DMA_STATUS), fe_rd(p, DMA_CONTROL), p->tx_head, p->tx_tail);
+ 	ndev->stats.tx_errors++;
+ 	fe_wr(p, DMA_TX_POLL, 1);
++	/* A lost completion interrupt can leave an already idle ring full. */
++	s5l_fe_schedule_poll(p);
+ }
+ 
+ /* Report the PHY's negotiated link to ethtool and /sys/class/net. */

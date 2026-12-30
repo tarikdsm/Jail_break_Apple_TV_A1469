@@ -1,0 +1,9 @@
+2026-12-30T19:19:11Z 05ac:12a7 AppleTV3,2 12H1006
+Nós de primeiro nível, sem dados de identificação
+['chosen', 'aliases', 'memory', 'options', 'cpus', 'pram', 'vram', 'arm-io', 'charger', 'defaults', 'product']
+chosen ['memory-map', 'iBoot']
+memory@0 []
+memory@0 reg ['0x0', '0x0']
+cpus ['cpu0']
+Memória do DTB Linux: ['0x80000000', '0x1f000000']
+Clock da CPU declarado na placa: 850000000

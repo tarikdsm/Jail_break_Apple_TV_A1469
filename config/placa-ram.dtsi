@@ -1,0 +1,20 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// Somente os periféricos necessários ao primeiro teste.
+/ {
+    chosen {
+        bootargs = "console=tty0 rdinit=/init loglevel=7 panic=0 g_cdc.host_addr=02:10:5a:33:00:01 g_cdc.dev_addr=02:10:5a:33:00:02";
+    };
+};
+&fmi0 { status = "disabled"; };
+&fmi1 { status = "disabled"; };
+&aes { status = "disabled"; };
+&sha { status = "disabled"; };
+&usb_ehci { status = "disabled"; };
+&uart2 { status = "disabled"; };
+&sgx0 { status = "disabled"; };
+&vxd { status = "disabled"; };
+&iop { status = "disabled"; };
+&scaler0 { status = "disabled"; };
+&scaler1 { status = "disabled"; };
+&jpeg { status = "disabled"; };
+&audio0 { status = "disabled"; };

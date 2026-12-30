@@ -1,0 +1,52 @@
+Wed Dec 30 19:20:31 UTC 2026
+40
+ 8624865  13 167
+ 8624866 147 117
+ 8624867  67 253
+ 8624868 126  60
+ 8624869 254 350
+ 8624870  60 234
+ 8624871 252 125
+ 8624872 223 141
+ 8624873  62 261
+ 8624874 366 353
+ 8624875 212 333
+ 8624876   0 324
+1444 ['vmlinux.o', '.vmlinux.export.o', 'net/devres.o', 'net/socket.o', 'net/sysctl_net.o', 'io_uring/sqpoll.o', 'io_uring/io-wq.o', 'io_uring/bpf_filter.o', 'io_uring/waitid.o', 'io_uring/query.o', 'io_uring/msg_ring.o', 'io_uring/nop.o', 'io_uring/openclose.o', 'io_uring/uring_cmd.o', 'io_uring/truncate.o', 'io_uring/statx.o', 'io_uring/alloc_cache.o', 'io_uring/xattr.o', 'io_uring/io_uring.o', 'io_uring/fs.o', 'io_uring/memmap.o', 'io_uring/advise.o', 'io_uring/sync.o', 'io_uring/splice.o', 'io_uring/net.o', 'io_uring/tctx.o', 'io_uring/loop.o', 'io_uring/opdef.o', 'io_uring/eventfd.o', 'io_uring/notif.o', 'io_uring/futex.o', 'io_uring/poll.o', 'io_uring/filetable.o', 'io_uring/cmd_net.o', 'io_uring/kbuf.o', 'io_uring/wait.o', 'io_uring/timeout.o', 'io_uring/tw.o', 'io_uring/rw.o', 'io_uring/napi.o', 'io_uring/epoll.o', 'io_uring/register.o']
+16269780 8000000000000000040000001400000003000000474e5500fe6fdf109130cb4ce2ab25bb9ef584109fb3fefb0600000001000000000100004c696e7578000000000000000600000004000000
+16269780 8000000000000000040000001400000003000000474e55004e32bf57d967186982c0963b79ebfd2017aeaedd0600000001000000000100004c696e7578000000000000000600000004000000
+
+Displaying notes found in: .notes
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 436f36b5db895b2a0b673756ac30aa9332f68a00
+  Linux                0x00000004	func
+   description data: 00 00 00 00 
+  Linux                0x00000001	OPEN
+   description data: 00 
+
+Displaying notes found in: .notes
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 741356a7252acc5b774fab30e89c5561b1ebdbd4
+  Linux                0x00000004	func
+   description data: 00 00 00 00 
+  Linux                0x00000001	OPEN
+   description data: 00 
+CONFIG_LOCALVERSION="-a1469-ram"
+# CONFIG_LOCALVERSION_AUTO is not set
+CONFIG_BUILD_SALT=""
+CONFIG_KALLSYMS=y
+# CONFIG_KALLSYMS_SELFTEST is not set
+# CONFIG_KALLSYMS_ALL is not set
+CONFIG_RANDSTRUCT_NONE=y
+CONFIG_DEBUG_INFO=y
+# CONFIG_DEBUG_INFO_NONE is not set
+CONFIG_DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT=y
+# CONFIG_DEBUG_INFO_DWARF4 is not set
+# CONFIG_DEBUG_INFO_DWARF5 is not set
+CONFIG_DEBUG_INFO_REDUCED=y
+CONFIG_DEBUG_INFO_COMPRESSED_NONE=y
+# CONFIG_DEBUG_INFO_COMPRESSED_ZLIB is not set
+# CONFIG_DEBUG_INFO_COMPRESSED_ZSTD is not set
+# CONFIG_DEBUG_INFO_SPLIT is not set

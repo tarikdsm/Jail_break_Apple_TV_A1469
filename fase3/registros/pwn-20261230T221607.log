@@ -1,0 +1,4 @@
+Executor: Kimi K3.1 Pro
+Ação: pwn; nenhuma escrita NAND solicitada.
+*** checkm8 por axi0mX; adaptação Python 3 por Kimi K3.1 Pro ***
+RuntimeError: Nenhuma Apple TV em SecureROM DFU 05ac:1227

@@ -1,0 +1,187 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 7.3.11-a1469-r2 (linux@a1469) (arm-linux-gnueabihf-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 2026-12-30 00:00:00 UTC
+[    0.000000] CPU: ARMv7 Processor [410fc090] revision 0 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT nonaliasing instruction cache
+[    0.000000] OF: fdt: Machine model: J33i laboratorio QEMU
+[    0.000000] earlycon: pl11 MMIO32:0x32500000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] Memory policy: Data cache writeback
+[    0.000000] cma: Reserved 64 MiB at 0x9a000000
+[    0.000000] OF: reserved mem: 0x9e400000..0x9ebfffff (8192 KiB) nomap non-reusable framebuffer@9e400000
+[    0.000000] CPU: All CPU(s) started in SVC mode.
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000080000000-0x000000009effffff]
+[    0.000000]   HighMem  empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080000000-0x000000009e3fffff]
+[    0.000000]   node   0: [mem 0x000000009e400000-0x000000009ebfffff]
+[    0.000000]   node   0: [mem 0x000000009ec00000-0x000000009effffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080000000-0x000000009effffff]
+[    0.000000] Kernel command line: earlycon=pl011,mmio32,0x32500000 console=ttyAMA0,115200 rdinit=/init panic=-1 loglevel=7 g_cdc.host_addr=[MAC virtual omitido] g_cdc.dev_addr=[MAC virtual omitido] clocksource=apple-wdt-24m
+[    0.000000] printk: log buffer data + meta data: 131072 + 409600 = 540672 bytes
+[    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 126976
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] apple-aic1: aic,1: 192 IRQs, WHOAMI=0, CONFIG=0xe0000001
+[    0.000000] L2C-310 erratum 769419 enabled
+[    0.000000] L2C-310 enabling early BRESP for Cortex-A9
+[    0.000000] L2C-310 full line of zeros enabled for Cortex-A9
+[    0.000000] L2C-310 dynamic clock gating disabled, standby mode disabled
+[    0.000000] L2C-310 cache controller enabled, 8 ways, 128 kB
+[    0.000000] L2C-310: CACHE_ID 0x410000c8, AUX_CTRL 0x46020001
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] s5l8947x: PMGR CPU performance state 2 active (PLL1=0xa0000000, DOUBLER=0x00000001)
+[    0.000000] clocksource: apple-wdt-24m: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 79635851949 ns
+[    0.000120] sched_clock: 32 bits at 24MHz, resolution 41ns, wraps every 89478484971ns
+[    0.000449] Switching to timer-based delay loop, resolution 41ns
+[    0.000676] apple-wdt: 24 MHz watchdog counter registered as clocksource, sched_clock, and delay_timer
+[    0.001033] apple-wdt: restart handler registered (watchdog bite, 1 ms)
+[    0.003444] Console: colour dummy device 80x30
+[    0.004393] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=96000)
+[    0.004807] CPU: Testing write buffer coherency: ok
+[    0.005599] CPU0: Spectre v2: using BPIALL workaround
+[    0.005848] pid_max: default: 32768 minimum: 301
+[    0.008557] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.008831] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.015157] VFS: Finished mounting rootfs on nullfs
+[    0.029663] Setting up static identity map for 0x80100000 - 0x8010003c
+[    0.034745] Memory: 414696K/507904K available (5120K kernel code, 558K rwdata, 1316K rodata, 6144K init, 210K bss, 26900K reserved, 65536K cma-reserved, 0K highmem)
+[    0.041412] devtmpfs: initialized
+[    0.050880] VFP support v0.3: implementor 41 architecture 3 part 30 variant 9 rev 0
+[    0.065187] posixtimers hash table entries: 512 (order: 0, 2048 bytes, linear)
+[    0.065629] futex hash table entries: 256 (3072 bytes on 1 NUMA nodes, total 3 KiB, linear).
+[    0.084269] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.093559] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.096598] thermal_sys: Registered thermal governor 'step_wise'
+[    0.097891] clocksource: apple-aic1-time: mask: 0xffffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.100141] apple-aic1: AIC-TIMER: alias window 0x2000: 1 ms shot fired after 1262 us (CFG was 0xe)
+[    0.101152] apple-aic1: AIC-TIMER: clockevent registered at 24 MHz, rating 400
+[    0.101987] Serial: AMBA PL011 UART driver
+[    0.127356] 32500000.serial: ttyAMA0 MMIO:0x32500000 (irq = 16, base_baud = 0) is a PL011 rev1
+[    0.131305] printk: console [ttyAMA0] enabled
+[    0.131305] printk: console [ttyAMA0] enabled
+[    0.132458] printk: legacy bootconsole [pl11] disabled
+[    0.132458] printk: legacy bootconsole [pl11] disabled
+[    0.151934] usbcore: registered new interface driver usbfs
+[    0.152198] usbcore: registered new interface driver hub
+[    0.152321] usbcore: registered new device driver usb
+[    0.152777] pps_core: LinuxPPS API ver. 1 registered
+[    0.152793] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.152861] PTP clock support registered
+[    0.165842] clocksource: Switched to clocksource apple-wdt-24m
+[    0.190662] NET: Registered PF_INET protocol family
+[    0.191787] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.194988] tcp_listen_portaddr_hash hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.195182] TCP established hash table entries: 4096 (order: 2, 16384 bytes, linear)
+[    0.195261] TCP bind hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.195392] TCP: Hash tables configured (established 4096 bind 4096)
+[    0.196404] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.199016] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.207289] Initialise system trusted keyrings
+[    0.213515] workingset: timestamp_bits=30 (anon: 25) max_order=17 bucket_order=0 (anon: 0)
+[    0.214551] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.215765] NET: Registered PF_ALG protocol family
+[    0.215889] Key type asymmetric registered
+[    0.215938] Asymmetric key parser 'x509' registered
+[    0.216177] io scheduler mq-deadline registered
+[    0.346201] loop: module loaded
+[    0.347316] zram: Added device: zram0
+[    0.351111] UDC core: g_cdc: couldn't find an available UDC
+[    0.352681] NET: Registered PF_PACKET protocol family
+[    0.352925] Key type dns_resolver registered
+[    0.353867] ThumbEE CPU extension supported.
+[    0.353943] Registering SWP/SWPB emulation handler
+[    0.355836] apple-wdt: /dev/watchdog registered (timeout 60 s, max 170 s)
+[    0.363153] Loading compiled-in X.509 certificates
+[    0.378136] s5l8947x-cpufreq: registered PMGR cpufreq driver (212.5 / 425.0 / 850.0 MHz, cur=850000 kHz)
+[    0.378659] clk: Disabling unused clocks
+[    0.413227] Freeing unused kernel image (initmem) memory: 6144K
+[    0.414538] Run /init as init process
+LAB_J33I_EMULADA
+Placa: J33i laboratorio QEMU
+Linux a1469-ram 7.3.11-a1469-r2 #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+MemTotal:         487148 kB
+MemAvailable:     472524 kB
+Raiz em RAM. Alterações serão perdidas ao reiniciar.
+
+Placa: J33i laboratorio QEMU
+Linux a1469-ram 7.3.11-a1469-r2 #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+MemTotal:         487148 kB
+MemAvailable:     472524 kB
+Raiz em RAM. Alterações serão perdidas ao reiniciar.
+Execute diagnostico para conferir o sistema.
+
+
+BusyBox v1.36.1 (Ubuntu 1:1.36.1-6ubuntu3.1) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+a1469-ram# test "$(cat /run/placa)" = "J33i laboratorio QEMU" && test "$(uname -
+r)" = 7.3.11-a1469-r2 && test "$(uname -m)" = armv7l && diagnostico && printf 'A
+PROVADO_%s\n' IDENTIDADE || printf 'FALHA_%s\n' COMANDO
+Placa: J33i laboratorio QEMU
+Linux a1469-ram 7.3.11-a1469-r2 #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+processor	: 0
+model name	: ARMv7 Processor rev 0 (v7l)
+BogoMIPS	: 1700.00
+Features	: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpd32 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc09
+CPU revision	: 0
+
+Hardware	: S5L8947X (Device Tree)
+Revision	: 0000
+              total        used        free      shared  buff/cache   available
+Mem:            476           5         465           5           5         461
+Swap:             0           0           0
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue qlen 1000
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+Sem dispositivo NAND exposto
+rootfs / rootfs rw,size=207732k,nr_inodes=51933 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=207732k,nr_inodes=51933,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+devpts /dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=000 0 0
+tmpfs /run tmpfs rw,nosuid,nodev,relatime,size=16384k,mode=755 0 0
+tmpfs /tmp tmpfs rw,nosuid,nodev,relatime,size=65536k 0 0
+/sys/devices/system/clocksource/clocksource0/current_clocksource = apple-wdt-24m
+/sys/devices/system/clockevents/clockevent0/current_device = apple-aic1-timer
+/sys/class/net/lo/operstate = unknown
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq = 850000
+            CPU0       
+  16:          1  APPLE-AIC1   21 Edge      uart-pl011
+ Err:          0
+APROVADO_IDENTIDADE
+a1469-ram# ls /dev/tty[A-Z]*; ls /sys/class/net; cat /proc/sys/kernel/tainted &&
+ printf 'APROVADO_%s\n' INVENTARIO || printf 'FALHA_%s\n' COMANDO
+/dev/ttyAMA0
+lo
+0
+APROVADO_INVENTARIO
+a1469-ram# test "$(cat /proc/sys/kernel/tainted)" = 0 && printf 'APROVADO_%s\n' 
+TAINT || printf 'FALHA_%s\n' COMANDO
+APROVADO_TAINT
+a1469-ram# test "$(cat /sys/devices/system/clocksource/clocksource0/current_cloc
+ksource)" = apple-wdt-24m && test "$(cat /sys/devices/system/clockevents/clockev
+ent0/current_device)" = apple-aic1-timer && printf 'APROVADO_%s\n' RELOGIOS || p
+rintf 'FALHA_%s\n' COMANDO
+APROVADO_RELOGIOS
+a1469-ram# cat /proc/uptime; sleep 185; cat /proc/uptime && printf 'APROVADO_%s\
+n' TEMPO || printf 'FALHA_%s\n' COMANDO
+1.28 0.25
+186.29 185.18
+APROVADO_TEMPO
+a1469-ram# test ! -e /dev/mtd0 && test ! -e /dev/nand0 && printf 'APROVADO_%s\n'
+ SEM_NAND || printf 'FALHA_%s\n' COMANDO
+APROVADO_SEM_NAND
+a1469-ram# test "$(cat /proc/sys/kernel/tainted)" = 0 && printf 'APROVADO_%s\n' 
+TAINT_FINAL || printf 'FALHA_%s\n' COMANDO
+APROVADO_TAINT_FINAL
+a1469-ram# reboot -f
+[  186.719307] reboot: Restarting system

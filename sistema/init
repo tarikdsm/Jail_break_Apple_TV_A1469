@@ -1,0 +1,47 @@
+#!/bin/sh
+# PID 1 inicial. Nenhum volume persistente é montado.
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+/bin/busybox --install -s /bin
+mount -t devtmpfs devtmpfs /dev || exit 1
+exec </dev/console >/dev/console 2>&1
+mkdir -p /dev/pts /dev/shm
+mount -t proc proc /proc || exit 1
+mount -t sysfs sysfs /sys || exit 1
+mount -t devpts devpts /dev/pts -o mode=0620,gid=5 || exit 1
+mount -t tmpfs -o nosuid,nodev,mode=0755,size=16m tmpfs /run
+mount -t tmpfs -o nosuid,nodev,mode=1777,size=64m tmpfs /tmp
+ln -s /proc/self/fd /dev/fd
+ln -s /proc/self/fd/0 /dev/stdin
+ln -s /proc/self/fd/1 /dev/stdout
+ln -s /proc/self/fd/2 /dev/stderr
+hostname a1469-ram
+ip link set lo up
+model="$(tr -d '\000' </proc/device-tree/model)"
+printf '%s\n' "$model" >/run/placa
+case "$model" in
+    'S5L8947X j33iap')
+        echo 'ATV_RAM_INIT_J33I'
+        console=ttyGS0
+        ;;
+    'V2P-CA9')
+        echo 'TESTE_QEMU_VEXPRESS_INICIADO'
+        console=ttyAMA0
+        ;;
+    *)
+        echo "Placa desconhecida ($model). Acesso remoto desativado."
+        exec /bin/sh
+        ;;
+esac
+{
+    echo "Placa: $model"
+    uname -a
+    awk '/^(MemTotal|MemAvailable):/ {print}' /proc/meminfo
+    echo 'Raiz em RAM. Alterações serão perdidas ao reiniciar.'
+} | tee /etc/motd
+# busybox init supervisiona as sessões e recolhe processos órfãos.
+cat > /etc/inittab <<TABLE
+::sysinit:/sbin/iniciar-rede
+::respawn:/sbin/console-local $console
+::shutdown:/bin/sync
+TABLE
+exec /bin/busybox init

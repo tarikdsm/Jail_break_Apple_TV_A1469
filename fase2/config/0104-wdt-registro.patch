@@ -1,0 +1,18 @@
+Subject: [PATCH] ARM: apple: disarm the watchdog on registration failure
+
+A failed watchdog registration leaves no watchdog-core worker to service
+the hardware. Stop the timer and clear its running flag on this error.
+
+---
+--- a/arch/arm/mach-apple/wdt-dev.c
++++ b/arch/arm/mach-apple/wdt-dev.c
+@@ -88,6 +88,9 @@
+ 
+ 	ret = watchdog_register_device(&apple_wdd);
+ 	if (ret) {
++		/* No watchdog-core worker will be servicing our timer. */
++		apple_wdt_stop(&apple_wdd);
++		clear_bit(WDOG_HW_RUNNING, &apple_wdd.status);
+ 		pr_err("could not register /dev/watchdog: %d\n", ret);
+ 		return ret;
+ 	}

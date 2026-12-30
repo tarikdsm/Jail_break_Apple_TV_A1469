@@ -1,0 +1,90 @@
+{
+  "utc": "2026-12-30 20:07:06 UTC",
+  "origem": "GitHub, busca de código no ramo padrão. Resultados limitados e dependentes da indexação.",
+  "repositorios": [
+    "u-boot/u-boot",
+    "barebox/barebox",
+    "coreboot/coreboot",
+    "tianocore/edk2-platforms",
+    "ipxe/ipxe",
+    "torvalds/linux"
+  ],
+  "consultas": [
+    {
+      "termo": "s5l8947x",
+      "escopo": "todos",
+      "erro": false,
+      "amostra": []
+    },
+    {
+      "termo": "J33iAP",
+      "escopo": "todos",
+      "erro": false,
+      "amostra": []
+    },
+    {
+      "termo": "AppleTV3,2",
+      "escopo": "todos",
+      "erro": false,
+      "amostra": []
+    },
+    {
+      "termo": "A1469",
+      "escopo": "todos",
+      "erro": false,
+      "amostra": [
+        "https://github.com/u-boot/u-boot/blob/af98660d5964864feb70e7a7b5d963725e11c1fd/arch/x86/dts/microcode/m12306a5_00000007.dtsi",
+        "https://github.com/u-boot/u-boot/blob/af98660d5964864feb70e7a7b5d963725e11c1fd/arch/x86/dts/microcode/m12306a8_00000010.dtsi",
+        "https://github.com/u-boot/u-boot/blob/af98660d5964864feb70e7a7b5d963725e11c1fd/lib/mbedtls/external/mbedtls/tests/suites/test_suite_gcm.aes256_en.data"
+      ]
+    },
+    {
+      "termo": "arm",
+      "escopo": "u-boot/u-boot",
+      "erro": false,
+      "amostra": [
+        "https://github.com/u-boot/u-boot/blob/af98660d5964864feb70e7a7b5d963725e11c1fd/include/arm_ffa.h"
+      ]
+    },
+    {
+      "termo": "arm",
+      "escopo": "barebox/barebox",
+      "erro": false,
+      "amostra": [
+        "https://github.com/barebox/barebox/blob/1791be321d4d65779dd392aaf200acaf8ef93fc5/drivers/serial/arm_dcc.c"
+      ]
+    },
+    {
+      "termo": "arm",
+      "escopo": "coreboot/coreboot",
+      "erro": false,
+      "amostra": [
+        "https://github.com/coreboot/coreboot/blob/e28e52d7d54aef69f7c4400caed830d008406b39/payloads/libpayload/configs/defconfig-arm"
+      ]
+    },
+    {
+      "termo": "arm",
+      "escopo": "tianocore/edk2-platforms",
+      "erro": false,
+      "amostra": [
+        "https://github.com/tianocore/edk2-platforms/blob/ebbff00c9f57fd4763deca956976f4c460ec8c13/Platform/ARM/ARM.dec"
+      ]
+    },
+    {
+      "termo": "PXE",
+      "escopo": "ipxe/ipxe",
+      "erro": false,
+      "amostra": [
+        "https://github.com/ipxe/ipxe/blob/280c195e4c592a4445d3f5d96b6465da7b5d03a4/src/doc/pxe_extensions"
+      ]
+    },
+    {
+      "termo": "arm",
+      "escopo": "torvalds/linux",
+      "erro": false,
+      "amostra": [
+        "https://github.com/torvalds/linux/blob/f69035c81d74357401522b7e4275fa6d7f482a85/Documentation/arch/arm/arm.rst"
+      ]
+    }
+  ]
+}

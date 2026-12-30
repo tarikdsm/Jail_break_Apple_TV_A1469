@@ -1,0 +1,13 @@
+#!/bin/sh
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin HOME=/root TERM=vt100
+case "$1" in ttyGS0|ttyAMA0) ;; *) exit 1 ;; esac
+while [ ! -c "/dev/$1" ]; do sleep 1; done
+exec <"/dev/$1" >"/dev/$1" 2>&1
+printf '\n'
+cat /etc/motd
+[ ! -r /run/host.pub ] || cat /run/host.pub
+echo 'Execute diagnostico para conferir o sistema.'
+cd /root || exit 1
+export PS1='a1469-ram# '
+# O init do BusyBox já criou a sessão. Um segundo setsid deixaria shells órfãos.
+exec /bin/sh -i

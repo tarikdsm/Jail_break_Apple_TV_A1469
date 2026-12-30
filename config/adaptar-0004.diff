@@ -1,0 +1,11 @@
+--- a/0004-arm-alignment-fixup-user-addresses-from-kernel-mode.patch
++++ b/0004-arm-alignment-fixup-user-addresses-from-kernel-mode.patch
+@@ -46,6 +46,6 @@
+  
+ -	if (user_mode(regs)) {
+ +	if (user_mode(regs) || addr < TASK_SIZE) {
+- 		unsigned int __ua_flags = uaccess_save_and_enable();
++ 		ua_flags = uaccess_save_and_enable();
++ 		ua_saved = true;
+  		for (regbits = REGMASK_BITS(instr), rd = 0; regbits;
+- 		     regbits >>= 1, rd += 1)

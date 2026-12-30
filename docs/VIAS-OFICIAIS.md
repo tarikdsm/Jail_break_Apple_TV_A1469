@@ -1,0 +1,63 @@
+# É possível iniciar Linux na A1469 mantendo as verificações de assinatura?
+
+**Parecer técnico de 30/12/2026 · Consulta de documentação e catálogos públicos · Horários em UTC**
+
+**Não encontrei uma via pública e reproduzível para iniciar Linux na Apple TV A1469 de fábrica mantendo as verificações de assinatura.** Há duas limitações específicas desta geração. O Apple Configurator dá suporte apenas à instalação de perfis, e o chip A5 não tem o hardware usado nos Macs atuais para o proprietário autorizar localmente outro sistema. Os catálogos da Apple que ainda reconhecem o modelo oferecem software da Apple.
+
+Isso permite encerrar a tentativa **pelas interfaces oficiais examinadas**. A pesquisa não prova que toda solução concebível exigiria quebrar uma assinatura. Uma imagem ou um carregador compatível fornecido por uma entidade em que a placa já confia mudaria a conclusão. Não identifiquei um serviço público para obter essa autorização para o kernel do projeto.
+
+## Qual é a evidência específica da unidade?
+
+A [leitura física da placa](../registros/aparelho-20261230T191626Z.json) e a [consulta ao fim da primeira rodada](../registros/estado-final.log) identificaram `AppleTV3,2`, `J33iAP`, `8.4.4`, compilação `12H1006` e `iBoot-2261.30.37`. A [Apple distingue a revisão A pelo número A1469](https://support.apple.com/pt-br/101605). A [ficha técnica da terceira geração](https://support.apple.com/pt-br/112429) registra o A5 de um núcleo e a porta micro-USB de serviço.
+
+O [guia da geração publicado em 2012, p. 9](https://cdsassets.apple.com/live/6GJYWVAV/start/ma1607_apple_tv_3rd_gen_setup.pdf#page=9) descreve o uso da porta para diagnóstico. A [p. 32 do mesmo guia](https://cdsassets.apple.com/live/6GJYWVAV/start/ma1607_apple_tv_3rd_gen_setup.pdf#page=32) descreve a restauração por iTunes. Esse guia antecede a revisão A. O suporte atual [ainda identifica o micro-USB na terceira geração](https://support.apple.com/pt-br/108807) e [explica o que a restauração reinstala](https://support.apple.com/pt-br/108897).
+
+O [teste físico da primeira rodada](../registros/afc-20261230T191628Z.json) demonstrou que os arquivos sobrevivem ao desligamento. O aparelho voltou ao software Apple. O reinício normal não indicou um kernel diferente e não houve envio de imagem Linux ao serviço de restauração. **Nenhuma rejeição de assinatura foi observada diretamente.** Esta investigação consultou documentos, catálogos e registros existentes, sem interagir com a placa.
+
+## O que a própria Apple ainda oferece ao modelo?
+
+Foi importante comparar quatro fontes. As duas primeiras não incluem o A1469, mas as outras duas ainda o identificam. A Apple explica a finalidade dos servidores [GDMF e MESU](https://support.apple.com/pt-br/101555) e o papel do [serviço de consulta de atualizações na gestão dos dispositivos](https://developer.apple.com/documentation/devicemanagement/deploying-software-updates-using-declarative-management).
+
+| Fonte consultada | Resultado em 30/12/2026 | Alcance |
+|---|---|---|
+| [Catálogo GDMF](https://gdmf.apple.com/v2/pmv) | 4 registros de `PublicAssetSets` e 16 de `AssetSets` incluíam ao menos uma Apple TV. Os modelos encontrados começaram em `AppleTV5,3`. | Sem `AppleTV3,2` ou `12H1006` no conjunto usado para atualizações gerenciadas. As duas categorias podem se sobrepor. |
+| [Catálogo MESU para TV](https://mesu.apple.com/assets/tv/com_apple_MobileAsset_SoftwareUpdate/com_apple_MobileAsset_SoftwareUpdate.xml) | 38 registros. Os identificadores de Apple TV encontrados foram `AppleTV5,3` e `AppleTV6,2`. | A ausência da revisão A neste arquivo isolado é inconclusiva. |
+| [Catálogo MESU geral](https://mesu.apple.com/assets/com_apple_MobileAsset_SoftwareUpdate/com_apple_MobileAsset_SoftwareUpdate.xml) | De 2.532 registros, 12 continham `AppleTV3,2` em `SupportedDevices`. Todos indicavam `OSVersion 8.4.4`, `Build 12H1006` e `SUPublisher Apple Inc.`. | Há pré-requisitos de origem diferentes para o mesmo destino. A versão de destino coincide com a que o aparelho já executa. |
+| [Catálogo de versões do iTunes](https://itunes.apple.com/check/version) | No ramo `MobileDeviceSoftwareVersionsByVersion`, os registros de `AppleTV3,2` apontavam para três compilações distintas de restauração da Apple, `10B809`, `12H606` e `12H1006`. | A presença de uma referência de catálogo não comprova a autorização de uma restauração hoje. |
+
+**Por que aparecem três números de versão?** No ramo `17` do catálogo do iTunes, o registro `Unknown` do produto informa `ProductVersion 8.4.7`, mas o nome do arquivo referenciado contém `8.4.3`. O catálogo MESU geral e o diagnóstico físico coincidem em `8.4.4`. Todos esses registros de interesse apontam para `12H1006`. Para identificar a unidade, o projeto usa o par `AppleTV3,2` e `12H1006` e mantém a versão lida nela. O nome comercial Apple TV Software 7.9 vem da [tabela histórica de atualizações](https://theapplewiki.com/wiki/OTA_Updates/Apple_TV/7.9).
+
+Nenhuma imagem foi baixada. Não foram consultados serviços de autorização de instalação, nem enviados números de série ou identificadores individuais. Os catálogos indicam disponibilidade de metadados. Não testam a execução de um arquivo.
+
+## Quais alternativas foram consideradas?
+
+| Possibilidade | Constatação e efeito sobre a decisão |
+|---|---|
+| Usar um Mac com Apple Configurator | O [manual geral de atualizações](https://support.apple.com/pt-br/guide/apple-configurator-mac/cad789a3f0bd/mac) menciona imagens IPSW. A [tabela de requisitos por aparelho](https://support.apple.com/pt-br/guide/apple-configurator-mac/cadbf9a73b/mac) restringe a Apple TV de terceira geração à instalação de perfis. A [tabela de conteúdo aceito](https://support.apple.com/pt-br/guide/apple-configurator-mac/cad451d02ef/mac) e as [notas de versão](https://support.apple.com/pt-br/109517) corroboram esse escopo. Um Mac não resolve a carga do kernel neste modelo. |
+| Instalar um perfil ou certificado de administração | O [guia de implantação de 2013, p. 36](https://www.apple.com/au/education/docs/ios_6_education_deployment_guide.pdf#page=36) já tratava de Wi-Fi, 802.1X e proxy HTTP. A Apple [documenta o uso de perfis por USB na terceira geração](https://support.apple.com/en-us/100500). A [lista de perfis da Apple TV](https://support.apple.com/pt-br/guide/deployment/depf5ea47568/web) e os [usos de certificados](https://support.apple.com/pt-br/guide/deployment/dep91d2eb26/web) não oferecem inscrição de uma chave de inicialização do dono. A [política de extensão de kernel](https://support.apple.com/pt-br/guide/deployment/dep88f99b98a/web) da documentação de gestão se aplica a Macs. |
+| Gerenciar atualizações por rede ou recuperar com iPhone | As rotinas de [preparação por Ethernet](https://support.apple.com/pt-br/guide/apple-configurator-mac/cada1ba9dab1/mac) citam HD e 4K. O [comando de atualização gerenciada](https://developer.apple.com/documentation/devicemanagement/schedule-os-update-command) exige supervisão e seleciona atualizações do sistema. A [recuperação com iPhone](https://support.apple.com/pt-br/105014) exige pelo menos uma Apple TV HD com tvOS 17. |
+| Assinar o kernel como desenvolvedor ou empresa | A Apple [lançou o tvOS e sua loja no aparelho A8 de 2015](https://www.apple.com/newsroom/2015/09/09Apple-Brings-Innovation-Back-to-Television-with-The-All-New-Apple-TV/). A [terceira geração não dispõe da App Store](https://support.apple.com/pt-br/102348). Os [certificados de desenvolvedor](https://developer.apple.com/help/account/certificates/certificates-overview/), o [provisionamento de apps](https://developer.apple.com/help/account/provisioning-profiles/create-a-development-provisioning-profile) e o [programa empresarial](https://developer.apple.com/programs/enterprise/) cobrem software de aplicação. A [verificação de apps ocorre com o kernel já iniciado](https://support.apple.com/pt-br/guide/security/sec7c917bf14/web). Não foi identificado um certificado de desenvolvedor para autorizar o kernel de partida da J33iAP. |
+| Usar a autorização do proprietário oferecida nos Macs | A [política de inicialização do Mac com Apple Silicon](https://support.apple.com/pt-br/guide/security/sec7d92dc49f/web) prevê objetos de inicialização assinados localmente pelo Secure Enclave. A [relação de modelos com esse componente](https://support.apple.com/pt-br/guide/security/sec59b0b31ff/web) começa na Apple TV HD. A A1469 é anterior. Essa via específica depende de hardware ausente. A presença do componente em gerações posteriores, por si só, também não as torna Macs. |
+| Inicializar por pendrive ou Ethernet | As opções de [mídia externa em Macs com T2](https://support.apple.com/pt-br/102522) e [NetBoot em Macs compatíveis](https://support.apple.com/pt-br/102603) são próprias daqueles computadores. Não localizei seletor de disco, PXE ou NetBoot documentado para a A1469. A [raiz NFS demonstrada no Cascadia](https://github.com/evnchn-agentic/Project-Cascadia/commit/2f28776ca47d6b9e856138e59e88497b06db4838) depende de um kernel em execução para montar os arquivos pela rede. |
+| Licenciar um acessório, usar hardware de pesquisa ou virtualizar | O [MFi](https://mfi.apple.com/en/how-it-works) trata de acessórios. O [programa de dispositivos de pesquisa](https://security.apple.com/research-device) oferece iPhones especiais de propriedade da Apple. O [framework Virtualization](https://developer.apple.com/documentation/virtualization) oferece Linux convidado em Macs. Nenhum desses programas documenta a substituição do sistema nesta unidade de varejo. |
+
+## Até onde chega a conclusão
+
+A Apple inclui a Apple TV na [arquitetura de integridade comum](https://support.apple.com/pt-br/guide/security/sec114e4db04/web). Os detalhes publicados sobre [verificação do kernel no iPad e iPhone](https://support.apple.com/pt-br/guide/security/secb3000f149/web) e [autorização de atualizações](https://support.apple.com/pt-br/guide/security/secf683e0b36/web) ajudam a distinguir assinaturas de sistema e de aplicativo. São documentação de família, sem especificar todos os estágios do firmware desta placa de 2013.
+
+**Requisito técnico pendente.** Um caminho compatível precisaria identificar expressamente a `AppleTV3,2`, demonstrar como a plataforma aceita o primeiro código de partida com as verificações ativas e entregar o controle ao Linux. O [mantenedor do Velliangiri](https://github.com/codetiger/velliangiri/issues/1#issuecomment-7075212975) explicou que a primeira etapa ficou fora do código que publicou. Os [relatos de outras bancadas](PESQUISA.md) mostram o valor dos drivers, sem demonstrar uma instalação pela interface oficial desta unidade.
+
+Mesmo com um caminho de partida, seria preciso comprovar execução no hardware, repetir a partida a frio sem assistência e validar o armazenamento e as dependências do sistema substituto. Apagar agora o software Apple retiraria os serviços usados para diagnóstico e cópia sem resolver a primeira etapa. O dono determinou que a remoção só ocorra depois do sucesso físico. O parecer diz respeito à compatibilidade técnica das rotas consultadas e não avalia os direitos legais do proprietário.
+
+## Registro verificável das consultas
+
+A coleta ocorreu entre 19:48 e 19:53 UTC. Na primeira conexão ao GDMF, o cliente recusou o certificado antes de ler o catálogo. Foram conferidas as três raízes públicas da [PKI da Apple](https://www.apple.com/certificateauthority/) com os SHA-256 da [lista oficial de certificados](https://support.apple.com/pt-br/103252). Um contexto TLS isolado em memória manteve a exigência de certificado válido e a verificação do nome do servidor. Não houve alteração de confiança no servidor nem na Apple TV.
+
+A única leitura bem-sucedida do GDMF retornou HTTP 200. A contagem percorreu os campos `SupportedDevices` do JSON. Para os três arquivos de propriedades, o Python leu os bytes em memória com `plistlib`. No MESU, filtrou `Assets` pela presença exata do identificador em `SupportedDevices`. No iTunes, leu as versões em `MobileDeviceSoftwareVersions` de cada ramo, restringindo os registros a `AppleTV3,2`. A segunda leitura desses três catálogos entre 19:52:55 e 19:52:57 confirmou os mesmos hashes. As fontes são dinâmicas e podem mudar.
+
+| Hora UTC | Metadados | Bytes | SHA-256 do corpo HTTP recebido |
+|---|---|---:|---|
+| 19:51:51 | GDMF | 80.685 | `8550c0706ca0fef578b5d3c79aabad30ed736a31607bf7d33ee51e18d806b576` |
+| 19:52:25 | MESU TV | 99.838 | `e473e2e8b17ad64827c386bd1e567fb304fef9f5ce915d39a50f8acb76e03d9c` |
+| 19:52:26 | iTunes | 6.426.660 | `9674308d20066f7bc4c305a2a2f2c4fc18ee2fa2593f166c3b37c1c0f8e44e40` |
+| 19:52:32 | MESU geral | 7.093.169 | `0d8dc39210fc4c85887fd06c9b4e7ec4329de5ed92ea7f8c6bb391c2f62e0c0f` |

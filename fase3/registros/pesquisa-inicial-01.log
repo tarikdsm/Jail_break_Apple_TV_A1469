@@ -1,0 +1,61 @@
+2026-12-30T21:44:44Z
+Executor: Kimi K3.1 Pro
+Escopo: pesquisa documental; nenhum acesso de escrita à Apple TV.
+
+FONTES PRIMÁRIAS E REVISÕES
+
+Blackb0x
+https://github.com/NSSpiral/Blackb0x/commit/226a1e64f529dfcb510e356e2ec3f05c4be92b63
+README declara Apple TV 3,2 (A1469), 8.4.x untethered. O fluxo completo altera o sistema e instala SSH/launch daemons/untether. Não será o primeiro caminho.
+DeviceManager.m contém CPID 0x8947, large_leak=626 e overwrite_offset=0x660.
+Libraries/libbootkit/{libbootkit.c,config.h,payload/payload.S} contém construção do comando e salto.
+Source/MainView.m usa build 10B329a para o ambiente de instalação, não o build instalado.
+Source/Patcher.mm depende de hdiutil/macOS para o ramdisk.
+
+ipwndfu
+https://github.com/axi0mX/ipwndfu/commit/0e28932ec6a2a570b10fd77e50bda4216418cd98
+README documenta macOS/Linux, libusb/PyUSB e USB direto.
+checkm8.py contém CPID 0x8947 / iBoot-1458.2.
+device_platform.py descreve ARMv7, SRAM e DRAM.
+usbexec.py oferece exec, memc e mems.
+A opção --boot do ipwndfu original não é uma rota genérica para este CPID; usar o protocolo libbootkit.
+
+checkm8_bootkit
+https://github.com/NyanSatan/checkm8_bootkit/commit/030a4f2872511d965ae4a160d00aa9996e088021
+src/main.c: build/checkm8_bootkit boot stage1.raw.
+src/libbootkit/{boot.c,protocol.c,config.h}: comando e configuração S5L8947X.
+Host oficial limitado a macOS/iOS por IOKit/lilirecovery.
+
+CONFIGURAÇÃO S5L8947X PUBLICADA
+
+load address SRAM: 0x34000000
+loadsize: 0x2c000
+imagem máxima bootkit 030a4f2: 0x2bf4c bytes (180044)
+DRAM base: 0x80000000
+SecureROM base: 0x3f000000, tamanho 0x10000
+memmove: 0x9a3c
+platform_get_boot_trampoline: 0x6c75
+platform_bootprep: 0x4eb1
+usb_quiesce_no_free: 0x324d
+interrupt_mask_all: 0xd89
+timer_stop_all: 0xa339
+clocks_quiesce: 0x5a89
+enter_critical_section: 0x6055
+arch_cpu_quiesce: 0x6c45
+
+O raw esperado começa com uint32 little-endian 0xEA00000E (bytes 0e 00 00 ea), branch ARM para +0x40. O stub move a imagem para loadaddr, prepara o boot trampoline, desativa USB/timers/interrupções/clocks e entrega R0=loadaddr, R1=R2=R3=0.
+
+LIMITES E DECISÃO
+
+A primitiva de execução é independente do build 12H1006 porque ocorre na SecureROM.
+Não há integração pública pronta entre libbootkit e o bundle Velliangiri.
+O bundle de 4630176 bytes não cabe na carga única em SRAM.
+Primeiro ensaio: payload mínimo volátil, sem NAND.
+Segundo ensaio: escrever/verificar bundle em DRAM e saltar com shim.
+Não usar ipwndfu --demote, flash-nor, restored/idevicerestore nem instalação untethered.
+Não montar disk0s1s1/disk0s1s2.
+Nenhuma afirmação de boot Linux físico até evidência no console do aparelho.
+
+FALHAS DE PESQUISA PARALELA
+
+As tarefas ses_d37165f02ffe6v9G1CvyqtpTcV (Cascadia) e ses_d37165ef5ffeHgR2qO2TZsmg0d (stage-1 Velliangiri) falharam antes da pesquisa por limite de créditos do serviço de agentes. Nenhum resultado foi inferido dessas tarefas.

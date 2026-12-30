@@ -1,0 +1,6 @@
+Teste QEMU, sem Apple TV física. Início UTC 20261230-201941
+SHA256 zImage = 1182b489c80ccebeca81f2724ca655b35688dd7e76cbdedf623f3716e58ec9d8
+Somente console. Sem interface de rede e sem acesso à chave do projeto.
+Prompt em 2.50 s de tempo real do host.
+OK. Console, CPU ARMv7, placa virtual, diagnóstico, desligamento sem usar SSH.
+Console em fase2/registros/ssh-local-20261230-201941.log

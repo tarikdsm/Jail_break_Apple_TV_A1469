@@ -1,0 +1,24 @@
+Executor: Kimi K3.1 Pro
+Ação: pwn-native; nenhuma escrita NAND solicitada.
+Executor: Kimi K3.1 Pro; checkm8 nativo, sem escrita NAND.
+CPID 8947 e SRTG iBoot-1458.2 confirmados.
+Fase 1: preparação do heap.
+Primeiro STALL: -9 (esperado LIBUSB_ERROR_PIPE=-2)
+Primeiro LEAK: -7 (esperado LIBUSB_ERROR_TIMEOUT=-7)
+Heap: 100/626
+Heap: 200/626
+Heap: 300/626
+Heap: 400/626
+Heap: 500/626
+Heap: 600/626
+Primeiro NO_LEAK: -7 (esperado LIBUSB_ERROR_TIMEOUT=-7)
+Reset USB: 0
+Fase 2: transferência assíncrona e DFU_ABORT.
+Transferência assíncrona: 0 bytes
+Fase 3: overwrite e payload.
+STALL da fase 3: -9
+LEAK da fase 3: -7
+Payload: retorno USB -7; reset para execução.
+Reset USB: -5
+Unidade não reencontrada na fase final
+RuntimeError: checkm8-native retornou 1

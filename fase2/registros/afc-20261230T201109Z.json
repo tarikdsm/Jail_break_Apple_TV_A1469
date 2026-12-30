@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-30T20:11:09Z",
+  "modo": "somente reler e conferir",
+  "diretorio_AFC": "/Linux-A1469",
+  "arquivos": [
+    {
+      "arquivo": "zImage",
+      "bytes": 4913968,
+      "sha256_local": "b5445b34de60eb964d201dc2efaa238bd883a6e902ac29efd3a000b54387018c",
+      "sha256_relido": "b5445b34de60eb964d201dc2efaa238bd883a6e902ac29efd3a000b54387018c",
+      "identico": true
+    },
+    {
+      "arquivo": "s5l8947x-j33iap.dtb",
+      "bytes": 11210,
+      "sha256_local": "88e8536fb89cb1b525873f905bb12176601f3e9df72a8474dca45c7521e9b664",
+      "sha256_relido": "88e8536fb89cb1b525873f905bb12176601f3e9df72a8474dca45c7521e9b664",
+      "identico": true
+    },
+    {
+      "arquivo": "boot-bundle-s5l8947x-j33iap.bin",
+      "bytes": 4958432,
+      "sha256_local": "0153b161d4b3a18da45cef09b16319631a33f5701bcb624287a8fe31f6f0bf8a",
+      "sha256_relido": "0153b161d4b3a18da45cef09b16319631a33f5701bcb624287a8fe31f6f0bf8a",
+      "identico": true
+    },
+    {
+      "arquivo": "LEIA-ME.txt",
+      "bytes": 885,
+      "sha256_local": "4ae1e4c35fd3054ee1643c1f8d7f13bb53d34420e54b545b80df940a31472f4b",
+      "sha256_relido": "4ae1e4c35fd3054ee1643c1f8d7f13bb53d34420e54b545b80df940a31472f4b",
+      "identico": true
+    },
+    {
+      "arquivo": "SHA256SUMS",
+      "bytes": 335,
+      "sha256_local": "239ebce6833fed239260316e632c1a87559a7231c1d000413a6bb57517c91b73",
+      "sha256_relido": "239ebce6833fed239260316e632c1a87559a7231c1d000413a6bb57517c91b73",
+      "identico": true
+    }
+  ],
+  "inicializacao_modificada": false,
+  "modelo": "AppleTV3,2",
+  "livre_antes_bytes": 4727578624,
+  "total_bytes": 9884830,
+  "resultado": "Cópia de dados íntegra. Não comprova boot."
+}

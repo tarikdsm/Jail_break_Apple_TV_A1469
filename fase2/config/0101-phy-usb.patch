@@ -1,0 +1,29 @@
+Subject: [PATCH] phy: apple-s5l: propagate USB register mapping errors
+
+Distinguish optional register blocks from present resources that failed
+to map. A failed mapping of a declared block must abort the probe.
+
+---
+--- a/drivers/phy/phy-apple-s5l-usb.c
++++ b/drivers/phy/phy-apple-s5l-usb.c
+@@ -329,13 +329,18 @@
+ 	if (platform_get_resource(pdev, IORESOURCE_MEM, 1)) {
+ 		p->usbcplx = devm_platform_ioremap_resource(pdev, 1);
+ 		if (IS_ERR(p->usbcplx))
+-			p->usbcplx = NULL;
++			return dev_err_probe(&pdev->dev, PTR_ERR(p->usbcplx),
++					     "cannot map USB complex\n");
+ 	}
+ 
+ 	/* dwc2 PCGCCTL sits inside the dwc2 register block: map, don't request */
+ 	r = platform_get_resource(pdev, IORESOURCE_MEM, 2);
+-	if (r)
++	if (r) {
+ 		p->pcgcctl = devm_ioremap(&pdev->dev, r->start, resource_size(r));
++		if (!p->pcgcctl)
++			return dev_err_probe(&pdev->dev, -ENOMEM,
++					     "cannot map DWC2 PCGCCTL\n");
++	}
+ 
+ 	platform_set_drvdata(pdev, p);
+ 

@@ -1,0 +1,33 @@
+Subject: [PATCH] ARM: apple: simulate a busy watchdog in the test fixture
+
+Restrict this failure injection to the synthetic QEMU machine with a
+dedicated device-tree property. Apply only in the laboratory build to
+exercise the registration error path and check clock continuity.
+
+---
+--- a/arch/arm/mach-apple/wdt-dev.c
++++ b/arch/arm/mach-apple/wdt-dev.c
+@@ -8,6 +8,7 @@
+ #include <linux/init.h>
+ #include <linux/kernel.h>
+ #include <linux/module.h>
++#include <linux/of.h>
+ #include <linux/types.h>
+ #include <linux/watchdog.h>
+ 
+@@ -86,7 +87,14 @@
+ 	apple_wdt_start(&apple_wdd);
+ 	set_bit(WDOG_HW_RUNNING, &apple_wdd.status);
+ 
+-	ret = watchdog_register_device(&apple_wdd);
++	/* Simulate a registration failure on the synthetic test machine only. */
++	if (of_machine_is_compatible("laboratorio,j33i-virtual") &&
++	    of_property_read_bool(of_root, "laboratorio,simula-falha-wdt")) {
++		pr_info("WDT_LAB_EBUSY\n");
++		ret = -EBUSY;
++	} else {
++		ret = watchdog_register_device(&apple_wdd);
++	}
+ 	if (ret) {
+ 		/* No watchdog-core worker will be servicing our timer. */
+ 		apple_wdt_stop(&apple_wdd);

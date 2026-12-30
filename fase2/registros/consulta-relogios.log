@@ -1,0 +1,38 @@
+Wed Dec 30 19:49:09 UTC 2026
+pmgr
+{'clock-gates': 8, 'clock-ids': 8, 'device-clocks': 4136, 'device-clocks-max': 4, 'device-clocks-min': 4, 'device_type': 6, 'voltage-states0': 16, 'voltage-states1': 24}
+clock-gates 790000007a000000
+clock-ids 3c0100003d010000
+ethernet
+{'clock-gates': 4, 'clock-ids': 4, 'device_type': 9, 'function-device_reset': 12}
+clock-gates 6d000000
+clock-ids 2c010000
+ethernet/ethphy0
+{'device_type': 7, 'function-phy_reset': 16}
+usb0-complex
+{'clock-gates': 20, 'clock-ids': 4, 'device_type': 12, 'function-usb20_reset': 12, 'phy-id': 4}
+clock-gates 4200000043000000440000000000000041000000
+clock-ids 24010000
+phy-id 00000000
+otgphyctrl0
+{'clock-ids': 4, 'clock-mask': 4, 'device_type': 11, 'phy-id': 4, 'phy-tuning-val': 4, 'phy-version': 4, 'ref-clock-sel': 4, 'uotgtune1-device': 4, 'uotgtune1-host': 4, 'uotgtune2-device': 4, 'uotgtune2-host': 4}
+clock-ids 05000000
+uotgtune1-device 49030000
+uotgtune2-device f36f0000
+phy-id 00000000
+i2c0/pmu
+{'device_type': 21, 'event_name-gpio3': 5, 'event_name-gpio6': 3, 'event_name-gpio7': 10, 'function-panic_reset': 12}
+hdmi
+{'clock-gates': 4, 'clock-ids': 4, 'device_type': 5, 'function-device_reset': 12, 'phy-cfg': 10000, 'power-gates': 4}
+clock-gates 6b000000
+power-gates 6b000000
+clock-ids 26010000
+rgbout
+{'clock-gates': 8, 'clock-ids': 4, 'device_type': 7, 'minimum-frequency': 8, 'power-gates': 4}
+clock-gates 690000006a000000
+power-gates 69000000
+clock-ids 26010000
+uart1
+{'clock-gates': 4, 'clock-ids': 8, 'device_type': 5}
+clock-gates 59000000
+clock-ids 3001000004000000

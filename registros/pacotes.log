@@ -1,0 +1,45 @@
+gpgv: Signature made Wed Dec 30 16:47:24 2026 UTC
+gpgv:                using RSA key F6ECB3762474EDA9D21B7022871920D1991BC93C
+gpgv: Signature made Thu Apr 23 17:07:30 2026 UTC
+gpgv:                using RSA key F6ECB3762474EDA9D21B7022871920D1991BC93C
+gpgv: Good signature from "Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>"
+gpgv: Good signature from "Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>"
+gpgv: Signature made Thu Apr 25 15:11:21 2024 UTC
+gpgv:                using RSA key F6ECB3762474EDA9D21B7022871920D1991BC93C
+gpgv: Good signature from "Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>"
+Índice verificado noble-updates-main-armhf.xz
+Índice verificado resolute-main-amd64.xz
+Índice verificado noble-main-armhf.xz
+Índice verificado noble-updates-universe-armhf.xz
+Índice verificado noble-universe-armhf.xz
+Índice verificado resolute-universe-amd64.xz
+busybox-static 1:1.36.1-6ubuntu3.1 
+dropbear-bin 2022.83-4 libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libtomcrypt1 (>= 1.18.2), libtommath1 (>= 1.2.0), zlib1g (>= 1:1.1.4)
+libc6 2.39-0ubuntu8.14 libgcc-s1
+libcrypt1 1:4.4.36-4build1 libc6 (>= 2.38)
+libgcc-s1 14.2.0-4ubuntu2~24.04.2 gcc-14-base (= 14.2.0-4ubuntu2~24.04.2), libc6 (>= 2.34)
+libgmp10 2:6.3.0+dfsg-2ubuntu6.1 libc6 (>= 2.38)
+libtomcrypt1 1.18.2+dfsg-7build1 libc6 (>= 2.4), libgmp10 (>= 2:6.3.0+dfsg), libtommath1 (>= 1.1.0)
+libtommath1 1.2.1-2build1 libc6 (>= 2.25)
+zlib1g 1:1.3.dfsg-3.1ubuntu2.3 libc6 (>= 2.4)
+SHA256 OK busybox-static_1.36.1-6ubuntu3.1_armhf.deb
+SHA256 OK dropbear-bin_2022.83-4_armhf.deb
+SHA256 OK libc6_2.39-0ubuntu8.14_armhf.deb
+SHA256 OK libcrypt1_4.4.36-4build1_armhf.deb
+SHA256 OK libgcc-s1_14.2.0-4ubuntu2~24.04.2_armhf.deb
+SHA256 OK libgmp10_6.3.0+dfsg-2ubuntu6.1_armhf.deb
+SHA256 OK libtomcrypt1_1.18.2+dfsg-7build1_armhf.deb
+SHA256 OK libtommath1_1.2.1-2build1_armhf.deb
+SHA256 OK zlib1g_1.3.dfsg-3.1ubuntu2.3_armhf.deb
+libimobiledevice-1.0-6 1.4.0-1build1 libc6 (>= 2.38), libimobiledevice-glue-1.0-0 (>= 1.3.0), libplist-2.0-4 (>= 2.5.0), libssl3t64 (>= 3.0.0), libusbmuxd-2.0-7 (>= 2.1.0)
+libimobiledevice-glue-1.0-0 1.3.2-2build1 libc6 (>= 2.38), libplist-2.0-4 (>= 2.7.0)
+libimobiledevice-utils 1.4.0-1build1 libc6 (>= 2.38), libimobiledevice-1.0-6 (>= 1.4.0), libimobiledevice-glue-1.0-0 (>= 1.3.0), libplist-2.0-4 (>= 2.7.0), libtatsu0 (>= 1.0.5), libusbmuxd-2.0-7 (>= 2.1.0)
+libplist-2.0-4 2.7.0+git20250820-1build1 libc6 (>= 2.38)
+libtatsu0 1.0.5-2 libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libplist-2.0-4 (>= 2.6.0)
+libusbmuxd-2.0-7 2.1.1-1 libc6 (>= 2.38), libimobiledevice-glue-1.0-0 (>= 1.3.0), libplist-2.0-4 (>= 2.3.0)
+SHA256 OK libimobiledevice-1.0-6_1.4.0-1build1_amd64.deb
+SHA256 OK libimobiledevice-glue-1.0-0_1.3.2-2build1_amd64.deb
+SHA256 OK libimobiledevice-utils_1.4.0-1build1_amd64.deb
+SHA256 OK libplist-2.0-4_2.7.0+git20250820-1build1_amd64.deb
+SHA256 OK libtatsu0_1.0.5-2_amd64.deb
+SHA256 OK libusbmuxd-2.0-7_2.1.1-1_amd64.deb

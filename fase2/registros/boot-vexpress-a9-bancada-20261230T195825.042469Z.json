@@ -1,0 +1,16 @@
+{
+  "data_utc": "20261230T195825.042469Z",
+  "maquina": "vexpress-a9",
+  "perfil": "bancada",
+  "usb": false,
+  "duracao": 2,
+  "resultado": "aprovado",
+  "zImage": "c42fa9158d87b95d800f057c450f3263b01e0094dde61067fa1c86e371cfb701",
+  "dtb": "616dda6a9e51f9791a343360a97fee5d19a12e8b0c8ccf549abcd16277c16dd9",
+  "qemu": "a510d6628fee86bbffc41e8c828b9bfdab83c771583c01f2dcd0abe8013f8615",
+  "versao": "7.3.11-a1469-lab",
+  "prompt_s": 2.605,
+  "saida_qemu": 0,
+  "tempo_real_s": 5.276,
+  "sha256_log": "b93bc77c857fc1ee54ecfc1841e82e51eb15db33fbf217f0d481fd64af0b61d1"
+}

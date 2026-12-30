@@ -1,0 +1,63 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 7.3.11-a1469-ram (linux@a1469) (arm-linux-gnueabihf-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 2026-12-30 00:00:00 UTC
+[    0.000000] CPU: ARMv7 Processor [410fc090] revision 0 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT nonaliasing instruction cache
+[    0.000000] OF: fdt: Machine model: V2P-CA9
+[    0.000000] earlycon: pl11 MMIO32:0x10009000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] printk: debug: ignoring loglevel setting.
+[    0.000000] Memory policy: Data cache writeback
+[    0.000000] cma: Reserved 64 MiB at 0x7c000000
+[    0.000000] Reserved memory: created DMA memory pool at 0x4c000000, size 8192 KiB
+[    0.000000] OF: reserved mem: initialized node vram@4c000000, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x4c000000..0x4c7fffff (8192 KiB) nomap non-reusable vram@4c000000
+[    0.000000] ------------[ cut here ]------------
+[    0.000000] WARNING: arch/arm/kernel/devtree.c:129 at arm_dt_init_cpu_maps+0xd0/0x118, CPU#0: swapper/0
+[    0.000000] DT /cpu 2 nodes greater than max cores 1, capping them
+[    0.000000] CPU: 0 UID: 0 PID: 0 Comm: swapper Not tainted 7.3.11-a1469-ram #1 VOLUNTARY 
+[    0.000000] Hardware name: ARM-Versatile Express
+[    0.000000] Call trace: 
+[    0.000000]  unwind_backtrace from show_stack+0x10/0x14
+[    0.000000]  show_stack from dump_stack_lvl+0x38/0x48
+[    0.000000]  dump_stack_lvl from __warn+0x88/0xf8
+[    0.000000]  __warn from warn_slowpath_fmt+0x98/0xc8
+[    0.000000]  warn_slowpath_fmt from arm_dt_init_cpu_maps+0xd0/0x118
+[    0.000000]  arm_dt_init_cpu_maps from setup_arch+0x3c0/0x448
+[    0.000000]  setup_arch from start_kernel+0x60/0x788
+[    0.000000]  start_kernel from 0x0
+[    0.000000] ---[ end trace 0000000000000000 ]---
+[    0.000000] CPU: All CPU(s) started in SVC mode.
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000060000000-0x000000007fffffff]
+[    0.000000]   HighMem  empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000060000000-0x000000007fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000060000000-0x000000007fffffff]
+[    0.000000] pcpu-alloc: s0 r0 d32768 u32768 alloc=1*32768
+[    0.000000] pcpu-alloc: [0] 0 
+[    0.000000] Kernel command line: earlycon=pl011,mmio32,0x10009000 console=ttyAMA0,115200 rdinit=/init panic=-1 ignore_loglevel
+[    0.000000] printk: log buffer data + meta data: 131072 + 409600 = 540672 bytes
+[    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 131072
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] L2C: platform modifies aux control register: 0x02020000 -> 0x02420000
+[    0.000000] L2C: DT/platform modifies aux control register: 0x02020000 -> 0x02420000
+[    0.000000] L2C-310 erratum 769419 enabled
+[    0.000000] L2C-310 enabling early BRESP for Cortex-A9
+[    0.000000] L2C-310 full line of zeros enabled for Cortex-A9
+[    0.000000] L2C-310 dynamic clock gating disabled, standby mode disabled
+[    0.000000] L2C-310 cache controller enabled, 8 ways, 128 kB
+[    0.000000] L2C-310: CACHE_ID 0x410000c8, AUX_CTRL 0x46420001
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000120] sched_clock: 32 bits at 24MHz, resolution 41ns, wraps every 89478484971ns
+[    0.000958] timer_sp804: timer clock not found: -517
+[    0.003465] timer_sp804: arm,sp804 clock not found: -2
+[    0.004057] Failed to initialize '/bus@40000000/motherboard-bus@40000000/iofpga@7,00000000/timer@11000': -22
+[    0.004537] timer_sp804: timer clock not found: -517
+[    0.004771] timer_sp804: arm,sp804 clock not found: -2
+[    0.004945] Failed to initialize '/bus@40000000/motherboard-bus@40000000/iofpga@7,00000000/timer@12000': -22
+[    0.008195] Console: colour dummy device 80x30

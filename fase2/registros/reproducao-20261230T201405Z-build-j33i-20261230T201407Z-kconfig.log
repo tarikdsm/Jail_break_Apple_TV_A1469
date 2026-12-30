@@ -1,0 +1,2108 @@
+Using .config as base
+Merging /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config
+Value of CONFIG_KERNEL_GZIP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_KERNEL_GZIP=y
+New value: # CONFIG_KERNEL_GZIP is not set
+
+Value of CONFIG_KERNEL_XZ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_KERNEL_XZ is not set
+New value: CONFIG_KERNEL_XZ=y
+
+Value of CONFIG_ARCH_APPLE_S5L is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_ARCH_APPLE_S5L is not set
+New value: CONFIG_ARCH_APPLE_S5L=y
+
+Value of CONFIG_SMP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_SMP=y
+New value: # CONFIG_SMP is not set
+
+Value of CONFIG_NR_CPUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_NR_CPUS=16
+New value: CONFIG_NR_CPUS=1
+
+Value of CONFIG_HZ_100 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_HZ_100=y
+New value: # CONFIG_HZ_100 is not set
+
+Value of CONFIG_HZ_250 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_HZ_250 is not set
+New value: CONFIG_HZ_250=y
+
+Value of CONFIG_ARM_PAN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_ARM_PAN=y
+New value: # CONFIG_ARM_PAN is not set
+
+Value of CONFIG_ARM_ATAG_DTB_COMPAT_CMDLINE_FROM_BOOTLOADER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_ARM_ATAG_DTB_COMPAT_CMDLINE_FROM_BOOTLOADER=y
+New value: # CONFIG_ARM_ATAG_DTB_COMPAT_CMDLINE_FROM_BOOTLOADER is not set
+
+Value of CONFIG_CPU_FREQ_GOV_POWERSAVE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CPU_FREQ_GOV_POWERSAVE is not set
+New value: CONFIG_CPU_FREQ_GOV_POWERSAVE=y
+
+Value of CONFIG_CPU_FREQ_GOV_USERSPACE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CPU_FREQ_GOV_USERSPACE is not set
+New value: CONFIG_CPU_FREQ_GOV_USERSPACE=y
+
+Value of CONFIG_CPU_FREQ_GOV_CONSERVATIVE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CPU_FREQ_GOV_CONSERVATIVE is not set
+New value: CONFIG_CPU_FREQ_GOV_CONSERVATIVE=y
+
+Value of CONFIG_SUSPEND is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_SUSPEND=y
+New value: # CONFIG_SUSPEND is not set
+
+Value of CONFIG_VMAP_STACK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_VMAP_STACK=y
+New value: # CONFIG_VMAP_STACK is not set
+
+Value of CONFIG_BT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_BT is not set
+New value: CONFIG_BT=y
+
+Value of CONFIG_BT_HIDP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_BT_HIDP is not set
+New value: CONFIG_BT_HIDP=y
+
+Value of CONFIG_BT_HCIUART is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_BT_HCIUART is not set
+New value: CONFIG_BT_HCIUART=y
+
+Value of CONFIG_CFG80211 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CFG80211 is not set
+New value: CONFIG_CFG80211=y
+
+Value of CONFIG_CFG80211_WEXT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CFG80211_WEXT is not set
+New value: CONFIG_CFG80211_WEXT=y
+
+Value of CONFIG_MTD_UBI_FASTMAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_MTD_UBI_FASTMAP is not set
+New value: CONFIG_MTD_UBI_FASTMAP=y
+
+Value of CONFIG_MTD_UBI_BLOCK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_MTD_UBI_BLOCK is not set
+New value: CONFIG_MTD_UBI_BLOCK=y
+
+Value of CONFIG_ZRAM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_ZRAM is not set
+New value: CONFIG_ZRAM=y
+
+Value of CONFIG_BLK_DEV_RAM_COUNT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_BLK_DEV_RAM_COUNT=16
+New value: CONFIG_BLK_DEV_RAM_COUNT=1
+
+Value of CONFIG_BLK_DEV_RAM_SIZE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_BLK_DEV_RAM_SIZE=65536
+New value: CONFIG_BLK_DEV_RAM_SIZE=262144
+
+Value of CONFIG_SCSI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_SCSI=y
+New value: # CONFIG_SCSI is not set
+
+Value of CONFIG_ATA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_ATA=y
+New value: # CONFIG_ATA is not set
+
+Value of CONFIG_NETCONSOLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_NETCONSOLE is not set
+New value: CONFIG_NETCONSOLE=y
+
+Value of CONFIG_BRCMFMAC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_BRCMFMAC is not set
+New value: CONFIG_BRCMFMAC=y
+
+Value of CONFIG_BRCMFMAC_USB is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_BRCMFMAC_USB is not set
+New value: CONFIG_BRCMFMAC_USB=y
+
+Value of CONFIG_INPUT_UINPUT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_INPUT_UINPUT is not set
+New value: CONFIG_INPUT_UINPUT=y
+
+Value of CONFIG_SERIAL_SAMSUNG_UARTS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_SERIAL_SAMSUNG_UARTS=4
+New value: CONFIG_SERIAL_SAMSUNG_UARTS=5
+
+Value of CONFIG_WATCHDOG_SYSFS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_WATCHDOG_SYSFS is not set
+New value: CONFIG_WATCHDOG_SYSFS=y
+
+Value of CONFIG_MEDIA_SUPPORT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_MEDIA_SUPPORT is not set
+New value: CONFIG_MEDIA_SUPPORT=y
+
+Value of CONFIG_MEDIA_SUPPORT_FILTER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_MEDIA_SUPPORT_FILTER is not set
+New value: CONFIG_MEDIA_SUPPORT_FILTER=y
+
+Value of CONFIG_VIDEO_DEV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_VIDEO_DEV is not set
+New value: CONFIG_VIDEO_DEV=y
+
+Value of CONFIG_SOUND is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_SOUND is not set
+New value: CONFIG_SOUND=y
+
+Value of CONFIG_SND is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_SND is not set
+New value: CONFIG_SND=y
+
+Value of CONFIG_SND_TIMER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_SND_TIMER is not set
+New value: CONFIG_SND_TIMER=y
+
+Value of CONFIG_SND_PCM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_SND_PCM is not set
+New value: CONFIG_SND_PCM=y
+
+Value of CONFIG_UHID is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_UHID is not set
+New value: CONFIG_UHID=y
+
+Value of CONFIG_USB_DWC2_PERIPHERAL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_DWC2_PERIPHERAL is not set
+New value: CONFIG_USB_DWC2_PERIPHERAL=y
+
+Value of CONFIG_USB_DWC2_DUAL_ROLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_USB_DWC2_DUAL_ROLE=y
+New value: # CONFIG_USB_DWC2_DUAL_ROLE is not set
+
+Value of CONFIG_USB_LIBCOMPOSITE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_LIBCOMPOSITE is not set
+New value: CONFIG_USB_LIBCOMPOSITE=y
+
+Value of CONFIG_USB_F_ACM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_F_ACM is not set
+New value: CONFIG_USB_F_ACM=y
+
+Value of CONFIG_USB_U_SERIAL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_U_SERIAL is not set
+New value: CONFIG_USB_U_SERIAL=y
+
+Value of CONFIG_USB_U_ETHER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_U_ETHER is not set
+New value: CONFIG_USB_U_ETHER=y
+
+Value of CONFIG_USB_F_ECM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_F_ECM is not set
+New value: CONFIG_USB_F_ECM=y
+
+Value of CONFIG_USB_CDC_COMPOSITE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_USB_CDC_COMPOSITE is not set
+New value: CONFIG_USB_CDC_COMPOSITE=y
+
+Value of CONFIG_MMC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_MMC=y
+New value: # CONFIG_MMC is not set
+
+Value of CONFIG_OVERLAY_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_OVERLAY_FS is not set
+New value: CONFIG_OVERLAY_FS=y
+
+Value of CONFIG_HFSPLUS_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_HFSPLUS_FS is not set
+New value: CONFIG_HFSPLUS_FS=y
+
+Value of CONFIG_NFS_V4 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_NFS_V4=y
+New value: # CONFIG_NFS_V4 is not set
+
+Value of CONFIG_ROOT_NFS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_ROOT_NFS=y
+New value: # CONFIG_ROOT_NFS is not set
+
+Value of CONFIG_CRYPTO_CHACHA20 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CRYPTO_CHACHA20 is not set
+New value: CONFIG_CRYPTO_CHACHA20=y
+
+Value of CONFIG_CRYPTO_CHACHA20POLY1305 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CRYPTO_CHACHA20POLY1305 is not set
+New value: CONFIG_CRYPTO_CHACHA20POLY1305=y
+
+Value of CONFIG_CRYPTO_BLAKE2B is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CRYPTO_BLAKE2B is not set
+New value: CONFIG_CRYPTO_BLAKE2B=y
+
+Value of CONFIG_CRYPTO_USER_API_HASH is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CRYPTO_USER_API_HASH is not set
+New value: CONFIG_CRYPTO_USER_API_HASH=y
+
+Value of CONFIG_CRYPTO_USER_API_SKCIPHER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CRYPTO_USER_API_SKCIPHER is not set
+New value: CONFIG_CRYPTO_USER_API_SKCIPHER=y
+
+Value of CONFIG_CRYPTO_AES_ARM_BS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_CRYPTO_AES_ARM_BS is not set
+New value: CONFIG_CRYPTO_AES_ARM_BS=y
+
+Value of CONFIG_FONTS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: # CONFIG_FONTS is not set
+New value: CONFIG_FONTS=y
+
+Value of CONFIG_FONT_8x8 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_FONT_8x8=y
+New value: # CONFIG_FONT_8x8 is not set
+
+Value of CONFIG_PANIC_TIMEOUT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x.config:
+Previous value: CONFIG_PANIC_TIMEOUT=0
+New value: CONFIG_PANIC_TIMEOUT=10
+
+Merging /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config
+Value of CONFIG_CGROUPS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CGROUPS=y
+New value: # CONFIG_CGROUPS is not set
+
+Value of CONFIG_PERF_EVENTS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PERF_EVENTS=y
+New value: # CONFIG_PERF_EVENTS is not set
+
+Value of CONFIG_KEXEC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_KEXEC=y
+New value: # CONFIG_KEXEC is not set
+
+Value of CONFIG_CRASH_DUMP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CRASH_DUMP=y
+New value: # CONFIG_CRASH_DUMP is not set
+
+Value of CONFIG_ARCH_VIRT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_VIRT=y
+New value: # CONFIG_ARCH_VIRT is not set
+
+Value of CONFIG_ARCH_AIROHA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_AIROHA=y
+New value: # CONFIG_ARCH_AIROHA is not set
+
+Value of CONFIG_ARCH_HPE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HPE=y
+New value: # CONFIG_ARCH_HPE is not set
+
+Value of CONFIG_ARCH_HPE_GXP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HPE_GXP=y
+New value: # CONFIG_ARCH_HPE_GXP is not set
+
+Value of CONFIG_ARCH_SUNPLUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_SUNPLUS=y
+New value: # CONFIG_ARCH_SUNPLUS is not set
+
+Value of CONFIG_ARCH_UNIPHIER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_UNIPHIER=y
+New value: # CONFIG_ARCH_UNIPHIER is not set
+
+Value of CONFIG_ARCH_ACTIONS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_ACTIONS=y
+New value: # CONFIG_ARCH_ACTIONS is not set
+
+Value of CONFIG_ARCH_ALPINE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_ALPINE=y
+New value: # CONFIG_ARCH_ALPINE is not set
+
+Value of CONFIG_ARCH_ARTPEC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_ARTPEC=y
+New value: # CONFIG_ARCH_ARTPEC is not set
+
+Value of CONFIG_ARCH_ASPEED is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_ASPEED=y
+New value: # CONFIG_ARCH_ASPEED is not set
+
+Value of CONFIG_ARCH_AT91 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_AT91=y
+New value: # CONFIG_ARCH_AT91 is not set
+
+Value of CONFIG_ARCH_BCM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM=y
+New value: # CONFIG_ARCH_BCM is not set
+
+Value of CONFIG_ARCH_BCM_IPROC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_IPROC=y
+New value: # CONFIG_ARCH_BCM_IPROC is not set
+
+Value of CONFIG_ARCH_BCM_CYGNUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_CYGNUS=y
+New value: # CONFIG_ARCH_BCM_CYGNUS is not set
+
+Value of CONFIG_ARCH_BCM_HR2 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_HR2=y
+New value: # CONFIG_ARCH_BCM_HR2 is not set
+
+Value of CONFIG_ARCH_BCM_NSP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_NSP=y
+New value: # CONFIG_ARCH_BCM_NSP is not set
+
+Value of CONFIG_ARCH_BCM_5301X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_5301X=y
+New value: # CONFIG_ARCH_BCM_5301X is not set
+
+Value of CONFIG_ARCH_BCM_MOBILE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_MOBILE=y
+New value: # CONFIG_ARCH_BCM_MOBILE is not set
+
+Value of CONFIG_ARCH_BCM_281XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_281XX=y
+New value: # CONFIG_ARCH_BCM_281XX is not set
+
+Value of CONFIG_ARCH_BCM_21664 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_21664=y
+New value: # CONFIG_ARCH_BCM_21664 is not set
+
+Value of CONFIG_ARCH_BCM_23550 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_23550=y
+New value: # CONFIG_ARCH_BCM_23550 is not set
+
+Value of CONFIG_ARCH_BCM_MOBILE_L2_CACHE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_MOBILE_L2_CACHE=y
+New value: # CONFIG_ARCH_BCM_MOBILE_L2_CACHE is not set
+
+Value of CONFIG_ARCH_BCM_MOBILE_SMC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_MOBILE_SMC=y
+New value: # CONFIG_ARCH_BCM_MOBILE_SMC is not set
+
+Value of CONFIG_ARCH_BCM2835 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM2835=y
+New value: # CONFIG_ARCH_BCM2835 is not set
+
+Value of CONFIG_ARCH_BCM_53573 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCM_53573=y
+New value: # CONFIG_ARCH_BCM_53573 is not set
+
+Value of CONFIG_ARCH_BRCMSTB is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BRCMSTB=y
+New value: # CONFIG_ARCH_BRCMSTB is not set
+
+Value of CONFIG_ARCH_BCMBCA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCMBCA=y
+New value: # CONFIG_ARCH_BCMBCA is not set
+
+Value of CONFIG_ARCH_BCMBCA_CORTEXA7 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCMBCA_CORTEXA7=y
+New value: # CONFIG_ARCH_BCMBCA_CORTEXA7 is not set
+
+Value of CONFIG_ARCH_BCMBCA_CORTEXA9 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCMBCA_CORTEXA9=y
+New value: # CONFIG_ARCH_BCMBCA_CORTEXA9 is not set
+
+Value of CONFIG_ARCH_BCMBCA_BRAHMAB15 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BCMBCA_BRAHMAB15=y
+New value: # CONFIG_ARCH_BCMBCA_BRAHMAB15 is not set
+
+Value of CONFIG_ARCH_BERLIN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_BERLIN=y
+New value: # CONFIG_ARCH_BERLIN is not set
+
+Value of CONFIG_ARCH_DIGICOLOR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_DIGICOLOR=y
+New value: # CONFIG_ARCH_DIGICOLOR is not set
+
+Value of CONFIG_ARCH_EXYNOS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_EXYNOS=y
+New value: # CONFIG_ARCH_EXYNOS is not set
+
+Value of CONFIG_ARCH_EXYNOS3 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_EXYNOS3=y
+New value: # CONFIG_ARCH_EXYNOS3 is not set
+
+Value of CONFIG_ARCH_EXYNOS4 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_EXYNOS4=y
+New value: # CONFIG_ARCH_EXYNOS4 is not set
+
+Value of CONFIG_ARCH_EXYNOS5 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_EXYNOS5=y
+New value: # CONFIG_ARCH_EXYNOS5 is not set
+
+Value of CONFIG_ARCH_HIGHBANK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HIGHBANK=y
+New value: # CONFIG_ARCH_HIGHBANK is not set
+
+Value of CONFIG_ARCH_HISI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HISI=y
+New value: # CONFIG_ARCH_HISI is not set
+
+Value of CONFIG_ARCH_HI3xxx is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HI3xxx=y
+New value: # CONFIG_ARCH_HI3xxx is not set
+
+Value of CONFIG_ARCH_HIP01 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HIP01=y
+New value: # CONFIG_ARCH_HIP01 is not set
+
+Value of CONFIG_ARCH_HIP04 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HIP04=y
+New value: # CONFIG_ARCH_HIP04 is not set
+
+Value of CONFIG_ARCH_HIX5HD2 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_HIX5HD2=y
+New value: # CONFIG_ARCH_HIX5HD2 is not set
+
+Value of CONFIG_ARCH_MXC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MXC=y
+New value: # CONFIG_ARCH_MXC is not set
+
+Value of CONFIG_ARCH_KEYSTONE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_KEYSTONE=y
+New value: # CONFIG_ARCH_KEYSTONE is not set
+
+Value of CONFIG_ARCH_MEDIATEK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MEDIATEK=y
+New value: # CONFIG_ARCH_MEDIATEK is not set
+
+Value of CONFIG_ARCH_MESON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MESON=y
+New value: # CONFIG_ARCH_MESON is not set
+
+Value of CONFIG_ARCH_MILBEAUT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MILBEAUT=y
+New value: # CONFIG_ARCH_MILBEAUT is not set
+
+Value of CONFIG_ARCH_MILBEAUT_M10V is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MILBEAUT_M10V=y
+New value: # CONFIG_ARCH_MILBEAUT_M10V is not set
+
+Value of CONFIG_ARCH_MMP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MMP=y
+New value: # CONFIG_ARCH_MMP is not set
+
+Value of CONFIG_ARCH_MVEBU is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_MVEBU=y
+New value: # CONFIG_ARCH_MVEBU is not set
+
+Value of CONFIG_ARCH_OMAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_OMAP=y
+New value: # CONFIG_ARCH_OMAP is not set
+
+Value of CONFIG_ARCH_OMAP3 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_OMAP3=y
+New value: # CONFIG_ARCH_OMAP3 is not set
+
+Value of CONFIG_ARCH_OMAP4 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_OMAP4=y
+New value: # CONFIG_ARCH_OMAP4 is not set
+
+Value of CONFIG_SOC_OMAP5 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SOC_OMAP5=y
+New value: # CONFIG_SOC_OMAP5 is not set
+
+Value of CONFIG_SOC_AM33XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SOC_AM33XX=y
+New value: # CONFIG_SOC_AM33XX is not set
+
+Value of CONFIG_SOC_AM43XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SOC_AM43XX=y
+New value: # CONFIG_SOC_AM43XX is not set
+
+Value of CONFIG_SOC_DRA7XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SOC_DRA7XX=y
+New value: # CONFIG_SOC_DRA7XX is not set
+
+Value of CONFIG_ARCH_OMAP2PLUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_OMAP2PLUS=y
+New value: # CONFIG_ARCH_OMAP2PLUS is not set
+
+Value of CONFIG_ARCH_OMAP2PLUS_TYPICAL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_OMAP2PLUS_TYPICAL=y
+New value: # CONFIG_ARCH_OMAP2PLUS_TYPICAL is not set
+
+Value of CONFIG_ARCH_QCOM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_QCOM=y
+New value: # CONFIG_ARCH_QCOM is not set
+
+Value of CONFIG_ARCH_ROCKCHIP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_ROCKCHIP=y
+New value: # CONFIG_ARCH_ROCKCHIP is not set
+
+Value of CONFIG_ARCH_RENESAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_RENESAS=y
+New value: # CONFIG_ARCH_RENESAS is not set
+
+Value of CONFIG_ARCH_INTEL_SOCFPGA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_INTEL_SOCFPGA=y
+New value: # CONFIG_ARCH_INTEL_SOCFPGA is not set
+
+Value of CONFIG_PLAT_SPEAR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PLAT_SPEAR=y
+New value: # CONFIG_PLAT_SPEAR is not set
+
+Value of CONFIG_ARCH_SPEAR13XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_SPEAR13XX=y
+New value: # CONFIG_ARCH_SPEAR13XX is not set
+
+Value of CONFIG_ARCH_STI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_STI=y
+New value: # CONFIG_ARCH_STI is not set
+
+Value of CONFIG_ARCH_STM32 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_STM32=y
+New value: # CONFIG_ARCH_STM32 is not set
+
+Value of CONFIG_ARCH_SUNXI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_SUNXI=y
+New value: # CONFIG_ARCH_SUNXI is not set
+
+Value of CONFIG_ARCH_TEGRA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_TEGRA=y
+New value: # CONFIG_ARCH_TEGRA is not set
+
+Value of CONFIG_ARCH_U8500 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_U8500=y
+New value: # CONFIG_ARCH_U8500 is not set
+
+Value of CONFIG_ARCH_VEXPRESS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_VEXPRESS=y
+New value: # CONFIG_ARCH_VEXPRESS is not set
+
+Value of CONFIG_ARCH_VEXPRESS_CORTEX_A5_A9_ERRATA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_VEXPRESS_CORTEX_A5_A9_ERRATA=y
+New value: # CONFIG_ARCH_VEXPRESS_CORTEX_A5_A9_ERRATA is not set
+
+Value of CONFIG_ARCH_VEXPRESS_SPC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_VEXPRESS_SPC=y
+New value: # CONFIG_ARCH_VEXPRESS_SPC is not set
+
+Value of CONFIG_ARCH_VT8500 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_VT8500=y
+New value: # CONFIG_ARCH_VT8500 is not set
+
+Value of CONFIG_ARCH_WM8850 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_WM8850=y
+New value: # CONFIG_ARCH_WM8850 is not set
+
+Value of CONFIG_ARCH_ZYNQ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARCH_ZYNQ=y
+New value: # CONFIG_ARCH_ZYNQ is not set
+
+Value of CONFIG_ARM_PSCI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_PSCI=y
+New value: # CONFIG_ARM_PSCI is not set
+
+Value of CONFIG_EFI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_EFI=y
+New value: # CONFIG_EFI is not set
+
+Value of CONFIG_DMI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DMI=y
+New value: # CONFIG_DMI is not set
+
+Value of CONFIG_CPUFREQ_DT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CPUFREQ_DT=y
+New value: # CONFIG_CPUFREQ_DT is not set
+
+Value of CONFIG_CPUFREQ_DT_PLATDEV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CPUFREQ_DT_PLATDEV=y
+New value: # CONFIG_CPUFREQ_DT_PLATDEV is not set
+
+Value of CONFIG_ARM_RASPBERRYPI_CPUFREQ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_RASPBERRYPI_CPUFREQ=y
+New value: # CONFIG_ARM_RASPBERRYPI_CPUFREQ is not set
+
+Value of CONFIG_CPU_IDLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CPU_IDLE=y
+New value: # CONFIG_CPU_IDLE is not set
+
+Value of CONFIG_CMDLINE_PARTITION is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CMDLINE_PARTITION=y
+New value: # CONFIG_CMDLINE_PARTITION is not set
+
+Value of CONFIG_MQ_IOSCHED_KYBER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MQ_IOSCHED_KYBER=y
+New value: # CONFIG_MQ_IOSCHED_KYBER is not set
+
+Value of CONFIG_IOSCHED_BFQ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_IOSCHED_BFQ=y
+New value: # CONFIG_IOSCHED_BFQ is not set
+
+Value of CONFIG_INET_DIAG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INET_DIAG=y
+New value: # CONFIG_INET_DIAG is not set
+
+Value of CONFIG_NET_SWITCHDEV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_SWITCHDEV=y
+New value: # CONFIG_NET_SWITCHDEV is not set
+
+Value of CONFIG_CAN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CAN=y
+New value: # CONFIG_CAN is not set
+
+Value of CONFIG_RFKILL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RFKILL=y
+New value: # CONFIG_RFKILL is not set
+
+Value of CONFIG_NET_DEVLINK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_DEVLINK=y
+New value: # CONFIG_NET_DEVLINK is not set
+
+Value of CONFIG_PCI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PCI=y
+New value: # CONFIG_PCI is not set
+
+Value of CONFIG_PCIEPORTBUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PCIEPORTBUS=y
+New value: # CONFIG_PCIEPORTBUS is not set
+
+Value of CONFIG_ARM_CCI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_CCI=y
+New value: # CONFIG_ARM_CCI is not set
+
+Value of CONFIG_VEXPRESS_CONFIG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VEXPRESS_CONFIG=y
+New value: # CONFIG_VEXPRESS_CONFIG is not set
+
+Value of CONFIG_ARM_SCMI_PROTOCOL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_SCMI_PROTOCOL=y
+New value: # CONFIG_ARM_SCMI_PROTOCOL is not set
+
+Value of CONFIG_TRUSTED_FOUNDATIONS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_TRUSTED_FOUNDATIONS=y
+New value: # CONFIG_TRUSTED_FOUNDATIONS is not set
+
+Value of CONFIG_ARM_SMCCC_SOC_ID is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_SMCCC_SOC_ID=y
+New value: # CONFIG_ARM_SMCCC_SOC_ID is not set
+
+Value of CONFIG_MTD_CFI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MTD_CFI=y
+New value: # CONFIG_MTD_CFI is not set
+
+Value of CONFIG_MTD_RAW_NAND is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MTD_RAW_NAND=y
+New value: # CONFIG_MTD_RAW_NAND is not set
+
+Value of CONFIG_MTD_SPI_NOR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MTD_SPI_NOR=y
+New value: # CONFIG_MTD_SPI_NOR is not set
+
+Value of CONFIG_VIRTIO_BLK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VIRTIO_BLK=y
+New value: # CONFIG_VIRTIO_BLK is not set
+
+Value of CONFIG_AD525X_DPOT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_AD525X_DPOT=y
+New value: # CONFIG_AD525X_DPOT is not set
+
+Value of CONFIG_ICS932S401 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ICS932S401=y
+New value: # CONFIG_ICS932S401 is not set
+
+Value of CONFIG_APDS9802ALS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_APDS9802ALS=y
+New value: # CONFIG_APDS9802ALS is not set
+
+Value of CONFIG_ISL29003 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ISL29003=y
+New value: # CONFIG_ISL29003 is not set
+
+Value of CONFIG_SRAM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SRAM=y
+New value: # CONFIG_SRAM is not set
+
+Value of CONFIG_EEPROM_93CX6 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_EEPROM_93CX6=y
+New value: # CONFIG_EEPROM_93CX6 is not set
+
+Value of CONFIG_VIRTIO_NET is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VIRTIO_NET=y
+New value: # CONFIG_VIRTIO_NET is not set
+
+Value of CONFIG_NET_VENDOR_3COM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_3COM=y
+New value: # CONFIG_NET_VENDOR_3COM is not set
+
+Value of CONFIG_NET_VENDOR_ACTIONS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ACTIONS=y
+New value: # CONFIG_NET_VENDOR_ACTIONS is not set
+
+Value of CONFIG_NET_VENDOR_ADAPTEC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ADAPTEC=y
+New value: # CONFIG_NET_VENDOR_ADAPTEC is not set
+
+Value of CONFIG_NET_VENDOR_AGERE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_AGERE=y
+New value: # CONFIG_NET_VENDOR_AGERE is not set
+
+Value of CONFIG_NET_VENDOR_ALACRITECH is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ALACRITECH=y
+New value: # CONFIG_NET_VENDOR_ALACRITECH is not set
+
+Value of CONFIG_NET_VENDOR_ALLWINNER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ALLWINNER=y
+New value: # CONFIG_NET_VENDOR_ALLWINNER is not set
+
+Value of CONFIG_NET_VENDOR_AMAZON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_AMAZON=y
+New value: # CONFIG_NET_VENDOR_AMAZON is not set
+
+Value of CONFIG_NET_VENDOR_AMD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_AMD=y
+New value: # CONFIG_NET_VENDOR_AMD is not set
+
+Value of CONFIG_NET_VENDOR_AQUANTIA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_AQUANTIA=y
+New value: # CONFIG_NET_VENDOR_AQUANTIA is not set
+
+Value of CONFIG_NET_VENDOR_ARC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ARC=y
+New value: # CONFIG_NET_VENDOR_ARC is not set
+
+Value of CONFIG_NET_VENDOR_ASIX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ASIX=y
+New value: # CONFIG_NET_VENDOR_ASIX is not set
+
+Value of CONFIG_NET_VENDOR_ATHEROS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ATHEROS=y
+New value: # CONFIG_NET_VENDOR_ATHEROS is not set
+
+Value of CONFIG_NET_VENDOR_BROADCOM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_BROADCOM=y
+New value: # CONFIG_NET_VENDOR_BROADCOM is not set
+
+Value of CONFIG_NET_VENDOR_CADENCE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_CADENCE=y
+New value: # CONFIG_NET_VENDOR_CADENCE is not set
+
+Value of CONFIG_NET_VENDOR_CAVIUM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_CAVIUM=y
+New value: # CONFIG_NET_VENDOR_CAVIUM is not set
+
+Value of CONFIG_NET_VENDOR_CHELSIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_CHELSIO=y
+New value: # CONFIG_NET_VENDOR_CHELSIO is not set
+
+Value of CONFIG_NET_VENDOR_CIRRUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_CIRRUS=y
+New value: # CONFIG_NET_VENDOR_CIRRUS is not set
+
+Value of CONFIG_NET_VENDOR_CISCO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_CISCO=y
+New value: # CONFIG_NET_VENDOR_CISCO is not set
+
+Value of CONFIG_NET_VENDOR_CORTINA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_CORTINA=y
+New value: # CONFIG_NET_VENDOR_CORTINA is not set
+
+Value of CONFIG_NET_VENDOR_DAVICOM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_DAVICOM=y
+New value: # CONFIG_NET_VENDOR_DAVICOM is not set
+
+Value of CONFIG_NET_VENDOR_DEC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_DEC=y
+New value: # CONFIG_NET_VENDOR_DEC is not set
+
+Value of CONFIG_NET_VENDOR_DLINK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_DLINK=y
+New value: # CONFIG_NET_VENDOR_DLINK is not set
+
+Value of CONFIG_NET_VENDOR_EMULEX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_EMULEX=y
+New value: # CONFIG_NET_VENDOR_EMULEX is not set
+
+Value of CONFIG_NET_VENDOR_ENGLEDER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ENGLEDER=y
+New value: # CONFIG_NET_VENDOR_ENGLEDER is not set
+
+Value of CONFIG_NET_VENDOR_EZCHIP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_EZCHIP=y
+New value: # CONFIG_NET_VENDOR_EZCHIP is not set
+
+Value of CONFIG_NET_VENDOR_FARADAY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_FARADAY=y
+New value: # CONFIG_NET_VENDOR_FARADAY is not set
+
+Value of CONFIG_NET_VENDOR_FREESCALE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_FREESCALE=y
+New value: # CONFIG_NET_VENDOR_FREESCALE is not set
+
+Value of CONFIG_NET_VENDOR_FUNGIBLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_FUNGIBLE=y
+New value: # CONFIG_NET_VENDOR_FUNGIBLE is not set
+
+Value of CONFIG_NET_VENDOR_GOOGLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_GOOGLE=y
+New value: # CONFIG_NET_VENDOR_GOOGLE is not set
+
+Value of CONFIG_NET_VENDOR_HISILICON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_HISILICON=y
+New value: # CONFIG_NET_VENDOR_HISILICON is not set
+
+Value of CONFIG_NET_VENDOR_HUAWEI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_HUAWEI=y
+New value: # CONFIG_NET_VENDOR_HUAWEI is not set
+
+Value of CONFIG_NET_VENDOR_I825XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_I825XX=y
+New value: # CONFIG_NET_VENDOR_I825XX is not set
+
+Value of CONFIG_NET_VENDOR_INTEL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_INTEL=y
+New value: # CONFIG_NET_VENDOR_INTEL is not set
+
+Value of CONFIG_NET_VENDOR_ADI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ADI=y
+New value: # CONFIG_NET_VENDOR_ADI is not set
+
+Value of CONFIG_NET_VENDOR_LITEX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_LITEX=y
+New value: # CONFIG_NET_VENDOR_LITEX is not set
+
+Value of CONFIG_NET_VENDOR_MARVELL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MARVELL=y
+New value: # CONFIG_NET_VENDOR_MARVELL is not set
+
+Value of CONFIG_NET_VENDOR_MELLANOX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MELLANOX=y
+New value: # CONFIG_NET_VENDOR_MELLANOX is not set
+
+Value of CONFIG_NET_VENDOR_META is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_META=y
+New value: # CONFIG_NET_VENDOR_META is not set
+
+Value of CONFIG_NET_VENDOR_MICREL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MICREL=y
+New value: # CONFIG_NET_VENDOR_MICREL is not set
+
+Value of CONFIG_NET_VENDOR_MICROCHIP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MICROCHIP=y
+New value: # CONFIG_NET_VENDOR_MICROCHIP is not set
+
+Value of CONFIG_NET_VENDOR_MICROSEMI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MICROSEMI=y
+New value: # CONFIG_NET_VENDOR_MICROSEMI is not set
+
+Value of CONFIG_NET_VENDOR_MICROSOFT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MICROSOFT=y
+New value: # CONFIG_NET_VENDOR_MICROSOFT is not set
+
+Value of CONFIG_NET_VENDOR_MYRI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_MYRI=y
+New value: # CONFIG_NET_VENDOR_MYRI is not set
+
+Value of CONFIG_NET_VENDOR_NI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_NI=y
+New value: # CONFIG_NET_VENDOR_NI is not set
+
+Value of CONFIG_NET_VENDOR_NATSEMI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_NATSEMI=y
+New value: # CONFIG_NET_VENDOR_NATSEMI is not set
+
+Value of CONFIG_NET_VENDOR_NETRONOME is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_NETRONOME=y
+New value: # CONFIG_NET_VENDOR_NETRONOME is not set
+
+Value of CONFIG_NET_VENDOR_8390 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_8390=y
+New value: # CONFIG_NET_VENDOR_8390 is not set
+
+Value of CONFIG_NET_VENDOR_NVIDIA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_NVIDIA=y
+New value: # CONFIG_NET_VENDOR_NVIDIA is not set
+
+Value of CONFIG_NET_VENDOR_OKI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_OKI=y
+New value: # CONFIG_NET_VENDOR_OKI is not set
+
+Value of CONFIG_NET_VENDOR_PENSANDO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_PENSANDO=y
+New value: # CONFIG_NET_VENDOR_PENSANDO is not set
+
+Value of CONFIG_NET_VENDOR_QLOGIC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_QLOGIC=y
+New value: # CONFIG_NET_VENDOR_QLOGIC is not set
+
+Value of CONFIG_NET_VENDOR_BROCADE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_BROCADE=y
+New value: # CONFIG_NET_VENDOR_BROCADE is not set
+
+Value of CONFIG_NET_VENDOR_QUALCOMM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_QUALCOMM=y
+New value: # CONFIG_NET_VENDOR_QUALCOMM is not set
+
+Value of CONFIG_NET_VENDOR_RDC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_RDC=y
+New value: # CONFIG_NET_VENDOR_RDC is not set
+
+Value of CONFIG_NET_VENDOR_REALTEK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_REALTEK=y
+New value: # CONFIG_NET_VENDOR_REALTEK is not set
+
+Value of CONFIG_NET_VENDOR_RENESAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_RENESAS=y
+New value: # CONFIG_NET_VENDOR_RENESAS is not set
+
+Value of CONFIG_NET_VENDOR_ROCKER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_ROCKER=y
+New value: # CONFIG_NET_VENDOR_ROCKER is not set
+
+Value of CONFIG_NET_VENDOR_SAMSUNG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SAMSUNG=y
+New value: # CONFIG_NET_VENDOR_SAMSUNG is not set
+
+Value of CONFIG_NET_VENDOR_SEEQ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SEEQ=y
+New value: # CONFIG_NET_VENDOR_SEEQ is not set
+
+Value of CONFIG_NET_VENDOR_SILAN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SILAN=y
+New value: # CONFIG_NET_VENDOR_SILAN is not set
+
+Value of CONFIG_NET_VENDOR_SIS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SIS=y
+New value: # CONFIG_NET_VENDOR_SIS is not set
+
+Value of CONFIG_NET_VENDOR_SOLARFLARE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SOLARFLARE=y
+New value: # CONFIG_NET_VENDOR_SOLARFLARE is not set
+
+Value of CONFIG_NET_VENDOR_SMSC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SMSC=y
+New value: # CONFIG_NET_VENDOR_SMSC is not set
+
+Value of CONFIG_NET_VENDOR_SOCIONEXT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SOCIONEXT=y
+New value: # CONFIG_NET_VENDOR_SOCIONEXT is not set
+
+Value of CONFIG_NET_VENDOR_STMICRO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_STMICRO=y
+New value: # CONFIG_NET_VENDOR_STMICRO is not set
+
+Value of CONFIG_NET_VENDOR_SUN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SUN=y
+New value: # CONFIG_NET_VENDOR_SUN is not set
+
+Value of CONFIG_NET_VENDOR_SUNPLUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SUNPLUS=y
+New value: # CONFIG_NET_VENDOR_SUNPLUS is not set
+
+Value of CONFIG_NET_VENDOR_SYNOPSYS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_SYNOPSYS=y
+New value: # CONFIG_NET_VENDOR_SYNOPSYS is not set
+
+Value of CONFIG_NET_VENDOR_TEHUTI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_TEHUTI=y
+New value: # CONFIG_NET_VENDOR_TEHUTI is not set
+
+Value of CONFIG_NET_VENDOR_TI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_TI=y
+New value: # CONFIG_NET_VENDOR_TI is not set
+
+Value of CONFIG_NET_VENDOR_VERTEXCOM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_VERTEXCOM=y
+New value: # CONFIG_NET_VENDOR_VERTEXCOM is not set
+
+Value of CONFIG_NET_VENDOR_VIA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_VIA=y
+New value: # CONFIG_NET_VENDOR_VIA is not set
+
+Value of CONFIG_NET_VENDOR_WANGXUN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_WANGXUN=y
+New value: # CONFIG_NET_VENDOR_WANGXUN is not set
+
+Value of CONFIG_NET_VENDOR_WIZNET is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_WIZNET=y
+New value: # CONFIG_NET_VENDOR_WIZNET is not set
+
+Value of CONFIG_NET_VENDOR_XILINX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NET_VENDOR_XILINX=y
+New value: # CONFIG_NET_VENDOR_XILINX is not set
+
+Value of CONFIG_PHYLIB_LEDS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PHYLIB_LEDS=y
+New value: # CONFIG_PHYLIB_LEDS is not set
+
+Value of CONFIG_AX88796B_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_AX88796B_PHY=y
+New value: # CONFIG_AX88796B_PHY is not set
+
+Value of CONFIG_BROADCOM_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_BROADCOM_PHY=y
+New value: # CONFIG_BROADCOM_PHY is not set
+
+Value of CONFIG_ICPLUS_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ICPLUS_PHY=y
+New value: # CONFIG_ICPLUS_PHY is not set
+
+Value of CONFIG_MARVELL_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MARVELL_PHY=y
+New value: # CONFIG_MARVELL_PHY is not set
+
+Value of CONFIG_MICREL_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MICREL_PHY=y
+New value: # CONFIG_MICREL_PHY is not set
+
+Value of CONFIG_AT803X_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_AT803X_PHY=y
+New value: # CONFIG_AT803X_PHY is not set
+
+Value of CONFIG_REALTEK_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REALTEK_PHY=y
+New value: # CONFIG_REALTEK_PHY is not set
+
+Value of CONFIG_ROCKCHIP_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ROCKCHIP_PHY=y
+New value: # CONFIG_ROCKCHIP_PHY is not set
+
+Value of CONFIG_DP83867_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DP83867_PHY=y
+New value: # CONFIG_DP83867_PHY is not set
+
+Value of CONFIG_MDIO_BITBANG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MDIO_BITBANG=y
+New value: # CONFIG_MDIO_BITBANG is not set
+
+Value of CONFIG_MDIO_BCM_UNIMAC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MDIO_BCM_UNIMAC=y
+New value: # CONFIG_MDIO_BCM_UNIMAC is not set
+
+Value of CONFIG_PCS_XPCS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PCS_XPCS=y
+New value: # CONFIG_PCS_XPCS is not set
+
+Value of CONFIG_USB_NET_DRIVERS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_NET_DRIVERS=y
+New value: # CONFIG_USB_NET_DRIVERS is not set
+
+Value of CONFIG_WLAN_VENDOR_ADMTEK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_ADMTEK=y
+New value: # CONFIG_WLAN_VENDOR_ADMTEK is not set
+
+Value of CONFIG_WLAN_VENDOR_ATH is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_ATH=y
+New value: # CONFIG_WLAN_VENDOR_ATH is not set
+
+Value of CONFIG_WLAN_VENDOR_ATMEL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_ATMEL=y
+New value: # CONFIG_WLAN_VENDOR_ATMEL is not set
+
+Value of CONFIG_WLAN_VENDOR_INTEL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_INTEL=y
+New value: # CONFIG_WLAN_VENDOR_INTEL is not set
+
+Value of CONFIG_WLAN_VENDOR_INTERSIL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_INTERSIL=y
+New value: # CONFIG_WLAN_VENDOR_INTERSIL is not set
+
+Value of CONFIG_WLAN_VENDOR_MARVELL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_MARVELL=y
+New value: # CONFIG_WLAN_VENDOR_MARVELL is not set
+
+Value of CONFIG_WLAN_VENDOR_MEDIATEK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_MEDIATEK=y
+New value: # CONFIG_WLAN_VENDOR_MEDIATEK is not set
+
+Value of CONFIG_WLAN_VENDOR_MICROCHIP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_MICROCHIP=y
+New value: # CONFIG_WLAN_VENDOR_MICROCHIP is not set
+
+Value of CONFIG_WLAN_VENDOR_PURELIFI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_PURELIFI=y
+New value: # CONFIG_WLAN_VENDOR_PURELIFI is not set
+
+Value of CONFIG_WLAN_VENDOR_RALINK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_RALINK=y
+New value: # CONFIG_WLAN_VENDOR_RALINK is not set
+
+Value of CONFIG_WLAN_VENDOR_REALTEK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_REALTEK=y
+New value: # CONFIG_WLAN_VENDOR_REALTEK is not set
+
+Value of CONFIG_WLAN_VENDOR_RSI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_RSI=y
+New value: # CONFIG_WLAN_VENDOR_RSI is not set
+
+Value of CONFIG_WLAN_VENDOR_SILABS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_SILABS=y
+New value: # CONFIG_WLAN_VENDOR_SILABS is not set
+
+Value of CONFIG_WLAN_VENDOR_ST is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_ST=y
+New value: # CONFIG_WLAN_VENDOR_ST is not set
+
+Value of CONFIG_WLAN_VENDOR_TI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_TI=y
+New value: # CONFIG_WLAN_VENDOR_TI is not set
+
+Value of CONFIG_WLAN_VENDOR_ZYDAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_ZYDAS=y
+New value: # CONFIG_WLAN_VENDOR_ZYDAS is not set
+
+Value of CONFIG_WLAN_VENDOR_QUANTENNA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_WLAN_VENDOR_QUANTENNA=y
+New value: # CONFIG_WLAN_VENDOR_QUANTENNA is not set
+
+Value of CONFIG_INPUT_MATRIXKMAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INPUT_MATRIXKMAP=y
+New value: # CONFIG_INPUT_MATRIXKMAP is not set
+
+Value of CONFIG_INPUT_JOYDEV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INPUT_JOYDEV=y
+New value: # CONFIG_INPUT_JOYDEV is not set
+
+Value of CONFIG_INPUT_KEYBOARD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INPUT_KEYBOARD=y
+New value: # CONFIG_INPUT_KEYBOARD is not set
+
+Value of CONFIG_INPUT_MOUSE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INPUT_MOUSE=y
+New value: # CONFIG_INPUT_MOUSE is not set
+
+Value of CONFIG_INPUT_TOUCHSCREEN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INPUT_TOUCHSCREEN=y
+New value: # CONFIG_INPUT_TOUCHSCREEN is not set
+
+Value of CONFIG_SERIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIO=y
+New value: # CONFIG_SERIO is not set
+
+Value of CONFIG_SERIAL_8250 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIAL_8250=y
+New value: # CONFIG_SERIAL_8250 is not set
+
+Value of CONFIG_SERIAL_AMBA_PL011 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIAL_AMBA_PL011=y
+New value: # CONFIG_SERIAL_AMBA_PL011 is not set
+
+Value of CONFIG_SERIAL_XILINX_PS_UART is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIAL_XILINX_PS_UART=y
+New value: # CONFIG_SERIAL_XILINX_PS_UART is not set
+
+Value of CONFIG_SERIAL_FSL_LPUART is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIAL_FSL_LPUART=y
+New value: # CONFIG_SERIAL_FSL_LPUART is not set
+
+Value of CONFIG_SERIAL_CONEXANT_DIGICOLOR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIAL_CONEXANT_DIGICOLOR=y
+New value: # CONFIG_SERIAL_CONEXANT_DIGICOLOR is not set
+
+Value of CONFIG_SERIAL_ST_ASC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SERIAL_ST_ASC=y
+New value: # CONFIG_SERIAL_ST_ASC is not set
+
+Value of CONFIG_HVC_DRIVER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_HVC_DRIVER=y
+New value: # CONFIG_HVC_DRIVER is not set
+
+Value of CONFIG_VIRTIO_CONSOLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VIRTIO_CONSOLE=y
+New value: # CONFIG_VIRTIO_CONSOLE is not set
+
+Value of CONFIG_HW_RANDOM_OMAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_HW_RANDOM_OMAP=y
+New value: # CONFIG_HW_RANDOM_OMAP is not set
+
+Value of CONFIG_HW_RANDOM_OPTEE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_HW_RANDOM_OPTEE=y
+New value: # CONFIG_HW_RANDOM_OPTEE is not set
+
+Value of CONFIG_HW_RANDOM_TPM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_HW_RANDOM_TPM=y
+New value: # CONFIG_HW_RANDOM_TPM is not set
+
+Value of CONFIG_I2C_MUX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_MUX=y
+New value: # CONFIG_I2C_MUX is not set
+
+Value of CONFIG_I2C_DESIGNWARE_CORE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_DESIGNWARE_CORE=y
+New value: # CONFIG_I2C_DESIGNWARE_CORE is not set
+
+Value of CONFIG_I2C_DESIGNWARE_PLATFORM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_DESIGNWARE_PLATFORM=y
+New value: # CONFIG_I2C_DESIGNWARE_PLATFORM is not set
+
+Value of CONFIG_I2C_NOMADIK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_NOMADIK=y
+New value: # CONFIG_I2C_NOMADIK is not set
+
+Value of CONFIG_I2C_OMAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_OMAP=y
+New value: # CONFIG_I2C_OMAP is not set
+
+Value of CONFIG_I2C_RK3X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_RK3X=y
+New value: # CONFIG_I2C_RK3X is not set
+
+Value of CONFIG_I2C_XILINX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_XILINX=y
+New value: # CONFIG_I2C_XILINX is not set
+
+Value of CONFIG_I2C_SLAVE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_SLAVE=y
+New value: # CONFIG_I2C_SLAVE is not set
+
+Value of CONFIG_I2C_SLAVE_EEPROM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_SLAVE_EEPROM=y
+New value: # CONFIG_I2C_SLAVE_EEPROM is not set
+
+Value of CONFIG_SPI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SPI=y
+New value: # CONFIG_SPI is not set
+
+Value of CONFIG_SPMI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SPMI=y
+New value: # CONFIG_SPMI is not set
+
+Value of CONFIG_PINCTRL_AS3722 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_AS3722=y
+New value: # CONFIG_PINCTRL_AS3722 is not set
+
+Value of CONFIG_PINCTRL_MICROCHIP_SGPIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_MICROCHIP_SGPIO=y
+New value: # CONFIG_PINCTRL_MICROCHIP_SGPIO is not set
+
+Value of CONFIG_PINCTRL_OCELOT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_OCELOT=y
+New value: # CONFIG_PINCTRL_OCELOT is not set
+
+Value of CONFIG_PINCTRL_PALMAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_PALMAS=y
+New value: # CONFIG_PINCTRL_PALMAS is not set
+
+Value of CONFIG_PINCTRL_SINGLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_SINGLE=y
+New value: # CONFIG_PINCTRL_SINGLE is not set
+
+Value of CONFIG_PINCTRL_STMFX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_STMFX=y
+New value: # CONFIG_PINCTRL_STMFX is not set
+
+Value of CONFIG_PINCTRL_TI_IODELAY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PINCTRL_TI_IODELAY=y
+New value: # CONFIG_PINCTRL_TI_IODELAY is not set
+
+Value of CONFIG_GPIO_DWAPB is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_DWAPB=y
+New value: # CONFIG_GPIO_DWAPB is not set
+
+Value of CONFIG_GPIO_GENERIC_PLATFORM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_GENERIC_PLATFORM=y
+New value: # CONFIG_GPIO_GENERIC_PLATFORM is not set
+
+Value of CONFIG_GPIO_MPC8XXX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_MPC8XXX=y
+New value: # CONFIG_GPIO_MPC8XXX is not set
+
+Value of CONFIG_GPIO_OMAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_OMAP=y
+New value: # CONFIG_GPIO_OMAP is not set
+
+Value of CONFIG_GPIO_PL061 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_PL061=y
+New value: # CONFIG_GPIO_PL061 is not set
+
+Value of CONFIG_GPIO_SPEAR_SPICS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_SPEAR_SPICS=y
+New value: # CONFIG_GPIO_SPEAR_SPICS is not set
+
+Value of CONFIG_GPIO_SYSCON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_SYSCON=y
+New value: # CONFIG_GPIO_SYSCON is not set
+
+Value of CONFIG_GPIO_XILINX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_XILINX=y
+New value: # CONFIG_GPIO_XILINX is not set
+
+Value of CONFIG_GPIO_PCA953X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_PCA953X=y
+New value: # CONFIG_GPIO_PCA953X is not set
+
+Value of CONFIG_GPIO_PCF857X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_PCF857X=y
+New value: # CONFIG_GPIO_PCF857X is not set
+
+Value of CONFIG_GPIO_PALMAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_PALMAS=y
+New value: # CONFIG_GPIO_PALMAS is not set
+
+Value of CONFIG_GPIO_STMPE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_STMPE=y
+New value: # CONFIG_GPIO_STMPE is not set
+
+Value of CONFIG_GPIO_TPS6586X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_TPS6586X=y
+New value: # CONFIG_GPIO_TPS6586X is not set
+
+Value of CONFIG_GPIO_TPS65910 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_TPS65910=y
+New value: # CONFIG_GPIO_TPS65910 is not set
+
+Value of CONFIG_GPIO_TWL4030 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_GPIO_TWL4030=y
+New value: # CONFIG_GPIO_TWL4030 is not set
+
+Value of CONFIG_POWER_RESET is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_POWER_RESET=y
+New value: # CONFIG_POWER_RESET is not set
+
+Value of CONFIG_POWER_SUPPLY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_POWER_SUPPLY=y
+New value: # CONFIG_POWER_SUPPLY is not set
+
+Value of CONFIG_BATTERY_ACT8945A is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_BATTERY_ACT8945A=y
+New value: # CONFIG_BATTERY_ACT8945A is not set
+
+Value of CONFIG_BATTERY_SBS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_BATTERY_SBS=y
+New value: # CONFIG_BATTERY_SBS is not set
+
+Value of CONFIG_CHARGER_TPS65090 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CHARGER_TPS65090=y
+New value: # CONFIG_CHARGER_TPS65090 is not set
+
+Value of CONFIG_SENSORS_LM90 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SENSORS_LM90=y
+New value: # CONFIG_SENSORS_LM90 is not set
+
+Value of CONFIG_SENSORS_LM95245 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SENSORS_LM95245=y
+New value: # CONFIG_SENSORS_LM95245 is not set
+
+Value of CONFIG_XILINX_WATCHDOG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_XILINX_WATCHDOG=y
+New value: # CONFIG_XILINX_WATCHDOG is not set
+
+Value of CONFIG_ARM_SP805_WATCHDOG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_SP805_WATCHDOG=y
+New value: # CONFIG_ARM_SP805_WATCHDOG is not set
+
+Value of CONFIG_DW_WATCHDOG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DW_WATCHDOG=y
+New value: # CONFIG_DW_WATCHDOG is not set
+
+Value of CONFIG_RN5T618_WATCHDOG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RN5T618_WATCHDOG=y
+New value: # CONFIG_RN5T618_WATCHDOG is not set
+
+Value of CONFIG_STPMIC1_WATCHDOG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_STPMIC1_WATCHDOG=y
+New value: # CONFIG_STPMIC1_WATCHDOG is not set
+
+Value of CONFIG_BCMA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_BCMA=y
+New value: # CONFIG_BCMA is not set
+
+Value of CONFIG_MFD_ACT8945A is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_ACT8945A=y
+New value: # CONFIG_MFD_ACT8945A is not set
+
+Value of CONFIG_MFD_AS3711 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_AS3711=y
+New value: # CONFIG_MFD_AS3711 is not set
+
+Value of CONFIG_MFD_AS3722 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_AS3722=y
+New value: # CONFIG_MFD_AS3722 is not set
+
+Value of CONFIG_MFD_ATMEL_FLEXCOM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_ATMEL_FLEXCOM=y
+New value: # CONFIG_MFD_ATMEL_FLEXCOM is not set
+
+Value of CONFIG_MFD_BCM590XX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_BCM590XX=y
+New value: # CONFIG_MFD_BCM590XX is not set
+
+Value of CONFIG_MFD_AXP20X_I2C is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_AXP20X_I2C=y
+New value: # CONFIG_MFD_AXP20X_I2C is not set
+
+Value of CONFIG_MFD_MAX14577 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_MAX14577=y
+New value: # CONFIG_MFD_MAX14577 is not set
+
+Value of CONFIG_MFD_MAX77686 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_MAX77686=y
+New value: # CONFIG_MFD_MAX77686 is not set
+
+Value of CONFIG_MFD_MAX8907 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_MAX8907=y
+New value: # CONFIG_MFD_MAX8907 is not set
+
+Value of CONFIG_MFD_MAX8997 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_MAX8997=y
+New value: # CONFIG_MFD_MAX8997 is not set
+
+Value of CONFIG_MFD_MAX8998 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_MAX8998=y
+New value: # CONFIG_MFD_MAX8998 is not set
+
+Value of CONFIG_MFD_PM8XXX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_PM8XXX=y
+New value: # CONFIG_MFD_PM8XXX is not set
+
+Value of CONFIG_MFD_RK8XX_I2C is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_RK8XX_I2C=y
+New value: # CONFIG_MFD_RK8XX_I2C is not set
+
+Value of CONFIG_MFD_RN5T618 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_RN5T618=y
+New value: # CONFIG_MFD_RN5T618 is not set
+
+Value of CONFIG_MFD_SEC_CORE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_SEC_CORE=y
+New value: # CONFIG_MFD_SEC_CORE is not set
+
+Value of CONFIG_MFD_STMPE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_STMPE=y
+New value: # CONFIG_MFD_STMPE is not set
+
+Value of CONFIG_MFD_SYSCON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_SYSCON=y
+New value: # CONFIG_MFD_SYSCON is not set
+
+Value of CONFIG_MFD_PALMAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_PALMAS=y
+New value: # CONFIG_MFD_PALMAS is not set
+
+Value of CONFIG_MFD_TPS65090 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_TPS65090=y
+New value: # CONFIG_MFD_TPS65090 is not set
+
+Value of CONFIG_MFD_TPS65217 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_TPS65217=y
+New value: # CONFIG_MFD_TPS65217 is not set
+
+Value of CONFIG_MFD_TPS65218 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_TPS65218=y
+New value: # CONFIG_MFD_TPS65218 is not set
+
+Value of CONFIG_MFD_TPS6586X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_TPS6586X=y
+New value: # CONFIG_MFD_TPS6586X is not set
+
+Value of CONFIG_MFD_TPS65910 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_TPS65910=y
+New value: # CONFIG_MFD_TPS65910 is not set
+
+Value of CONFIG_TWL4030_CORE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_TWL4030_CORE=y
+New value: # CONFIG_TWL4030_CORE is not set
+
+Value of CONFIG_MFD_STPMIC1 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_STPMIC1=y
+New value: # CONFIG_MFD_STPMIC1 is not set
+
+Value of CONFIG_MFD_STMFX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_STMFX=y
+New value: # CONFIG_MFD_STMFX is not set
+
+Value of CONFIG_MFD_VEXPRESS_SYSREG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MFD_VEXPRESS_SYSREG=y
+New value: # CONFIG_MFD_VEXPRESS_SYSREG is not set
+
+Value of CONFIG_REGULATOR_FIXED_VOLTAGE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_FIXED_VOLTAGE=y
+New value: # CONFIG_REGULATOR_FIXED_VOLTAGE is not set
+
+Value of CONFIG_REGULATOR_ACT8865 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_ACT8865=y
+New value: # CONFIG_REGULATOR_ACT8865 is not set
+
+Value of CONFIG_REGULATOR_DA9210 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_DA9210=y
+New value: # CONFIG_REGULATOR_DA9210 is not set
+
+Value of CONFIG_REGULATOR_FAN53555 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_FAN53555=y
+New value: # CONFIG_REGULATOR_FAN53555 is not set
+
+Value of CONFIG_REGULATOR_GPIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_GPIO=y
+New value: # CONFIG_REGULATOR_GPIO is not set
+
+Value of CONFIG_REGULATOR_LP872X is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_LP872X=y
+New value: # CONFIG_REGULATOR_LP872X is not set
+
+Value of CONFIG_REGULATOR_MAX77802 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_MAX77802=y
+New value: # CONFIG_REGULATOR_MAX77802 is not set
+
+Value of CONFIG_REGULATOR_PBIAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_PBIAS=y
+New value: # CONFIG_REGULATOR_PBIAS is not set
+
+Value of CONFIG_REGULATOR_QCOM_SPMI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_QCOM_SPMI=y
+New value: # CONFIG_REGULATOR_QCOM_SPMI is not set
+
+Value of CONFIG_REGULATOR_TI_ABB is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_TI_ABB=y
+New value: # CONFIG_REGULATOR_TI_ABB is not set
+
+Value of CONFIG_REGULATOR_TPS51632 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_TPS51632=y
+New value: # CONFIG_REGULATOR_TPS51632 is not set
+
+Value of CONFIG_REGULATOR_TPS62360 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_TPS62360=y
+New value: # CONFIG_REGULATOR_TPS62360 is not set
+
+Value of CONFIG_REGULATOR_VEXPRESS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REGULATOR_VEXPRESS=y
+New value: # CONFIG_REGULATOR_VEXPRESS is not set
+
+Value of CONFIG_MEDIA_CEC_SUPPORT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MEDIA_CEC_SUPPORT=y
+New value: # CONFIG_MEDIA_CEC_SUPPORT is not set
+
+Value of CONFIG_DRM_PANEL_EDP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DRM_PANEL_EDP=y
+New value: # CONFIG_DRM_PANEL_EDP is not set
+
+Value of CONFIG_DRM_PANEL_SIMPLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DRM_PANEL_SIMPLE=y
+New value: # CONFIG_DRM_PANEL_SIMPLE is not set
+
+Value of CONFIG_DRM_TEGRA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DRM_TEGRA=y
+New value: # CONFIG_DRM_TEGRA is not set
+
+Value of CONFIG_BACKLIGHT_CLASS_DEVICE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_BACKLIGHT_CLASS_DEVICE=y
+New value: # CONFIG_BACKLIGHT_CLASS_DEVICE is not set
+
+Value of CONFIG_SND_DRIVERS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SND_DRIVERS=y
+New value: # CONFIG_SND_DRIVERS is not set
+
+Value of CONFIG_SND_SPI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SND_SPI=y
+New value: # CONFIG_SND_SPI is not set
+
+Value of CONFIG_SND_USB is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SND_USB=y
+New value: # CONFIG_SND_USB is not set
+
+Value of CONFIG_I2C_HID is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_I2C_HID=y
+New value: # CONFIG_I2C_HID is not set
+
+Value of CONFIG_USB_ULPI_BUS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_ULPI_BUS=y
+New value: # CONFIG_USB_ULPI_BUS is not set
+
+Value of CONFIG_USB_CONN_GPIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_CONN_GPIO=y
+New value: # CONFIG_USB_CONN_GPIO is not set
+
+Value of CONFIG_USB_XHCI_HCD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_XHCI_HCD=y
+New value: # CONFIG_USB_XHCI_HCD is not set
+
+Value of CONFIG_USB_OHCI_HCD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_OHCI_HCD=y
+New value: # CONFIG_USB_OHCI_HCD is not set
+
+Value of CONFIG_USB_DWC3 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_DWC3=y
+New value: # CONFIG_USB_DWC3 is not set
+
+Value of CONFIG_USB_CHIPIDEA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_CHIPIDEA=y
+New value: # CONFIG_USB_CHIPIDEA is not set
+
+Value of CONFIG_USB_ISP1760 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_ISP1760=y
+New value: # CONFIG_USB_ISP1760 is not set
+
+Value of CONFIG_USB_HSIC_USB3503 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_HSIC_USB3503=y
+New value: # CONFIG_USB_HSIC_USB3503 is not set
+
+Value of CONFIG_NOP_USB_XCEIV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NOP_USB_XCEIV=y
+New value: # CONFIG_NOP_USB_XCEIV is not set
+
+Value of CONFIG_USB_ISP1301 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_ISP1301=y
+New value: # CONFIG_USB_ISP1301 is not set
+
+Value of CONFIG_USB_ULPI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_ULPI=y
+New value: # CONFIG_USB_ULPI is not set
+
+Value of CONFIG_USB_SNP_UDC_PLAT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_SNP_UDC_PLAT=y
+New value: # CONFIG_USB_SNP_UDC_PLAT is not set
+
+Value of CONFIG_USB_BDC_UDC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_USB_BDC_UDC=y
+New value: # CONFIG_USB_BDC_UDC is not set
+
+Value of CONFIG_LEDS_PCA9532_GPIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_LEDS_PCA9532_GPIO=y
+New value: # CONFIG_LEDS_PCA9532_GPIO is not set
+
+Value of CONFIG_LEDS_GPIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_LEDS_GPIO=y
+New value: # CONFIG_LEDS_GPIO is not set
+
+Value of CONFIG_LEDS_TRIGGERS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_LEDS_TRIGGERS=y
+New value: # CONFIG_LEDS_TRIGGERS is not set
+
+Value of CONFIG_EDAC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_EDAC=y
+New value: # CONFIG_EDAC is not set
+
+Value of CONFIG_RTC_DRV_DS1307 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RTC_DRV_DS1307=y
+New value: # CONFIG_RTC_DRV_DS1307 is not set
+
+Value of CONFIG_RTC_DRV_EM3027 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RTC_DRV_EM3027=y
+New value: # CONFIG_RTC_DRV_EM3027 is not set
+
+Value of CONFIG_RTC_DRV_SPEAR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RTC_DRV_SPEAR=y
+New value: # CONFIG_RTC_DRV_SPEAR is not set
+
+Value of CONFIG_RTC_DRV_PL031 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RTC_DRV_PL031=y
+New value: # CONFIG_RTC_DRV_PL031 is not set
+
+Value of CONFIG_FSL_EDMA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_FSL_EDMA=y
+New value: # CONFIG_FSL_EDMA is not set
+
+Value of CONFIG_XILINX_DMA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_XILINX_DMA=y
+New value: # CONFIG_XILINX_DMA is not set
+
+Value of CONFIG_DW_DMAC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_DW_DMAC=y
+New value: # CONFIG_DW_DMAC is not set
+
+Value of CONFIG_VIRTIO_ANCHOR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VIRTIO_ANCHOR=y
+New value: # CONFIG_VIRTIO_ANCHOR is not set
+
+Value of CONFIG_VIRTIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VIRTIO=y
+New value: # CONFIG_VIRTIO is not set
+
+Value of CONFIG_VIRTIO_MENU is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VIRTIO_MENU=y
+New value: # CONFIG_VIRTIO_MENU is not set
+
+Value of CONFIG_VHOST_MENU is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_VHOST_MENU=y
+New value: # CONFIG_VHOST_MENU is not set
+
+Value of CONFIG_STAGING is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_STAGING=y
+New value: # CONFIG_STAGING is not set
+
+Value of CONFIG_CHROME_PLATFORMS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CHROME_PLATFORMS=y
+New value: # CONFIG_CHROME_PLATFORMS is not set
+
+Value of CONFIG_CLK_ICST is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CLK_ICST=y
+New value: # CONFIG_CLK_ICST is not set
+
+Value of CONFIG_CLK_SP810 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CLK_SP810=y
+New value: # CONFIG_CLK_SP810 is not set
+
+Value of CONFIG_CLK_VEXPRESS_OSC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CLK_VEXPRESS_OSC=y
+New value: # CONFIG_CLK_VEXPRESS_OSC is not set
+
+Value of CONFIG_COMMON_CLK_TI_ADPLL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_COMMON_CLK_TI_ADPLL=y
+New value: # CONFIG_COMMON_CLK_TI_ADPLL is not set
+
+Value of CONFIG_HWSPINLOCK is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_HWSPINLOCK=y
+New value: # CONFIG_HWSPINLOCK is not set
+
+Value of CONFIG_ARM_ARCH_TIMER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_ARCH_TIMER=y
+New value: # CONFIG_ARM_ARCH_TIMER is not set
+
+Value of CONFIG_ARM_TIMER_SP804 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_TIMER_SP804=y
+New value: # CONFIG_ARM_TIMER_SP804 is not set
+
+Value of CONFIG_MICROCHIP_PIT64B is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MICROCHIP_PIT64B=y
+New value: # CONFIG_MICROCHIP_PIT64B is not set
+
+Value of CONFIG_MAILBOX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MAILBOX=y
+New value: # CONFIG_MAILBOX is not set
+
+Value of CONFIG_IOMMU_SUPPORT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_IOMMU_SUPPORT=y
+New value: # CONFIG_IOMMU_SUPPORT is not set
+
+Value of CONFIG_REMOTEPROC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_REMOTEPROC=y
+New value: # CONFIG_REMOTEPROC is not set
+
+Value of CONFIG_RPMSG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RPMSG=y
+New value: # CONFIG_RPMSG is not set
+
+Value of CONFIG_SOC_TI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SOC_TI=y
+New value: # CONFIG_SOC_TI is not set
+
+Value of CONFIG_PM_DEVFREQ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PM_DEVFREQ=y
+New value: # CONFIG_PM_DEVFREQ is not set
+
+Value of CONFIG_EXTCON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_EXTCON=y
+New value: # CONFIG_EXTCON is not set
+
+Value of CONFIG_EXTCON_USB_GPIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_EXTCON_USB_GPIO=y
+New value: # CONFIG_EXTCON_USB_GPIO is not set
+
+Value of CONFIG_MEMORY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_MEMORY=y
+New value: # CONFIG_MEMORY is not set
+
+Value of CONFIG_PL353_SMC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PL353_SMC=y
+New value: # CONFIG_PL353_SMC is not set
+
+Value of CONFIG_IIO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_IIO=y
+New value: # CONFIG_IIO is not set
+
+Value of CONFIG_PWM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PWM=y
+New value: # CONFIG_PWM is not set
+
+Value of CONFIG_ARM_GIC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_GIC=y
+New value: # CONFIG_ARM_GIC is not set
+
+Value of CONFIG_ARM_GIC_V2M is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_GIC_V2M=y
+New value: # CONFIG_ARM_GIC_V2M is not set
+
+Value of CONFIG_ARM_GIC_V3 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_GIC_V3=y
+New value: # CONFIG_ARM_GIC_V3 is not set
+
+Value of CONFIG_ARM_VIC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_ARM_VIC=y
+New value: # CONFIG_ARM_VIC is not set
+
+Value of CONFIG_IRQ_CROSSBAR is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_IRQ_CROSSBAR=y
+New value: # CONFIG_IRQ_CROSSBAR is not set
+
+Value of CONFIG_RESET_SIMPLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RESET_SIMPLE=y
+New value: # CONFIG_RESET_SIMPLE is not set
+
+Value of CONFIG_PHY_QCOM_USB_HS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_PHY_QCOM_USB_HS=y
+New value: # CONFIG_PHY_QCOM_USB_HS is not set
+
+Value of CONFIG_OMAP_CONTROL_PHY is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_OMAP_CONTROL_PHY=y
+New value: # CONFIG_OMAP_CONTROL_PHY is not set
+
+Value of CONFIG_OMAP_USB2 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_OMAP_USB2=y
+New value: # CONFIG_OMAP_USB2 is not set
+
+Value of CONFIG_TI_PIPE3 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_TI_PIPE3=y
+New value: # CONFIG_TI_PIPE3 is not set
+
+Value of CONFIG_RAS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RAS=y
+New value: # CONFIG_RAS is not set
+
+Value of CONFIG_NVMEM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NVMEM=y
+New value: # CONFIG_NVMEM is not set
+
+Value of CONFIG_EEPROM_AT24 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_EEPROM_AT24=y
+New value: # CONFIG_EEPROM_AT24 is not set
+
+Value of CONFIG_TEE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_TEE=y
+New value: # CONFIG_TEE is not set
+
+Value of CONFIG_INTERCONNECT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_INTERCONNECT=y
+New value: # CONFIG_INTERCONNECT is not set
+
+Value of CONFIG_AUTOFS_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_AUTOFS_FS=y
+New value: # CONFIG_AUTOFS_FS is not set
+
+Value of CONFIG_NTFS_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_NTFS_FS=y
+New value: # CONFIG_NTFS_FS is not set
+
+Value of CONFIG_SQUASHFS_LZO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SQUASHFS_LZO=y
+New value: # CONFIG_SQUASHFS_LZO is not set
+
+Value of CONFIG_SUNRPC_GSS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_SUNRPC_GSS=y
+New value: # CONFIG_SUNRPC_GSS is not set
+
+Value of CONFIG_RPCSEC_GSS_KRB5 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_RPCSEC_GSS_KRB5=y
+New value: # CONFIG_RPCSEC_GSS_KRB5 is not set
+
+Value of CONFIG_CRYPTO_LZO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CRYPTO_LZO=y
+New value: # CONFIG_CRYPTO_LZO is not set
+
+Value of CONFIG_CRYPTO_ZSTD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_CRYPTO_ZSTD=y
+New value: # CONFIG_CRYPTO_ZSTD is not set
+
+Value of CONFIG_FTRACE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/velliangiri/config/s5l8947x-trim.config:
+Previous value: CONFIG_FTRACE=y
+New value: # CONFIG_FTRACE is not set
+
+Merging /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config
+Value of CONFIG_LOCALVERSION is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_LOCALVERSION=""
+New value: CONFIG_LOCALVERSION="-a1469-r2"
+
+Value of CONFIG_LOCALVERSION_AUTO is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_LOCALVERSION_AUTO=y
+New value: # CONFIG_LOCALVERSION_AUTO is not set
+
+Value of CONFIG_IKCONFIG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_IKCONFIG is not set
+New value: CONFIG_IKCONFIG=y
+
+Value of CONFIG_CC_OPTIMIZE_FOR_PERFORMANCE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_CC_OPTIMIZE_FOR_PERFORMANCE=y
+New value: # CONFIG_CC_OPTIMIZE_FOR_PERFORMANCE is not set
+
+Value of CONFIG_CC_OPTIMIZE_FOR_SIZE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_CC_OPTIMIZE_FOR_SIZE is not set
+New value: CONFIG_CC_OPTIMIZE_FOR_SIZE=y
+
+Value of CONFIG_MODULES is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_MODULES=y
+New value: # CONFIG_MODULES is not set
+
+Value of CONFIG_IP_PNP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_IP_PNP=y
+New value: # CONFIG_IP_PNP is not set
+
+Value of CONFIG_IPV6 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_IPV6=y
+New value: # CONFIG_IPV6 is not set
+
+Value of CONFIG_DEVTMPFS_SAFE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_DEVTMPFS_SAFE is not set
+New value: CONFIG_DEVTMPFS_SAFE=y
+
+Value of CONFIG_DEVMEM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_DEVMEM=y
+New value: # CONFIG_DEVMEM is not set
+
+Value of CONFIG_DEVPORT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_DEVPORT=y
+New value: # CONFIG_DEVPORT is not set
+
+Value of CONFIG_GPIO_CDEV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_GPIO_CDEV=y
+New value: # CONFIG_GPIO_CDEV is not set
+
+Value of CONFIG_HID is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_HID=y
+New value: # CONFIG_HID is not set
+
+Value of CONFIG_USB_HID is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_USB_HID=y
+New value: # CONFIG_USB_HID is not set
+
+Value of CONFIG_USB_STORAGE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_USB_STORAGE=y
+New value: # CONFIG_USB_STORAGE is not set
+
+Value of CONFIG_EXT4_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_EXT4_FS=y
+New value: # CONFIG_EXT4_FS is not set
+
+Value of CONFIG_DEBUG_INFO_NONE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_DEBUG_INFO_NONE is not set
+New value: CONFIG_DEBUG_INFO_NONE=y
+
+Value of CONFIG_DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT=y
+New value: # CONFIG_DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT is not set
+
+Value of CONFIG_DEBUG_INFO_REDUCED is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_DEBUG_INFO_REDUCED=y
+New value: # CONFIG_DEBUG_INFO_REDUCED is not set
+
+Value of CONFIG_DEBUG_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_DEBUG_FS=y
+New value: # CONFIG_DEBUG_FS is not set
+
+Value of CONFIG_ARM_PAN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_ARM_PAN is not set
+New value: CONFIG_ARM_PAN=y
+
+Value of CONFIG_PANIC_TIMEOUT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_PANIC_TIMEOUT=10
+New value: CONFIG_PANIC_TIMEOUT=0
+
+Value of CONFIG_MAGIC_SYSRQ is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_MAGIC_SYSRQ=y
+New value: # CONFIG_MAGIC_SYSRQ is not set
+
+Value of CONFIG_SWAP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_SWAP=y
+New value: # CONFIG_SWAP is not set
+
+Value of CONFIG_BLK_DEV_RAM is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_BLK_DEV_RAM=y
+New value: # CONFIG_BLK_DEV_RAM is not set
+
+Value of CONFIG_I2C_CHARDEV is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_I2C_CHARDEV=y
+New value: # CONFIG_I2C_CHARDEV is not set
+
+Value of CONFIG_BT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_BT=y
+New value: # CONFIG_BT is not set
+
+Value of CONFIG_S5L8947X_CDMA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_S5L8947X_CDMA=y
+New value: # CONFIG_S5L8947X_CDMA is not set
+
+Value of CONFIG_CRYPTO_DEV_S5L8947X_AES is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_CRYPTO_DEV_S5L8947X_AES=y
+New value: # CONFIG_CRYPTO_DEV_S5L8947X_AES is not set
+
+Value of CONFIG_CRYPTO_DEV_S5L8947X_SHA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_CRYPTO_DEV_S5L8947X_SHA=y
+New value: # CONFIG_CRYPTO_DEV_S5L8947X_SHA is not set
+
+Value of CONFIG_CRYPTO_USER_API_SKCIPHER is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_CRYPTO_USER_API_SKCIPHER=y
+New value: # CONFIG_CRYPTO_USER_API_SKCIPHER is not set
+
+Value of CONFIG_MTD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_MTD=y
+New value: # CONFIG_MTD is not set
+
+Value of CONFIG_MTD_S5L8947X_FMI is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_MTD_S5L8947X_FMI=y
+New value: # CONFIG_MTD_S5L8947X_FMI is not set
+
+Value of CONFIG_MTD_S5L8947X_FTL is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_MTD_S5L8947X_FTL=y
+New value: # CONFIG_MTD_S5L8947X_FTL is not set
+
+Value of CONFIG_HFSPLUS_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_HFSPLUS_FS=y
+New value: # CONFIG_HFSPLUS_FS is not set
+
+Value of CONFIG_SOUND is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_SOUND=y
+New value: # CONFIG_SOUND is not set
+
+Value of CONFIG_NETCONSOLE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_NETCONSOLE=y
+New value: # CONFIG_NETCONSOLE is not set
+
+Value of CONFIG_NFS_FS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_NFS_FS=y
+New value: # CONFIG_NFS_FS is not set
+
+Value of CONFIG_USB_EHCI_HCD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_USB_EHCI_HCD=y
+New value: # CONFIG_USB_EHCI_HCD is not set
+
+Value of CONFIG_WIRELESS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_WIRELESS=y
+New value: # CONFIG_WIRELESS is not set
+
+Value of CONFIG_WLAN is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_WLAN=y
+New value: # CONFIG_WLAN is not set
+
+Value of CONFIG_DRM_APPLE_SGX is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_DRM_APPLE_SGX=y
+New value: # CONFIG_DRM_APPLE_SGX is not set
+
+Value of CONFIG_MEDIA_SUPPORT is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_MEDIA_SUPPORT=y
+New value: # CONFIG_MEDIA_SUPPORT is not set
+
+Value of CONFIG_APPLE_S5L8947X_VXD is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_APPLE_S5L8947X_VXD=y
+New value: # CONFIG_APPLE_S5L8947X_VXD is not set
+
+Value of CONFIG_APPLE_S5L8947X_IOP is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: CONFIG_APPLE_S5L8947X_IOP=y
+New value: # CONFIG_APPLE_S5L8947X_IOP is not set
+
+Value of CONFIG_ARCH_VEXPRESS is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_ARCH_VEXPRESS is not set
+New value: CONFIG_ARCH_VEXPRESS=y
+
+Value of CONFIG_ARCH_VEXPRESS_CORTEX_A5_A9_ERRATA is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_ARCH_VEXPRESS_CORTEX_A5_A9_ERRATA is not set
+New value: CONFIG_ARCH_VEXPRESS_CORTEX_A5_A9_ERRATA=y
+
+Value of CONFIG_POWER_RESET is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_POWER_RESET is not set
+New value: CONFIG_POWER_RESET=y
+
+Value of CONFIG_SERIAL_AMBA_PL011 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_SERIAL_AMBA_PL011 is not set
+New value: CONFIG_SERIAL_AMBA_PL011=y
+
+Value of CONFIG_ARM_TIMER_SP804 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_ARM_TIMER_SP804 is not set
+New value: CONFIG_ARM_TIMER_SP804=y
+
+Value of CONFIG_ARM_GIC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_ARM_GIC is not set
+New value: CONFIG_ARM_GIC=y
+
+Value of CONFIG_REGULATOR_FIXED_VOLTAGE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_REGULATOR_FIXED_VOLTAGE is not set
+New value: CONFIG_REGULATOR_FIXED_VOLTAGE=y
+
+Value of CONFIG_MFD_SYSCON is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_MFD_SYSCON is not set
+New value: CONFIG_MFD_SYSCON=y
+
+Value of CONFIG_NET_VENDOR_SMSC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_NET_VENDOR_SMSC is not set
+New value: CONFIG_NET_VENDOR_SMSC=y
+
+Value of CONFIG_VEXPRESS_CONFIG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_VEXPRESS_CONFIG is not set
+New value: CONFIG_VEXPRESS_CONFIG=y
+
+Value of CONFIG_MFD_VEXPRESS_SYSREG is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_MFD_VEXPRESS_SYSREG is not set
+New value: CONFIG_MFD_VEXPRESS_SYSREG=y
+
+Value of CONFIG_CLK_SP810 is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_CLK_SP810 is not set
+New value: CONFIG_CLK_SP810=y
+
+Value of CONFIG_CLK_VEXPRESS_OSC is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/config/ram.config:
+Previous value: # CONFIG_CLK_VEXPRESS_OSC is not set
+New value: CONFIG_CLK_VEXPRESS_OSC=y
+
+Merging /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj/initramfs.config
+Value of CONFIG_INITRAMFS_SOURCE is redefined by fragment /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj/initramfs.config:
+Previous value: CONFIG_INITRAMFS_SOURCE=""
+New value: CONFIG_INITRAMFS_SOURCE="a1469.cpio"
+
+#
+# merged configuration written to /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj/.config (needs make)
+#

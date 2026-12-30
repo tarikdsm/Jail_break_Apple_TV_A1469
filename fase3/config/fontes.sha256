@@ -1,0 +1,13 @@
+# Fontes e pacotes obtidos por Kimi K3.1 Pro na fase 3
+# Formato: SHA-256  arquivo no cache privado  identificação
+8f5ca9a9213d9549424e8af20fc1c36bb6f1221d45164b284a368a7bddc906a9  ipwndfu-0e28932.tar.gz  axi0mX/ipwndfu@0e28932ec6a2a570b10fd77e50bda4216418cd98
+5f86483da2abc5a6abf6a4e7177b7c9a95fdd4b1234ce2dd3448cb0d6ba1b8a9  checkm8-bootkit-030a4f2.tar.gz  NyanSatan/checkm8_bootkit@030a4f2872511d965ae4a160d00aa9996e088021
+ffb6a33687c1ce4a4a6adad59d11d321f599676187fed8ff50b0847bba34a671  lilirecovery-c1632c2.tar.gz  NyanSatan/lilirecovery@c1632c255cf602fa5949de9eedae41b65f9e621a
+a1d04457c19ce8dcd7aff96aeb972ab8d56a20b5cc46529b0c782afa9768d7e7  blackb0x-226a1e6.tar.gz  NSSpiral/Blackb0x@226a1e64f529dfcb510e356e2ec3f05c4be92b63
+6f871c2a84fff3621716653b7bf10e5264a483e67156b665533ff241c12cd436  gaster-7fffffff38a1.tar.gz  0x7ff/gaster@7fffffff38a1bed1cdc1c5bae0df70f14395129b
+06cbae734284b04d2fc0d114e6955123bac8b69577dd23b4a8553bfe7e43cf31  python3-lib2to3_3.12.3-0ubuntu1_all.deb  Ubuntu python3-lib2to3 3.12.3-0ubuntu1
+01228d4112c04152ae5976563ac6c00fb1dcd8f620232395da6dc67af975003b  libusb-1.0-0-dev_1.0.27-1_amd64.deb  Ubuntu libusb-1.0-0-dev 1.0.27-1
+a45c99ce55d665a421ad64762bd9d764c6036e0c88fe8355108522497989e74e  libssl-dev_3.0.13-0ubuntu3.18_amd64.deb  Ubuntu libssl-dev 3.0.13-0ubuntu3.18
+b56b2a973ea4ebbbeff94e213360f5991f34bfcdd40451232db156f080378eb7  checkm8-blackb0x.h  Blackb0x/Source/checkm8.h@226a1e64f529dfcb510e356e2ec3f05c4be92b63
+32b36ded184598d20e50aafac35d09ac66e37b71f45e02f39a98f8269d039a40  libirecovery-master.c  libimobiledevice/libirecovery master consultado em 2026-12-30
+bbb678c9c2d915ac8dbe949190cdc1442f554ad9f55e35144f0aecda4d2fda5b  pwnedDFU-atv3-x86_64  Legacy-iOS-Kit-atv3@46b9fb750538ac942e457b1960da64d807066e34 bin/linux/x86_64/pwnedDFU

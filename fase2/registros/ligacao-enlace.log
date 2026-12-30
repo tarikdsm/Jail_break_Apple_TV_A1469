@@ -1,0 +1,11 @@
+Wed Dec 30 20:00:09 UTC 2026
+Repetição para registrar o erro de ligação dinâmica inicial sem sysroot
+/home/tarik/Projetos/Apple_TV_antigo/.trabalho/host/usr/bin/../lib/gcc-cross/arm-linux-gnueabihf/13/../../../../arm-linux-gnueabihf/bin/ld: cannot find /usr/arm-linux-gnueabihf/lib/libc.so.6: No such file or directory
+/home/tarik/Projetos/Apple_TV_antigo/.trabalho/host/usr/bin/../lib/gcc-cross/arm-linux-gnueabihf/13/../../../../arm-linux-gnueabihf/bin/ld: cannot find /usr/arm-linux-gnueabihf/lib/libc_nonshared.a: No such file or directory
+/home/tarik/Projetos/Apple_TV_antigo/.trabalho/host/usr/bin/../lib/gcc-cross/arm-linux-gnueabihf/13/../../../../arm-linux-gnueabihf/bin/ld: cannot find /usr/arm-linux-gnueabihf/lib/ld-linux-armhf.so.3: No such file or directory
+collect2: error: ld returned 1 exit status
+rc=1
+Com sysroot dos pacotes para compilação cruzada
+rc=0
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x00000001 (NEEDED)                     Shared library: [ld-linux-armhf.so.3]

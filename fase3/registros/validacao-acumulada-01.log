@@ -1,0 +1,27 @@
+2026-12-30T23:12:00Z (resumo de fechamento Linux)
+Executor: Kimi K3.1 Pro
+
+Estado físico: 24 tentativas checkm8, nenhuma com PWND:[checkm8]. Nenhuma sonda executada. Nenhum Linux físico iniciado. Nenhum restore, demote, instalação untethered ou escrita NAND intencional.
+
+Validações locais:
+- 6 testes offline aprovados.
+- py_compile dos módulos do carregador e empacotador.
+- bash -n dos quatro scripts macOS.
+- a1469-loader.c aprovado por -fsyntax-only após correção de sizeof no memcmp; permanecem avisos upstream de multichar/sign-compare.
+- lilirecovery obtido no commit c1632c255cf602fa5949de9eedae41b65f9e621a.
+
+Pacote macOS:
+- 215 arquivos, sem pwnedDFU x86_64, checkm8-native ou gaster compilados para Linux.
+- Extração e verificação integral do MANIFESTO.sha256 aprovadas.
+- Corrigidas autorreferências de log e .zip.sha256 durante o empacotamento.
+- SHA-256 final: consultar AppleTV-A1469-fase3-macos.zip.sha256.
+- Tamanho e número de membros: consultar o ZIP final e o MANIFESTO.sha256 interno.
+
+Validação acumulada:
+- fase2/testes/verificar.py aprovado.
+- 849 links internos conferidos.
+- testes/evidencias.py aprovado.
+- Empacotamento de ensaio com 447 arquivos e manifesto, extração e auditoria aprovados.
+- Primeira entrega preservada: 113 arquivos.
+
+Decisão: continuar no MacBook do proprietário com IOKit. Compilação e execução macOS ainda pendentes e não alegadas como validadas.

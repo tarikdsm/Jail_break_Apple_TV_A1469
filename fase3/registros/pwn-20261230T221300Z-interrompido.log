@@ -1,0 +1,13 @@
+2026-12-30T22:13:00Z (início aproximado)
+Executor: Kimi K3.1 Pro
+Comando: sudo -n env PYTHONPATH=fase3/scripts:.trabalho/fase3/venv/lib/python3.12/site-packages python3 fase3/scripts/carregador.py pwn
+Resultado: interrompido pelo shell após 120000 ms. Nenhum JSON final foi produzido pela versão então em uso.
+
+Executor: Kimi K3.1 Pro
+Ação: pwn; nenhuma escrita NAND solicitada.
+*** checkm8 por axi0mX; adaptação Python 3 por Kimi K3.1 Pro ***
+Dispositivo: {'CPID': '8947', 'CPRV': '00', 'SRTG': '[iBoot-1458.2]'}
+
+2026-12-30T22:15:19Z: lsusb continuava 05ac:1227, sem PWND. A leitura com privilégio USB confirmou CPID 8947 e SRTG iBoot-1458.2.
+Não houve evidência de conclusão do exploit nem de escrita NAND.
+Correção posterior: log incremental e marcos por fase no carregador/checkm8.

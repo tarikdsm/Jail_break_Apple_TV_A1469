@@ -1,0 +1,16 @@
+Executor: Kimi K3.1 Pro
+Ação: pwn-gaster; nenhuma escrita NAND solicitada.
+usb_timeout: 5
+usb_abort_timeout_min: 0
+[libusb] Waiting for the USB handle with VID: 0x5AC, PID: 0x1227
+CPID: 0x8947
+Found the USB handle.
+Stage: RESET
+ret: true
+[libusb] Waiting for the USB handle with VID: 0x5AC, PID: 0x1227
+CPID: 0x8947
+Found the USB handle.
+Stage: SETUP
+ret: true
+[libusb] Waiting for the USB handle with VID: 0x5AC, PID: 0x1227
+RuntimeError: gaster excedeu 90 segundos

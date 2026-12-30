@@ -1,0 +1,17 @@
+Wed Dec 30 19:49:27 UTC 2026
+device-clocks-min [56]
+device-clocks-max [128]
+bytes 4136 divisores possíveis [4, 8, 44, 88]
+b'UART0' 2712
+b'UART1' 2756
+b'I2C0' 2360
+b'ETH' 3504
+b'HDMI' 3416
+otgphyctrl0 ref-clock-sel ['0x3']
+otgphyctrl0 clock-mask ['0x20010']
+otgphyctrl0 phy-tuning-val ['0x0']
+otgphyctrl0 uotgtune1-device ['0x349']
+otgphyctrl0 uotgtune2-device ['0x6ff3']
+ethernet function-device_reset ['0xf000000', '0x41525354', '0x51']
+i2c0 clock-ids ['0x11e']
+usb0-complex function-usb20_reset ['0xf000000', '0x41525354', '0x22']

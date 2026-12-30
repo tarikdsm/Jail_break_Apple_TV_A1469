@@ -1,0 +1,6 @@
+j33i · 4585832 bytes · 7.3.11-a1469-r2 · 43 entradas CPIO · 1182b489c80ccebeca81f2724ca655b35688dd7e76cbdedf623f3716e58ec9d8
+bancada · 4642544 bytes · 7.3.11-a1469-lab · 45 entradas CPIO · 87abd23ef634051e18981b168de1f0a4a90b44d428a2f9c83bd384802a9be5ca
+A1469 física · 15 blocos, 12 comparações de IRQ, 17 índices propostos e 5 arquivos AFC íntegros.
+7 casos de boot finais e SSH local conferidos. Histórico adicional com 12 aprovações e 4 falhas preservadas.
+QTest v3 · 6 configurações verificadas, com e sem Ethernet e notificação suprimida.
+Conferência local concluída. A execução de Linux foi em máquinas virtuais.

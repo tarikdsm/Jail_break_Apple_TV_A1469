@@ -1,0 +1,20 @@
+Wed Dec 30 19:29:49 UTC 2026
+Bus 003 Device 006: ID 05ac:12a7 Apple, Inc. TV Device
+2026-12-30T19:29:49Z AppleTV3,2 J33iAP 8.4.4 12H1006 iBoot-2261.30.37
+Confiança após a última consulta: True
+AFC em operação. Metadados, sem transferência de conteúdo.
+zImage 4913968
+s5l8947x-j33iap.dtb 11210
+boot-bundle-s5l8947x-j33iap.bin 4958432
+LEIA-ME.txt 885
+SHA256SUMS 335
+Total das extensões dos cinco arquivos no aparelho: 9884830 bytes
+O sistema Apple continua em execução.
+zImage: OK
+s5l8947x-j33iap.dtb: OK
+kernel.config: OK
+boot-bundle-s5l8947x-j33iap.bin: OK
+vexpress-v2p-ca9.dtb: OK
+51f77800ea6fd95b73cbbbc7d991b56fb1d2bc4d
+[OK] Verified 271 file(s) (--all).
+Wed Dec 30 19:29:50 UTC 2026

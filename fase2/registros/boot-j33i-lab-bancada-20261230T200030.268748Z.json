@@ -1,0 +1,39 @@
+{
+  "data_utc": "20261230T200030.268748Z",
+  "maquina": "j33i-lab",
+  "perfil": "bancada",
+  "usb": true,
+  "duracao": 2,
+  "resultado": "aprovado",
+  "zImage": "7f283997f8975985929cf66f205c01d87d1f40bdc427531f37613ef447cf7a2d",
+  "dtb": "1aed538f74f3dde2c57f4d4bc3ed2baf8bc98fddd12ebb5ccb4255d863ef7f5c",
+  "qemu": "255b3f14b6d2bfcf0fcbb46e096998e0205352bb3c7cef1ee04ae627631b7d4d",
+  "versao": "7.3.11-a1469-lab",
+  "wdt": false,
+  "frequencias": true,
+  "prompt_s": 2.405,
+  "antes": [
+    378,
+    10,
+    39168545,
+    4,
+    10,
+    0
+  ],
+  "intervalo_host_s": 2.105,
+  "uptime_s": [
+    2.34,
+    4.36
+  ],
+  "depois": [
+    1599,
+    12,
+    99333778,
+    4,
+    12,
+    0
+  ],
+  "saida_qemu": 0,
+  "tempo_real_s": 6.281,
+  "sha256_log": "e7fa9e1663943adf7959e7370a3369da12daed582ccf61ad776aaf263719c88b"
+}

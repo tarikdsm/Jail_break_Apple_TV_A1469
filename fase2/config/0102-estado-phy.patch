@@ -1,0 +1,38 @@
+Subject: [PATCH] net: s5l_fe: report negotiated link settings
+
+The ARM fixture reported 100 Mbps full duplex through the PHY, but the
+sysfs speed and duplex attributes returned EINVAL. Connect the read-only
+ethtool operations to the PHY attached to this network device.
+
+---
+--- a/drivers/net/ethernet/apple/s5l_fe.c
++++ b/drivers/net/ethernet/apple/s5l_fe.c
+@@ -33,6 +33,7 @@
+ #include <linux/delay.h>
+ #include <linux/dma-mapping.h>
+ #include <linux/etherdevice.h>
++#include <linux/ethtool.h>
+ #include <linux/interrupt.h>
+ #include <linux/io.h>
+ #include <linux/iopoll.h>
+@@ -621,6 +622,12 @@
+ 	fe_wr(p, DMA_TX_POLL, 1);
+ }
+ 
++/* Report the PHY's negotiated link to ethtool and /sys/class/net. */
++static const struct ethtool_ops s5l_fe_ethtool_ops = {
++	.get_link		= ethtool_op_get_link,
++	.get_link_ksettings	= phy_ethtool_get_link_ksettings,
++};
++
+ static const struct net_device_ops s5l_fe_netdev_ops = {
+ 	.ndo_open		= s5l_fe_open,
+ 	.ndo_stop		= s5l_fe_stop,
+@@ -740,6 +747,7 @@
+ 	phy_attached_info(p->phy);
+ 
+ 	ndev->netdev_ops = &s5l_fe_netdev_ops;
++	ndev->ethtool_ops = &s5l_fe_ethtool_ops;
+ 	ndev->watchdog_timeo = 5 * HZ;
+ 	ndev->min_mtu = ETH_MIN_MTU;
+ 	ndev->max_mtu = ETH_DATA_LEN;

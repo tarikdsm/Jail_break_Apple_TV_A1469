@@ -1,0 +1,22 @@
+OK Cinco arquivos do manifesto local, com SHA-256 válido
+OK A zImage ARM é a mesma dos registros da Apple TV e da VM
+OK Árvores distintas da J33iAP e da VExpress
+OK O pacote ARM contém o kernel e a árvore da Apple TV
+OK Linux descompactado e versão identificada
+OK Configuração embutida idêntica a kernel.config
+OK Configuração de diagnóstico em RAM com suporte às duas placas
+OK Executável incorporado confere com sistema/init
+OK Executável incorporado confere com sistema/iniciar-rede
+OK Executável incorporado confere com sistema/diagnostico
+OK Executável incorporado confere com sistema/console-local
+OK Uma chave pública autorizada e nenhum cabeçalho de chave privada no kernel
+OK Três leituras coincidem quanto ao hardware, à confiança, ao sistema Apple e ao DTB
+OK 15 faixas e 12 listas de interrupções comparadas com o DTB
+OK AFC 19:11:40 UTC, 5 arquivos e 9.884.830 bytes
+OK AFC 19:12:06 UTC, 5 arquivos e 9.884.830 bytes
+OK AFC 19:16:28 UTC, 5 arquivos e 9.884.830 bytes
+OK Tentativa de leitura sem sucesso preservada
+OK Sequência USB em modo normal, recuperação e retorno ao modo normal
+OK Teste de execução vinculado à zImage e à placa virtual V2P-CA9
+Os registros documentam a persistência dos dados na Apple TV e o boot no QEMU.
+Nenhum desses testes comprova que o Linux iniciou na Apple TV.

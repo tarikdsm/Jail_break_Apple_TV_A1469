@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T224032.766074Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-native",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "RuntimeError: checkm8-native retornou 1",
+  "fim_utc": "2026-12-30T22:40:42.831379Z",
+  "sha256_log": "15812cea4c2b0eccdd4e2ebe8751479a59d1c067c430de04c7617463e8f5e1d1"
+}

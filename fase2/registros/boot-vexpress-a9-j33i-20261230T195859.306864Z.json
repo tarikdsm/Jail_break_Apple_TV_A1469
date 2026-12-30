@@ -1,0 +1,23 @@
+{
+  "data_utc": "20261230T195859.306864Z",
+  "maquina": "vexpress-a9",
+  "perfil": "j33i",
+  "usb": false,
+  "duracao": 2,
+  "resultado": "aprovado",
+  "zImage": "dc8c89f60f45f793e5c66392a94da69001c91011e65cf966241d7814b5ab053c",
+  "dtb": "616dda6a9e51f9791a343360a97fee5d19a12e8b0c8ccf549abcd16277c16dd9",
+  "qemu": "a510d6628fee86bbffc41e8c828b9bfdab83c771583c01f2dcd0abe8013f8615",
+  "versao": "7.3.11-a1469-r2",
+  "wdt": false,
+  "frequencias": false,
+  "prompt_s": 2.605,
+  "intervalo_host_s": 2.105,
+  "uptime_s": [
+    1.49,
+    3.5
+  ],
+  "saida_qemu": 0,
+  "tempo_real_s": 5.377,
+  "sha256_log": "013e6eaa0ce213f63e31d9a4d0b28280dd6d4b49ece6df717ba43b072fdccbb0"
+}

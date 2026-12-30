@@ -1,0 +1,23 @@
+{
+  "data_utc": "20261230T213231.754374Z",
+  "maquina": "j33i-lab",
+  "perfil": "j33i",
+  "usb": false,
+  "duracao": 2,
+  "resultado": "falha",
+  "zImage": "1182b489c80ccebeca81f2724ca655b35688dd7e76cbdedf623f3716e58ec9d8",
+  "dtb": "1aed538f74f3dde2c57f4d4bc3ed2baf8bc98fddd12ebb5ccb4255d863ef7f5c",
+  "qemu": "a20dd1b67888e690cd15953b66e094d7646138050d572b78e0802e64037ea75c",
+  "versao": "7.3.11-a1469-r2",
+  "wdt": false,
+  "frequencias": false,
+  "ethernet": false,
+  "perder_irq": false,
+  "falha_wdt": false,
+  "partida": true,
+  "bundle_laboratorio": "1adde067174efdf0309bf4ae012b48a60b34b85f2e9b8f9f8ad557a4a280b264",
+  "bundle_fisico": "027ef53e6c4f18bfd6b955b0b1579e5718eec70be5936fe949c962017f3d922a",
+  "erro": "Sem confirmação a1469-ram#",
+  "tempo_real_s": 40.087,
+  "sha256_log": "2f7d64d77b9c34b72b78d7043872ebc80ceae02820e7b95938809ab9c6c28070"
+}

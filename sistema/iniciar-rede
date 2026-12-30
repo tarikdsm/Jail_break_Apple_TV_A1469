@@ -1,0 +1,32 @@
+#!/bin/sh
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+# No hardware real o SSH escuta apenas na rede local do cabo USB.
+# Em QEMU o teste usa a controladora SMSC da placa virtual.
+case "$(cat /run/placa)" in
+    'S5L8947X j33iap') nic=usb0 address=10.55.0.2 ;;
+    'V2P-CA9') nic=eth0 address=10.0.2.15 ;;
+    *) exit 1 ;;
+esac
+(
+    for i in $(seq 1 45); do
+        [ -d "/sys/class/net/$nic" ] && break
+        sleep 1
+    done
+    if ! ip link set dev "$nic" up || ! ip addr add "$address/24" dev "$nic"; then
+        echo "Indisponível: $nic. Use o console local."
+        exit 1
+    fi
+    if [ "$nic" = eth0 ]; then
+        ip route add default via 10.0.2.2
+    fi
+    echo "Link de diagnóstico: $nic $address"
+    [ -s /root/.ssh/authorized_keys ] || exit 0
+    umask 077
+    /bin/dropbearkey -t ed25519 -f /run/host.key >/run/host.txt 2>&1 || { cat /run/host.txt; exit 1; }
+    grep '^ssh-ed25519 ' /run/host.txt > /run/host.pub || exit 1
+    echo 'Chave pública do servidor desta sessão'
+    cat /run/host.pub
+    if /sbin/dropbear -E -s -j -k -p "$address:22" -r /run/host.key -P /run/dropbear.pid; then
+        echo "SSH_PRONTO $address"
+    fi
+) </dev/null >/dev/console 2>&1 &

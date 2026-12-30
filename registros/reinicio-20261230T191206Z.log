@@ -1,0 +1,6 @@
+2026-12-30T19:12:06Z  Antes: AppleTV3,2 J33iAP 8.4.4 12H1006, porta 3-1, confiança validada.
+2026-12-30T19:12:10Z  Leitura prévia validada: afc-20261230T191206Z.json
+2026-12-30T19:12:11Z  Solicitando um único reinício normal via idevicediagnostics restart.
+2026-12-30T19:12:11Z  Cliente de diagnósticos concluiu a solicitação. Aguardando confirmação física via USB.
+2026-12-30T19:12:21Z  Saída do dispositivo USB normal registrada.
+2026-12-30T19:14:41Z  Não foi possível confirmar o ciclo completo de saída e retorno do USB.

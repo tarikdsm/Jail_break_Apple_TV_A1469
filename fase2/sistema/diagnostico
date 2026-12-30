@@ -1,0 +1,25 @@
+#!/bin/sh
+echo "Placa: $(cat /run/placa)"
+uname -a
+head -n 12 /proc/cpuinfo
+free -m
+ip -4 addr show
+for x in /sys/class/thermal/thermal_zone*/temp; do
+    [ ! -r "$x" ] || printf '%s = %s m°C\n' "$x" "$(cat "$x")"
+done
+if [ -e /dev/mtd0 ] || [ -e /dev/nand0 ]; then
+    echo 'ERRO: armazenamento inesperado'
+    exit 1
+fi
+echo 'Sem dispositivo NAND exposto'
+cat /proc/mounts
+for f in /sys/devices/system/clocksource/clocksource0/current_clocksource \
+         /sys/devices/system/clockevents/clockevent0/current_device \
+         /sys/class/udc/*/state /sys/class/drm/*/status \
+         /sys/class/net/*/operstate /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq; do
+    [ ! -r "$f" ] || printf '%s = %s\n' "$f" "$(cat "$f")"
+done
+for f in /sys/class/net/*/device/driver /sys/class/udc/*/device/driver; do
+    [ ! -L "$f" ] || printf '%s -> %s\n' "$f" "$(readlink -f "$f")"
+done
+cat /proc/interrupts

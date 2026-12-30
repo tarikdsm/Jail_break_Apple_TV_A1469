@@ -1,0 +1,57 @@
+Wed Dec 30 20:06:53 UTC 2026
+fase2/testes/mac.c: In function 'main':
+fase2/testes/mac.c:97:42: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                          ^
+fase2/testes/mac.c:97:44: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                            ^
+fase2/testes/mac.c:97:43: error: statement with no effect [-Werror=unused-value]
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                           ^
+fase2/testes/mac.c:97:44: error: expected ';' before 't'
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                            ^~
+      |                                            ;
+fase2/testes/mac.c:97:46: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                              ^
+fase2/testes/mac.c:97:48: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                ^
+fase2/testes/mac.c:97:57: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                         ^
+fase2/testes/mac.c:97:17: error: this 'if' clause does not guard... [-Werror=misleading-indentation]
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                 ^~
+fase2/testes/mac.c:97:58: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                          ^
+fase2/testes/mac.c:97:59: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                           ^
+fase2/testes/mac.c:97:58: error: statement with no effect [-Werror=unused-value]
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                          ^
+fase2/testes/mac.c:97:59: error: expected ';' before 't'
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                           ^~
+      |                                                           ;
+fase2/testes/mac.c:97:61: error: stray '\' in program
+   97 |                 if (burst && frame < 127)\n\t\t\tn = 64;\n\t\tsize_t padded = n < ETH_ZLEN - ETH_HLEN ? ETH_ZLEN - ETH_HLEN : n;
+      |                                                             ^
+fase2/testes/mac.c:109:39: error: 'padded' undeclared (first use in this function)
+  109 |                 REQUIRE(r == (ssize_t)padded);
+      |                                       ^~~~~~
+fase2/testes/mac.c:21:34: note: in definition of macro 'REQUIRE'
+   21 | #define REQUIRE(expr) do { if (!(expr)) { \
+      |                                  ^~~~
+fase2/testes/mac.c:109:39: note: each undeclared identifier is reported only once for each function it appears in
+  109 |                 REQUIRE(r == (ssize_t)padded);
+      |                                       ^~~~~~
+fase2/testes/mac.c:21:34: note: in definition of macro 'REQUIRE'
+   21 | #define REQUIRE(expr) do { if (!(expr)) { \
+      |                                  ^~~~
+cc1: all warnings being treated as errors
+rc=1

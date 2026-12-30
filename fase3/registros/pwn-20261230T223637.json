@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T223637.293823Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "RuntimeError: A unidade não entrou em PWND:[checkm8]",
+  "fim_utc": "2026-12-30T22:36:39.211190Z",
+  "sha256_log": "667e367333f957ffad90580247b4a413388e08a59d61616ecdee111988919ea7"
+}

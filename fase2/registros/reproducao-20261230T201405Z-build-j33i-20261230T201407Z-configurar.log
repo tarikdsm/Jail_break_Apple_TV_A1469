@@ -1,0 +1,92 @@
+  installed arch/arm/boot/dts/apple/Makefile
+  installed arch/arm/boot/dts/apple/s5l8947x-j33iap.dts
+  installed arch/arm/boot/dts/apple/s5l8947x.dtsi
+  installed arch/arm/mach-apple/Kconfig
+  installed arch/arm/mach-apple/Makefile
+  installed arch/arm/mach-apple/s5l8947x.c
+  installed arch/arm/mach-apple/s5l8947x.h
+  installed arch/arm/mach-apple/wdt-clocksource.c
+  installed arch/arm/mach-apple/wdt-dev.c
+  installed drivers/clk/clk-s5l8940x-pmgr.c
+  installed drivers/cpufreq/s5l8947x-cpufreq.c
+  installed drivers/crypto/s5l8947x-aes.c
+  installed drivers/crypto/s5l8947x-sha.c
+  installed drivers/dma/s5l8947x-cdma.c
+  installed drivers/gpu/drm/apple-sgx/Kconfig
+  installed drivers/gpu/drm/apple-sgx/Makefile
+  installed drivers/gpu/drm/apple-sgx/apple_sgx.h
+  installed drivers/gpu/drm/apple-sgx/apple_sgx_drm.c
+  installed drivers/gpu/drm/apple-sgx/apple_sgx_hw.c
+  installed drivers/gpu/drm/s5l8947x/Kconfig
+  installed drivers/gpu/drm/s5l8947x/Makefile
+  installed drivers/gpu/drm/s5l8947x/s5l8947x_drm.c
+  installed drivers/hwmon/apple-pmu-hwmon.c
+  installed drivers/i2c/busses/i2c-s5l8940x.c
+  installed drivers/input/misc/s5l8947x-mcu.c
+  installed drivers/irqchip/irq-apple-aic1.c
+  installed drivers/media/platform/apple/Kconfig
+  installed drivers/media/platform/apple/Makefile
+  installed drivers/media/platform/apple/s5l8947x-jpeg.c
+  installed drivers/media/platform/apple/s5l8947x-m2sc.c
+  installed drivers/mfd/apple-pmu-i2c.c
+  installed drivers/mtd/devices/s5l8947x-fmi.c
+  installed drivers/mtd/s5l8947x-ftl.c
+  installed drivers/net/ethernet/apple/s5l_fe.c
+  installed drivers/phy/phy-apple-s5l-usb.c
+  installed drivers/pinctrl/pinctrl-s5l8940x-gpio.c
+  installed drivers/regulator/apple-pmu-pwrsw.c
+  installed drivers/rtc/rtc-apple-pmu.c
+  installed drivers/soc/apple/s5l8947x-iop.c
+  installed drivers/soc/apple/s5l8947x-vxd.c
+  installed include/linux/apple-pmu-i2c.h
+  installed include/linux/irqchip/apple-aic1.h
+  installed include/linux/s5l8947x-aes.h
+  installed include/linux/s5l8947x-display.h
+  installed include/uapi/drm/apple_sgx_drm.h
+  installed sound/arm/s5l8947x-audio.c
+  applied 0001-s5l8947x-kconfig-and-makefile-glue.patch
+  applied 0002-tty-serial-samsung-support-s5l8947x-uarts.patch
+  applied 0003-init-reinitialise-aic1-before-kernel-init.patch
+  applied 0004-arm-alignment-fixup-user-addresses-from-kernel-mode.patch
+  applied 0005-usb-dwc2-busy-wait-in-dwc2-wait-for-mode.patch
+  applied 0006-sched-fair-disable-delay-dequeue.patch
+[apply-kernel-tree] Done (52 change(s)).
+make: Entering directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11'
+make[1]: a entrar na pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj"
+  UPD     /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj/Makefile
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  LEX     scripts/kconfig/lexer.lex.c
+  YACC    scripts/kconfig/parser.tab.[ch]
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTLD  scripts/kconfig/conf
+#
+# configuration written to .config
+#
+make[1]: a sair da pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj"
+make: Leaving directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11'
+make: Entering directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11'
+make[1]: a entrar na pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj"
+.config:11147:warning: override: reassigning to symbol NFS_FS
+.config:11150:warning: override: reassigning to symbol PANIC_TIMEOUT
+.config:11152:warning: override: reassigning to symbol ARM_PAN
+.config:11155:warning: override: reassigning to symbol LOCALVERSION
+#
+# configuration written to .config
+#
+make[1]: a sair da pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/obj"
+make: Leaving directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/limpo-0PLgT0P1/.trabalho/fase2/j33i/.trabalho/fontes/linux-7.3.11'
+CONFIG_LOCALVERSION="-a1469-r2"
+CONFIG_INITRAMFS_SOURCE="a1469.cpio"
+CONFIG_ARCH_APPLE_S5L=y
+CONFIG_ARCH_VEXPRESS=y
+CONFIG_ARM_APPENDED_DTB=y
+CONFIG_S5L_FE=y
+CONFIG_USB_CDC_COMPOSITE=y

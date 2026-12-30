@@ -1,0 +1,26 @@
+2026-12-30T19:52:36.782805+00:00
+gpgv: Signature made Thu Apr 25 15:11:21 2024 UTC
+gpgv:                using RSA key F6ECB3762474EDA9D21B7022871920D1991BC93C
+gpgv: Good signature from "Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>"
+Fonte verificada no índice assinado qemu_8.2.2+ds.orig.tar.xz 5e692dd20950a819ff6550cd3974e00319a93f47c0a15f808c58df1a9e4d2478
+SHA256 OK ninja-build_1.11.1-2_amd64.deb
+SHA256 OK meson_1.3.2-1ubuntu1_all.deb
+SHA256 OK libglib2.0-dev_2.80.0-6ubuntu3.10_amd64.deb
+SHA256 OK libglib2.0-dev-bin_2.80.0-6ubuntu3.10_amd64.deb
+SHA256 OK libpixman-1-dev_0.42.2-1build1_amd64.deb
+SHA256 OK libfdt-dev_1.7.0-2build1_amd64.deb
+SHA256 OK libfdt1_1.7.0-2build1_amd64.deb
+SHA256 OK libpcre2-dev_10.42-4ubuntu2.2_amd64.deb
+SHA256 OK libpcre2-posix3_10.42-4ubuntu2.2_amd64.deb
+SHA256 OK libpcre2-16-0_10.42-4ubuntu2.2_amd64.deb
+SHA256 OK libffi-dev_3.4.6-1build1_amd64.deb
+SHA256 OK libmount-dev_2.39.3-9ubuntu6.7_amd64.deb
+SHA256 OK libblkid-dev_2.39.3-9ubuntu6.7_amd64.deb
+SHA256 OK libselinux1-dev_3.5-2ubuntu2.1_amd64.deb
+SHA256 OK libsepol-dev_3.5-2build1_amd64.deb
+SHA256 OK zlib1g-dev_1.3.dfsg-3.1ubuntu2.3_amd64.deb
+SHA256 OK libslirp-dev_4.7.0-1ubuntu3.1_amd64.deb
+SHA256 OK libslirp0_4.7.0-1ubuntu3.1_amd64.deb
+SHA256 OK python3-packaging_24.0-1_all.deb
+19 pacotes extraídos sem instalação global.
+Fonte QEMU 8.2.2 disponível.

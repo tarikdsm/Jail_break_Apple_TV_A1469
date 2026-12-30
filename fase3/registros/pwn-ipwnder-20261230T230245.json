@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T230245.532187Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-ipwnder",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "RuntimeError: pwnedDFU retornou 255",
+  "fim_utc": "2026-12-30T23:03:07.581115Z",
+  "sha256_log": "0aebae345cbca2a8ac507cbece91f8de564382ffd55cbc183f4fb76a320ee7e4"
+}

@@ -1,0 +1,74 @@
+test_ciclo_simulado_com_recuperacao_e_afc_tardio (__main__.Operacoes.test_ciclo_simulado_com_recuperacao_e_afc_tardio) ... ok
+test_consulta_nao_cria_pasta (__main__.Operacoes.test_consulta_nao_cria_pasta) ... ERROR
+test_nao_sobrescreve_pasta_existente (__main__.Operacoes.test_nao_sobrescreve_pasta_existente) ... ERROR
+test_opcao_de_reinicio_obrigatoria (__main__.Operacoes.test_opcao_de_reinicio_obrigatoria) ... ok
+test_recusa_duas_unidades (__main__.Operacoes.test_recusa_duas_unidades) ... ok
+test_recusa_espaco_insuficiente (__main__.Operacoes.test_recusa_espaco_insuficiente) ... ERROR
+test_recusa_outra_revisao (__main__.Operacoes.test_recusa_outra_revisao) ... ok
+test_recusa_sem_confianca (__main__.Operacoes.test_recusa_sem_confianca) ... ok
+test_reinicio_bloqueado_se_unidade_trocou (__main__.Operacoes.test_reinicio_bloqueado_se_unidade_trocou) ... ok
+
+======================================================================
+ERROR: test_consulta_nao_cria_pasta (__main__.Operacoes.test_consulta_nao_cria_pasta)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 65, in verify
+    raise RuntimeError('Pasta AFC do projeto ausente ou inválida.')
+RuntimeError: Pasta AFC do projeto ausente ou inválida.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/./testes/operacoes.py", line 66, in test_consulta_nao_cria_pasta
+    arquivos.verify(self.uid)
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 92, in verify
+    print(log.relative_to(ROOT))
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/tmp/tmp1x6xp1i5/afc-20261230T192645Z.json' is not in the subpath of '/home/tarik/Projetos/Apple_TV_antigo'
+
+======================================================================
+ERROR: test_nao_sobrescreve_pasta_existente (__main__.Operacoes.test_nao_sobrescreve_pasta_existente)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 59, in verify
+    raise RuntimeError('Pasta já existe. Nenhum arquivo foi sobrescrito. Confira sem --copiar.')
+RuntimeError: Pasta já existe. Nenhum arquivo foi sobrescrito. Confira sem --copiar.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/./testes/operacoes.py", line 59, in test_nao_sobrescreve_pasta_existente
+    arquivos.verify(self.uid,copy=True)
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 92, in verify
+    print(log.relative_to(ROOT))
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/tmp/tmpe09v75xx/afc-20261230T192645Z.json' is not in the subpath of '/home/tarik/Projetos/Apple_TV_antigo'
+
+======================================================================
+ERROR: test_recusa_espaco_insuficiente (__main__.Operacoes.test_recusa_espaco_insuficiente)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 61, in verify
+    raise RuntimeError('Espaço insuficiente.')
+RuntimeError: Espaço insuficiente.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/./testes/operacoes.py", line 73, in test_recusa_espaco_insuficiente
+    arquivos.verify(self.uid,copy=True)
+  File "/home/tarik/Projetos/Apple_TV_antigo/scripts/arquivos.py", line 92, in verify
+    print(log.relative_to(ROOT))
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/tmp/tmp1mgcvo95/afc-20261230T192645Z.json' is not in the subpath of '/home/tarik/Projetos/Apple_TV_antigo'
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.070s
+
+FAILED (errors=3)

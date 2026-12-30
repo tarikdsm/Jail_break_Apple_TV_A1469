@@ -1,0 +1,14 @@
+Executor: Kimi K3.1 Pro
+Ação: pwn-native; nenhuma escrita NAND solicitada.
+Executor: Kimi K3.1 Pro; checkm8 nativo, sem escrita NAND.
+CPID 8947 e SRTG iBoot-1458.2 confirmados.
+Fase 1: preparação do heap.
+Heap: 100/626
+Heap: 200/626
+Heap: 300/626
+Heap: 400/626
+Heap: 500/626
+Heap: 600/626
+Reset USB: -5
+Unidade não reencontrada na fase 2
+RuntimeError: checkm8-native retornou 1

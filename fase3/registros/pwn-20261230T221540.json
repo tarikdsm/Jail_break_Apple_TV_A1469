@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T221540.083876Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "ValueError: The device has no langid (permission issue, no string descriptors supported or device error)",
+  "fim_utc": "2026-12-30T22:15:40.143780Z",
+  "sha256_log": "2da68f6a171668aee334771609c44e47d728fd10d0d33dedbbc068452ae69146"
+}

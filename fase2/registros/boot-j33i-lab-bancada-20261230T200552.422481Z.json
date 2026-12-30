@@ -1,0 +1,93 @@
+{
+  "data_utc": "20261230T200552.422481Z",
+  "maquina": "j33i-lab",
+  "perfil": "bancada",
+  "usb": true,
+  "duracao": 2,
+  "resultado": "aprovado",
+  "zImage": "52df2a17be92a8cd29f5603e19c2a40c43833e0e717fd840d4f73f848fc4daec",
+  "dtb": "91277baa0f2f068c3f2b36a0a8e25aa48fb0c41b465802b63332f2698a9abc32",
+  "qemu": "094c2fd1e20ada4c394cfd7772e0e1439a670e104523066bb58c6ec3c96e0dcb",
+  "versao": "7.3.11-a1469-lab",
+  "wdt": false,
+  "frequencias": true,
+  "ethernet": true,
+  "prompt_s": 2.505,
+  "antes": [
+    404,
+    10,
+    39395764,
+    5,
+    10,
+    0
+  ],
+  "fe_inicio": [
+    7,
+    12,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fe_ativo": [
+    15,
+    19,
+    15,
+    512,
+    512,
+    0,
+    0,
+    309280,
+    309280,
+    5,
+    0,
+    0,
+    0,
+    512
+  ],
+  "fe_final": [
+    15,
+    32,
+    20,
+    1024,
+    1024,
+    0,
+    0,
+    618560,
+    618560,
+    5,
+    0,
+    0,
+    0,
+    1024
+  ],
+  "intervalo_host_s": 2.105,
+  "uptime_s": [
+    5.54,
+    7.55
+  ],
+  "depois": [
+    1911,
+    1043,
+    174218616,
+    5,
+    19,
+    0
+  ],
+  "saida_qemu": 0,
+  "kunit": {
+    "s5l-fe-a1469": 5,
+    "s5l-usb-phy-a1469": 3,
+    "s5l-video-a1469": 4
+  },
+  "tempo_real_s": 9.491,
+  "sha256_log": "53233e2fc3a0aed0cb58d97920be6c3d5e6af6dd220b3f8396b9b630be3f45a4"
+}

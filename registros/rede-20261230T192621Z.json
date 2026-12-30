@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-30T19:26:21Z",
+  "usb": "05ac:12a7",
+  "placa": "J33iAP",
+  "sistema": "12H1006",
+  "modelo": "AppleTV3,2",
+  "servico": "_airplay._tcp",
+  "ethernet_usb_confere_com_airplay": true,
+  "quantidade_ipv4": 1,
+  "aviso": "Verificação do sistema Apple. Nenhum teste de driver Ethernet Linux."
+}

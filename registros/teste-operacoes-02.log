@@ -1,0 +1,14 @@
+test_ciclo_simulado_com_recuperacao_e_afc_tardio (__main__.Operacoes.test_ciclo_simulado_com_recuperacao_e_afc_tardio) ... ok
+test_consulta_nao_cria_pasta (__main__.Operacoes.test_consulta_nao_cria_pasta) ... ok
+test_nao_sobrescreve_pasta_existente (__main__.Operacoes.test_nao_sobrescreve_pasta_existente) ... ok
+test_opcao_de_reinicio_obrigatoria (__main__.Operacoes.test_opcao_de_reinicio_obrigatoria) ... ok
+test_recusa_duas_unidades (__main__.Operacoes.test_recusa_duas_unidades) ... ok
+test_recusa_espaco_insuficiente (__main__.Operacoes.test_recusa_espaco_insuficiente) ... ok
+test_recusa_outra_revisao (__main__.Operacoes.test_recusa_outra_revisao) ... ok
+test_recusa_sem_confianca (__main__.Operacoes.test_recusa_sem_confianca) ... ok
+test_reinicio_bloqueado_se_unidade_trocou (__main__.Operacoes.test_reinicio_bloqueado_se_unidade_trocou) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.064s
+
+OK

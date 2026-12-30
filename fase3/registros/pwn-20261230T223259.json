@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261230T223259.143280Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "RuntimeError: Nenhuma Apple TV em SecureROM DFU 05ac:1227",
+  "fim_utc": "2026-12-30T22:33:04.216481Z",
+  "sha256_log": "9df07f027f44f9ce34da97b6576da3d745712bc392fbfedc19b9dd678d4d57ae"
+}

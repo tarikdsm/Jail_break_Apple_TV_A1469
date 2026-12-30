@@ -1,0 +1,87 @@
+{
+  "inicio_utc": "2026-12-30T20:03:16.572056+00:00",
+  "resultado": "ok",
+  "opcoes": {
+    "fe_loopback": true,
+    "ram_mib": 512
+  },
+  "alcance": "Somente QEMU j33i-lab, acelerador qtest, sem kernel nem hardware físico",
+  "log": "qtest-20261230T200316572056Z.log",
+  "comandos_qtest": 2344,
+  "verificacoes": 1377,
+  "grupos": {
+    "memoria_e_cache": "ok",
+    "pmgr": "ok",
+    "temporizador": "ok",
+    "interrupcoes": "ok",
+    "serial": "ok",
+    "contadores": "ok",
+    "reinicio": "ok",
+    "mdio": "ok",
+    "quadros": "ok",
+    "limites_dma": "ok",
+    "desligamento": "ok"
+  },
+  "bordas_irq0": {
+    "raise": 13,
+    "lower": 13
+  },
+  "sha256": {
+    "fase2/testes/qtest.py": "04758488603e8e08cc7be37903a00871615ede6670342b19e86c0f06131cea77",
+    ".trabalho/fase2/qemu/build/qemu-system-arm": "094c2fd1e20ada4c394cfd7772e0e1439a670e104523066bb58c6ec3c96e0dcb",
+    "fase2/emulador/j33i-lab.c": "b13cf21f10d9c00c833c95c2a50eb42b572c745d39f955fe39b97b1bd272c4a9",
+    ".trabalho/fase2/qemu/src/hw/arm/j33i-lab.c": "b13cf21f10d9c00c833c95c2a50eb42b572c745d39f955fe39b97b1bd272c4a9",
+    "fase2/emulador/s5l-fe-lab.c": "c358e2d82f9826e7fc75b43bdc97d221a676def393406f1c9af283169cda3405",
+    ".trabalho/fase2/qemu/src/hw/arm/s5l-fe-lab.c": "c358e2d82f9826e7fc75b43bdc97d221a676def393406f1c9af283169cda3405",
+    "fase2/emulador/s5l-fe-lab.h": "fba8ffa8e429940590f3cb43a28eaefbac6c107071ee496e8b8ffedde2b68e0c",
+    ".trabalho/fase2/qemu/src/hw/arm/s5l-fe-lab.h": "fba8ffa8e429940590f3cb43a28eaefbac6c107071ee496e8b8ffedde2b68e0c",
+    "fase2/registros/qtest-20261230T200316572056Z.log": "a54379f8dbe125692526ddad838567b048c72e5ab5557670ca5004334db4625c"
+  },
+  "qemu": {
+    "qemu": {
+      "micro": 2,
+      "minor": 2,
+      "major": 8
+    },
+    "package": ""
+  },
+  "evento_reset": {
+    "guest": true,
+    "reason": "guest-reset"
+  },
+  "quadros": {
+    "tx": 130,
+    "rx_comparados_com_fcs": 129,
+    "sem_descritor_rx": 1,
+    "comprimentos_sem_fcs": [
+      60,
+      256,
+      257,
+      1514,
+      1518
+    ],
+    "acks_irq27": 3
+  },
+  "rejeicoes_esperadas_dma": [
+    "base desalinhada",
+    "anel após a RAM",
+    "anel parcialmente na RAM",
+    "anéis coincidentes",
+    "tamanho TX curto",
+    "tamanho TX longo",
+    "elo inesperado",
+    "TX antes da RAM",
+    "TX na área do anel",
+    "capacidade RX",
+    "fim prematuro do anel",
+    "RX parcialmente na RAM",
+    "TX e RX sobrepostos"
+  ],
+  "recuperacao_dma": "ok",
+  "evento_desligamento": {
+    "guest": true,
+    "reason": "guest-shutdown"
+  },
+  "saida_qemu": 0,
+  "fim_utc": "2026-12-30T20:03:16.749396+00:00"
+}

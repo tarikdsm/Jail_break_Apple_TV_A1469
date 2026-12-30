@@ -1,0 +1,19 @@
+Wed Dec 30 19:27:19 UTC 2026
+61 pacotes correspondem ao TSV e aos três manifestos SHA-256.
+61 pacotes verificados.
+Extração local concluída: .trabalho/host
+Extração local concluída: .trabalho/usb
+Extração local concluída: .trabalho/armhf
+61 pacotes correspondem ao TSV e aos três manifestos SHA-256.
+ideviceinfo 1.4.0
+arm-linux-gnueabihf-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+S5L8947X j33iap
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+Teste QEMU, sem Apple TV física. Início UTC 20261230-192721
+SHA256 zImage = b5445b34de60eb964d201dc2efaa238bd883a6e902ac29efd3a000b54387018c
+Somente console. Sem interface de rede e sem acesso à chave do projeto.
+Prompt em 2.50 s de tempo real do host.
+OK. Console, CPU ARMv7, placa virtual, diagnóstico, desligamento sem usar SSH.
+Console em registros/qemu-20261230-192721.log
+Teste sem rede ou chaves concluído em pacotes-teste-Yq2nsjIt.
+Wed Dec 30 19:27:24 UTC 2026

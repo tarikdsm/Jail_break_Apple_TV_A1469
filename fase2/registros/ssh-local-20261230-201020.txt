@@ -1,0 +1,48 @@
+Teste QEMU, sem Apple TV física. Início UTC 20261230-201020
+SHA256 zImage = 1182b489c80ccebeca81f2724ca655b35688dd7e76cbdedf623f3716e58ec9d8
+Boot até SSH e prompt em 6.91 s de tempo real do host.
+Console serial interativo respondeu ao comando.
+Placa: V2P-CA9
+Linux a1469-ram 7.3.11-a1469-r2 #1 2026-12-30 00:00:00 UTC armv7l GNU/Linux
+processor	: 0
+model name	: ARMv7 Processor rev 0 (v7l)
+BogoMIPS	: 2.00
+Features	: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpd32 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc09
+CPU revision	: 0
+
+Hardware	: ARM-Versatile Express
+Revision	: 0000
+              total        used        free      shared  buff/cache   available
+Mem:            500           6         488           5           5         484
+Swap:             0           0           0
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue qlen 1000
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    inet 10.0.2.15/24 scope global eth0
+       valid_lft forever preferred_lft forever
+Sem dispositivo NAND exposto
+rootfs / rootfs rw,size=219948k,nr_inodes=54987 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=219948k,nr_inodes=54987,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+devpts /dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=000 0 0
+tmpfs /run tmpfs rw,nosuid,nodev,relatime,size=16384k,mode=755 0 0
+tmpfs /tmp tmpfs rw,nosuid,nodev,relatime,size=65536k 0 0
+/sys/devices/system/clocksource/clocksource0/current_clocksource = arm,sp804
+/sys/devices/system/clockevents/clockevent0/current_device = arm,sp804
+/sys/class/net/eth0/operstate = up
+/sys/class/net/lo/operstate = unknown
+/sys/class/net/eth0/device/driver -> /sys/bus/platform/drivers/smsc911x
+            CPU0       
+  16:       1566  GIC-0   34 Level     timer
+  17:         28  GIC-0   47 Level     eth0
+  18:          2  GIC-0   37 Level     uart-pl011
+ Err:          0
+SSH_E_RAM_OK
+OK. Um núcleo, um shell, nenhuma taint, SSH por chave, raiz em RAM e desligamento da VM.
+Console em fase2/registros/ssh-local-20261230-201020.log

@@ -1,0 +1,43 @@
+{
+  "data_utc": "20261230T200320.601735Z",
+  "maquina": "j33i-lab",
+  "perfil": "j33i",
+  "usb": false,
+  "duracao": 2,
+  "resultado": "falha",
+  "zImage": "dc8c89f60f45f793e5c66392a94da69001c91011e65cf966241d7814b5ab053c",
+  "dtb": "91277baa0f2f068c3f2b36a0a8e25aa48fb0c41b465802b63332f2698a9abc32",
+  "qemu": "094c2fd1e20ada4c394cfd7772e0e1439a670e104523066bb58c6ec3c96e0dcb",
+  "versao": "7.3.11-a1469-r2",
+  "wdt": false,
+  "frequencias": false,
+  "ethernet": true,
+  "prompt_s": 2.404,
+  "antes": [
+    281,
+    4,
+    24990960,
+    5,
+    4,
+    0
+  ],
+  "fe_inicio": [
+    7,
+    12,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "erro": "Sem confirmação APROVADO_LINK_100_FULL",
+  "tempo_real_s": 3.315,
+  "sha256_log": "889396809204f00e993122fd03384741f26affade59d7f08612adab73bd54cc6"
+}

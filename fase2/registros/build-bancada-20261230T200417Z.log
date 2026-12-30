@@ -1,0 +1,67 @@
+Wed Dec 30 20:04:17 UTC 2026
+Perfil bancada. Trabalho local, sem USB.
+zImage: OK
+s5l8947x-j33iap.dtb: OK
+kernel.config: OK
+boot-bundle-s5l8947x-j33iap.bin: OK
+vexpress-v2p-ca9.dtb: OK
+61 pacotes correspondem ao TSV e aos três manifestos SHA-256.
+Velliangiri 51f77800ea6fd95b73cbbbc7d991b56fb1d2bc4d
+linux-7.3.11.tar.xz: OK
+sistema/teste-enlace: ELF 32-bit LSB pie executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, BuildID[sha1]=c67b81e15a4a2640ae763e72626df968f2e43873, for GNU/Linux 3.2.0, stripped
+sistema/teste-mac:    ELF 32-bit LSB pie executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, BuildID[sha1]=b45f2e351964f1b2ed5411ee1bb4dd4485fbd715, for GNU/Linux 3.2.0, stripped
+-rw------- 1 tarik tarik 4.9M Dec 30 20:04 /home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/bancada/.trabalho/initramfs.cpio
+patching file drivers/net/ethernet/apple/s5l_fe.c
+patching file drivers/phy/phy-apple-s5l-usb.c
+patching file drivers/net/ethernet/apple/s5l_fe.c
+Configuração conferida.
+make: Entering directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/bancada/.trabalho/fontes/linux-7.3.11'
+make[1]: a entrar na pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/bancada/.trabalho/obj"
+  SYNC    include/config/auto.conf.cmd
+  COPY    usr/initramfs_inc_data
+  AS      usr/initramfs_data.o
+  AR      usr/built-in.a
+  CC      drivers/phy/phy-apple-s5l-usb.o
+  AR      drivers/phy/built-in.a
+  CC      drivers/net/ethernet/apple/s5l_fe.o
+  AR      drivers/net/ethernet/apple/built-in.a
+  AR      drivers/net/ethernet/built-in.a
+  AR      drivers/net/built-in.a
+  AR      drivers/built-in.a
+  AR      built-in.a
+  AR      built-in-fixup.a
+  COPY    vmlinux.a
+  LD      vmlinux.o
+  MODPOST vmlinux.symvers
+  KSYMS   .tmp_vmlinux0.kallsyms.S
+  AS      .tmp_vmlinux0.kallsyms.o
+  LD      .tmp_vmlinux1
+  NM      .tmp_vmlinux1.syms
+  KSYMS   .tmp_vmlinux1.kallsyms.S
+  AS      .tmp_vmlinux1.kallsyms.o
+  LD      .tmp_vmlinux2
+  NM      .tmp_vmlinux2.syms
+  KSYMS   .tmp_vmlinux2.kallsyms.S
+  AS      .tmp_vmlinux2.kallsyms.o
+  LD      vmlinux.unstripped
+  NM      System.map
+  SORTTAB vmlinux.unstripped
+  OBJCOPY vmlinux
+  GEN     modules.builtin.modinfo
+  GEN     modules.builtin
+  OBJCOPY arch/arm/boot/Image
+  Kernel: arch/arm/boot/Image is ready
+  XZKERN  arch/arm/boot/compressed/piggy_data
+  AS      arch/arm/boot/compressed/piggy.o
+  LD      arch/arm/boot/compressed/vmlinux
+  OBJCOPY arch/arm/boot/zImage
+  Kernel: arch/arm/boot/zImage is ready
+make[1]: a sair da pasta "/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/bancada/.trabalho/obj"
+make: Leaving directory '/home/tarik/Projetos/Apple_TV_antigo/.trabalho/fase2/bancada/.trabalho/fontes/linux-7.3.11'
+zImage: OK
+s5l8947x-j33iap.dtb: OK
+vexpress-v2p-ca9.dtb: OK
+kernel.config: OK
+4639736 zImage
+Compilação bancada pronta no servidor.
+Fim código 0 em 2026-12-30T20:04:34Z

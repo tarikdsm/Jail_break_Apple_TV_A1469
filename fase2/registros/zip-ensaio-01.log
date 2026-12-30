@@ -1,0 +1,12 @@
+Arquivos preservados da primeira etapa 113
+Traceback (most recent call last):
+  File "/home/tarik/Projetos/Apple_TV_antigo/fase2/scripts/entrega.py", line 147, in <module>
+    main()
+  File "/home/tarik/Projetos/Apple_TV_antigo/fase2/scripts/entrega.py", line 117, in main
+    content=collect()
+            ^^^^^^^^^
+  File "/home/tarik/Projetos/Apple_TV_antigo/fase2/scripts/entrega.py", line 86, in collect
+    check('id="'+anchor+'"' in result[dest].decode(), 'Âncora '+loc)
+  File "/home/tarik/Projetos/Apple_TV_antigo/fase2/scripts/entrega.py", line 30, in check
+    raise ValueError(why)
+ValueError: Âncora #sete-provas

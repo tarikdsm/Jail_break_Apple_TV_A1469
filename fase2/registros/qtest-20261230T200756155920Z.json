@@ -1,0 +1,96 @@
+{
+  "inicio_utc": "2026-12-30T20:07:56.155920+00:00",
+  "resultado": "ok",
+  "opcoes": {
+    "fe_loopback": true,
+    "fe_lost_irq": false,
+    "ram_mib": 512
+  },
+  "alcance": "Somente QEMU j33i-lab, acelerador qtest, sem kernel nem hardware físico",
+  "log": "qtest-20261230T200756155920Z.log",
+  "comandos_qtest": 2475,
+  "verificacoes": 1480,
+  "grupos": {
+    "memoria_e_cache": "ok",
+    "pmgr": "ok",
+    "temporizador": "ok",
+    "interrupcoes": "ok",
+    "serial": "ok",
+    "contadores": "ok",
+    "compensacao_wdt": "ok",
+    "reinicio": "ok",
+    "mdio": "ok",
+    "quadros": "ok",
+    "limites_dma": "ok",
+    "desligamento": "ok"
+  },
+  "bordas_irq0": {
+    "raise": 13,
+    "lower": 13
+  },
+  "sha256": {
+    "fase2/testes/qtest.py": "911a144efc7cdf690b34a359d8bc4a2175af87e4ffb85f005d72411b4a918fc3",
+    ".trabalho/fase2/qemu/build/qemu-system-arm": "a20dd1b67888e690cd15953b66e094d7646138050d572b78e0802e64037ea75c",
+    "fase2/emulador/j33i-lab.c": "be86f16a77523c0b2af70fff14d3c41b91d471bc32db94b1e3e26ccedc2c50a7",
+    ".trabalho/fase2/qemu/src/hw/arm/j33i-lab.c": "be86f16a77523c0b2af70fff14d3c41b91d471bc32db94b1e3e26ccedc2c50a7",
+    "fase2/emulador/s5l-fe-lab.c": "d229652a5b234b1862acc1b85d12148e528f8654cbce54652cbdb282d7a240a3",
+    ".trabalho/fase2/qemu/src/hw/arm/s5l-fe-lab.c": "d229652a5b234b1862acc1b85d12148e528f8654cbce54652cbdb282d7a240a3",
+    "fase2/emulador/s5l-fe-lab.h": "4e9d495e998a5eb27619d4b12eeef934caeda7c29e11df2b17401acfe2c39ed7",
+    ".trabalho/fase2/qemu/src/hw/arm/s5l-fe-lab.h": "4e9d495e998a5eb27619d4b12eeef934caeda7c29e11df2b17401acfe2c39ed7",
+    "fase2/registros/qtest-20261230T200756155920Z.log": "4f428a44f5d4ed5b322bcedc06f655ca1a8aeb7cc6ff36bf051ae24d90429c5c"
+  },
+  "qemu": {
+    "qemu": {
+      "micro": 2,
+      "minor": 2,
+      "major": 8
+    },
+    "package": ""
+  },
+  "wdt": {
+    "rearmes_periodicos": 6,
+    "periodo_s": 30,
+    "ticks_periodicos": 4320000000,
+    "transbordos_naturais_iniciais": 2,
+    "somatorios_de_64_bits": "ok"
+  },
+  "evento_reset": {
+    "guest": true,
+    "reason": "guest-reset"
+  },
+  "quadros": {
+    "tx": 130,
+    "rx_comparados_com_fcs": 129,
+    "sem_descritor_rx": 1,
+    "comprimentos_sem_fcs": [
+      60,
+      256,
+      257,
+      1514,
+      1518
+    ],
+    "acks_irq27": 3
+  },
+  "rejeicoes_esperadas_dma": [
+    "base desalinhada",
+    "anel após a RAM",
+    "anel parcialmente na RAM",
+    "anéis coincidentes",
+    "tamanho TX curto",
+    "tamanho TX longo",
+    "elo inesperado",
+    "TX antes da RAM",
+    "TX na área do anel",
+    "capacidade RX",
+    "fim prematuro do anel",
+    "RX parcialmente na RAM",
+    "TX e RX sobrepostos"
+  ],
+  "recuperacao_dma": "ok",
+  "evento_desligamento": {
+    "guest": true,
+    "reason": "guest-shutdown"
+  },
+  "saida_qemu": 0,
+  "fim_utc": "2026-12-30T20:07:56.333432+00:00"
+}

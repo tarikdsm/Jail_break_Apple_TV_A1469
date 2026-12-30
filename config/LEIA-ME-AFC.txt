@@ -1,0 +1,17 @@
+Apple TV A1469 (AppleTV3,2, J33iAP)
+Linux 7.3.11-a1469-ram para teste, 30/12/2026
+
+Esta pasta guarda ARQUIVOS DE DADOS enviados pela conexão USB da Apple.
+Ela não é a partição de inicialização. O sistema original continua instalado.
+
+zImage                              Kernel ARMv7 com initramfs em RAM.
+s5l8947x-j33iap.dtb                  Descrição da placa Apple TV A1469.
+boot-bundle-s5l8947x-j33iap.bin      Pacote do port Velliangiri com esses dois arquivos.
+SHA256SUMS                          Resumos para conferir a cópia.
+
+Origem do port: https://github.com/codetiger/velliangiri
+Commit: 51f77800ea6fd95b73cbbbc7d991b56fb1d2bc4d
+Linux: https://www.kernel.org/
+Apenas a zImage foi executada no QEMU, com a placa virtual VExpress.
+O pacote não é uma atualização Apple e não deve ser usado como restauração.
+Esta cópia não modifica a configuração de boot.

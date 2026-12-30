@@ -1,0 +1,8 @@
+Wed Dec 30 19:20:45 UTC 2026
+/home/tarik/Projetos/Apple_TV_antigo/.trabalho/reconstrucao-NMiCGXMJ/.trabalho/obj/net/devres.o /home/tarik/Projetos/Apple_TV_antigo/.trabalho/obj/net/devres.o differ: char 33, line 1
+net/devres.o divergente
+arch/arm/kernel/head.o idêntico
+/home/tarik/Projetos/Apple_TV_antigo/.trabalho/reconstrucao-NMiCGXMJ/.trabalho/obj/arch/arm/vdso/vdso.so /home/tarik/Projetos/Apple_TV_antigo/.trabalho/obj/arch/arm/vdso/vdso.so differ: char 597, line 1
+arch/arm/vdso/vdso.so divergente
+    Build ID: 4e32bf57d967186982c0963b79ebfd2017aeaedd
+    Build ID: fe6fdf109130cb4ce2ab25bb9ef584109fb3fefb

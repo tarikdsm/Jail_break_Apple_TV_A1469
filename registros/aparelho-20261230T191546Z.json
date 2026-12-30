@@ -1,0 +1,255 @@
+{
+  "utc": "2026-12-30T19:15:46Z",
+  "usb": {
+    "porta": "3-1",
+    "id": "05ac:12a7",
+    "velocidade_Mbps": "480"
+  },
+  "cliente": "ideviceinfo 1.4.0",
+  "dispositivo": {
+    "ProductType": "AppleTV3,2",
+    "HardwareModel": "J33iAP",
+    "HardwarePlatform": "s5l8947x",
+    "ChipID": 35143,
+    "BoardId": 0,
+    "DeviceClass": "AppleTV",
+    "CPUArchitecture": "armv7f",
+    "ProductVersion": "8.4.4",
+    "BuildVersion": "12H1006",
+    "FirmwareVersion": "iBoot-2261.30.37",
+    "ModelNumber": "MD199",
+    "HostAttached": true,
+    "TrustedHostAttached": true,
+    "ProductionSOC": true
+  },
+  "armazenamento_bytes": {
+    "TotalDiskCapacity": 7927234560,
+    "TotalDataCapacity": 6523650048,
+    "TotalSystemCapacity": 1403584512
+  },
+  "cpu": {
+    "tipo": "Cortex-A9",
+    "quantidade": 1,
+    "frequencia_hz": 850000000,
+    "base_de_tempo_hz": 24000000
+  },
+  "dtb_sha256": "88e8536fb89cb1b525873f905bb12176601f3e9df72a8474dca45c7521e9b664",
+  "comparacao": "Primeira faixa de reg e IRQs informados, sem teste funcional dos drivers.",
+  "blocos": [
+    {
+      "bloco": "aic",
+      "no_linux": "/soc@30000000/interrupt-controller@f200000",
+      "base_relativa": "0xf200000",
+      "tamanho_primeira_faixa": "0x10000",
+      "interrupcoes": null,
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": null,
+      "estado_dtb": "implícito"
+    },
+    {
+      "bloco": "gpio",
+      "no_linux": "/soc@30000000/gpio@fa00000",
+      "base_relativa": "0xfa00000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        119
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "pmgr",
+      "no_linux": "/soc@30000000/power-management@f100000",
+      "base_relativa": "0xf100000",
+      "tamanho_primeira_faixa": "0x7000",
+      "interrupcoes": null,
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": null,
+      "estado_dtb": "disabled"
+    },
+    {
+      "bloco": "wdt",
+      "no_linux": "/soc@30000000/timer@f103020",
+      "base_relativa": "0xf103020",
+      "tamanho_primeira_faixa": "0x10",
+      "interrupcoes": [
+        4
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "cdma",
+      "no_linux": "/soc@30000000/dma-controller@7000000",
+      "base_relativa": "0x7000000",
+      "tamanho_primeira_faixa": "0x2d000",
+      "interrupcoes": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "i2c0",
+      "no_linux": "/soc@30000000/i2c@3200000",
+      "base_relativa": "0x3200000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        18
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "i2c2",
+      "no_linux": "/soc@30000000/i2c@3400000",
+      "base_relativa": "0x3400000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        20
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "otgphyctrl0",
+      "no_linux": "/soc@30000000/phy@6000000",
+      "base_relativa": "0x6000000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": null,
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": null,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "usb0-device",
+      "no_linux": "/soc@30000000/usb@6100000",
+      "base_relativa": "0x6100000",
+      "tamanho_primeira_faixa": "0x10000",
+      "interrupcoes": [
+        11
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "ethernet",
+      "no_linux": "/soc@30000000/ethernet@b000000",
+      "base_relativa": "0xb000000",
+      "tamanho_primeira_faixa": "0x10000",
+      "interrupcoes": [
+        27
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "uart0",
+      "no_linux": "/soc@30000000/serial@2500000",
+      "base_relativa": "0x2500000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        21
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "uart1",
+      "no_linux": "/soc@30000000/serial@2600000",
+      "base_relativa": "0x2600000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        22
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "uart2",
+      "no_linux": "/soc@30000000/serial@2700000",
+      "base_relativa": "0x2700000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        23
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "disabled"
+    },
+    {
+      "bloco": "uart3",
+      "no_linux": "/soc@30000000/serial@2800000",
+      "base_relativa": "0x2800000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        24
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    },
+    {
+      "bloco": "uart4",
+      "no_linux": "/soc@30000000/serial@2900000",
+      "base_relativa": "0x2900000",
+      "tamanho_primeira_faixa": "0x1000",
+      "interrupcoes": [
+        25
+      ],
+      "primeira_faixa_confere": true,
+      "interrupcoes_conferem": true,
+      "estado_dtb": "okay"
+    }
+  ]
+}

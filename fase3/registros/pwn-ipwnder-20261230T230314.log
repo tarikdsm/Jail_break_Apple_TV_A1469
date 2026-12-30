@@ -1,0 +1,22 @@
+Executor: Kimi K3.1 Pro
+Ação: pwn-ipwnder; nenhuma escrita NAND solicitada.
+[DEBUG] checkm8
+[usb 23:03:14] Using exact axi0mX/ipwndfu 0x8947 (S5L8947 / iBoot-1458.2) payload (676 bytes) and USB sequence.
+[usb 23:03:14] Stage 1/6: Heap grooming (usb_req_stall + 626 usb_req_leak + usb_req_no_leak)...
+[usb 23:03:14]   leak progress: 200/626
+[usb 23:03:14]   leak progress: 400/626
+[usb 23:03:14]   leak progress: 600/626
+[usb 23:03:14] Heap grooming complete.
+[usb 23:03:14] Stage 2/6: USB reset and clean re-acquire...
+[usb 23:03:14] Sending USB reset ioctl now (watchdog limit 6s before asking you to replug)...
+[usb 23:03:14] USB reset ioctl returned (exit=200, open/ioctl failed codes 200/201). Device should now re-enumerate.
+[usb 23:03:14] Released old USB handle; scanning for newly enumerated DFU device...
+[usb 23:03:14] Scanning USB bus for DFU device (0x1227)... 0s elapsed. Status: no Apple DFU (05ac:1227) USB device enumerated on USB bus (unplug/replug cable to re-enumerate)
+[usb 23:03:16] Scanning USB bus for DFU device (0x1227)... 2s elapsed. Status: no Apple DFU (05ac:1227) USB device enumerated on USB bus (unplug/replug cable to re-enumerate)
+[usb 23:03:18] Scanning USB bus for DFU device (0x1227)... 4s elapsed. Status: no Apple DFU (05ac:1227) USB device enumerated on USB bus (unplug/replug cable to re-enumerate)
+[usb 23:03:19] DFU sysfs device not enumerated at all (USBDEVFS reset may have failed). Please physically unplug/replug Apple TV USB.
+[usb 23:03:20] ERROR: device did not reappear after groom reset.
+
+ERROR: failed to enter pwned DFU mode.
+failed to enter pwned DFU mode
+RuntimeError: pwnedDFU retornou 255
