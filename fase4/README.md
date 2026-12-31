@@ -1,6 +1,6 @@
 # Fase 4 · macOS, PWND e handoff da iBSS
 
-**Estado em 31/12/2026: o Linux ainda não iniciou na unidade física.** O Mac obteve `PWND:[checkm8]` repetidamente, executou uma sonda Thumb em SRAM e comprovou o `memmove` dos 73.728 bytes da iBSS com comparação interna e retorno zero. Os handoffs diretos continuam sem a identidade `iBoot-2261`; a próxima investigação é a quiescência USB para forçar nova enumeração. Nenhuma execução de iBSS/iBEC está confirmada.
+**Estado em 31/12/2026: o Linux ainda não iniciou na unidade física.** O Mac obteve `PWND:[checkm8]` repetidamente e comprovou o `memmove` dos 73.728 bytes da iBSS. Mover o trampoline direto para `0x34012200` eliminou uma resposta obsoleta de cache e produziu reenumeração em Recovery `05ac:1281`, mas com `SRTG: N/A`; iBSS/iBEC continuam sem confirmação. O próximo ensaio incorpora `platform_get_boot_trampoline`, `platform_bootprep(0)` e `BLX R5`.
 
 ## Marcos comprovados
 

@@ -1,0 +1,7 @@
+Attempting to connect... 
+opening device 05ac:1281 @ 0x00130000...
+Setting to configuration 1
+Setting to interface 0:0
+irecv_copy_nonce_with_tag_from_buffer: WARNING: couldn't find tag SNON in string  NONC:[REDACTADO]
+Connected to AppleTV3,2, model j33iap, cpid 0x8947, bdid 0x00
+Command completed successfully

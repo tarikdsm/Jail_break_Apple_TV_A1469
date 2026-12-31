@@ -49,7 +49,7 @@ def main():
     raw.write_text(output, encoding="utf-8")
     clean = re.sub(r"ECID:\s*(?:0x)?[0-9A-Fa-f]+", "ECID:[REDACTADO]", output)
     clean = re.sub(r"NONC:\s*(?:0x)?[0-9A-Fa-f]+", "NONC:[REDACTADO]", clean)
-    clean = re.sub(r"SRNM:\s*\[[^\]\r\n]*\]", "SRNM:[REDACTADO]", clean)
+    clean = re.sub(r"SRNM:\s*(?:\[[^\]\r\n]*\]|[^\s]+)", "SRNM:[REDACTADO]", clean)
     log = public/f"{action}-{stamp}.log"
     log.write_text(clean, encoding="utf-8")
     report["fim_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%fZ")

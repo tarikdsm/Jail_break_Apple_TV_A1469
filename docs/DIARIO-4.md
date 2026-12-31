@@ -6,7 +6,7 @@
 
 ## Situação da unidade
 
-Na leitura inicial desta rodada, o Mac reconheceu pelo hub USB 2.0 um dispositivo Apple em modo de recuperação. Uma leitura posterior, descrita na [seção 7](#dfu-iokit), identificou o aparelho em SecureROM DFU. O `blackb0x-pwn` obteve PWND repetidamente e a sonda Thumb comprovou execução própria em SRAM. A iBSS e o trampoline foram relidos integralmente, e a sonda com `R4/R5` preservados comprovou o `memmove` dos 73.728 bytes. Os handoffs diretos continuam sem nova identidade USB. **A partida física do Linux segue pendente; a próxima investigação é a quiescência USB.** A última identificação normal da unidade continua sendo a referência `8.4.4 / 12H1006` de 30/12.
+Na leitura inicial desta rodada, o Mac reconheceu pelo hub USB 2.0 um dispositivo Apple em modo de recuperação. Uma leitura posterior, descrita na [seção 7](#dfu-iokit), identificou o aparelho em SecureROM DFU. O `blackb0x-pwn` obteve PWND repetidamente e a sonda Thumb comprovou execução própria em SRAM. A iBSS e o trampoline foram relidos integralmente, e a sonda com `R4/R5` preservados comprovou o `memmove` dos 73.728 bytes. Um endereço novo para o trampoline eliminou a resposta obsoleta de cache e produziu Recovery sem SRTG. **A partida física do Linux segue pendente; o próximo ensaio incorpora as chamadas de plataforma e `BLX R5`.** A última identificação normal da unidade continua sendo a referência `8.4.4 / 12H1006` de 30/12.
 
 ## Índice cronológico
 
@@ -42,6 +42,7 @@ Na leitura inicial desta rodada, o Mac reconheceu pelo hub USB 2.0 um dispositiv
 | 16:35:35–16:42:47 | [Retomada, correção do memcheck e duas tentativas sem salto](#retomada-memcheck). |
 | 16:55:07–16:58:30 | [Retorno USB do memcheck e correção da preservação R4/R5](#memcheck-abi). |
 | 17:04:09–17:12:39 | [Memmove comprovado, três handoffs sem nova identidade e checkpoint Git](#memmove-handoffs). |
+| 17:18:40–17:26:47 | [Cache de instruções, Recovery sem SRTG e handoff de plataforma preparado](#cache-recovery). |
 
 <a id="inicio"></a>
 
@@ -663,3 +664,31 @@ Em seguida, foi isolada a quiescência de CPU, mantendo `arch_cpu_quiesce` sem a
 O ensaio válido [`ibss-direct-quiesce-final`](../fase4/registros/ibss-direct-quiesce-final-20261231T171239.657970Z.log) registrou memcheck aprovado, `SALTO_DIRETO_CONFERIDO` e `Retorno exec: 0; R0=0x00000000`. Após 30 segundos de polling, a unidade ainda aparecia como SecureROM `iBoot-1458.2` com PWND. **O marcador de salto solicitado e o retorno do host não comprovam execução da iBSS.** A hipótese seguinte é revisar a quiescência USB necessária para forçar nova enumeração; ela ainda não foi testada nesta sequência corrigida.
 
 Não houve envio de iBEC, bundle ou Linux, nem restore, demote, instalação persistente ou escrita intencional na NAND. O memmove em SRAM está comprovado; a execução da iBSS continua pendente.
+
+<a id="cache-recovery"></a>
+
+## 31. 17:18:40–17:26:47 · Cache de instruções e Recovery sem SRTG
+
+**Executor e responsável: Kimi K3.1 Pro.** O checkpoint anterior foi commitado como `ceaf598e3252437681904c473d93fbe88a32ce7f` e conferido em `origin/main` no GitHub.
+
+### Quiescência USB e instrumentação
+
+O [`ibss-direct-usb-quiesce`](../fase4/registros/ibss-direct-usb-quiesce-20261231T171840.475274Z.log) acrescentou `usb_quiesce_no_free`, manteve o memcheck aprovado e continuou retornando `R0=0` em SecureROM PWND. Dois payloads com preenchimento ou posição de literal divergentes foram recusados pelo hash/verificador ou pelo `_Static_assert`; essas versões não executaram na unidade.
+
+Foram então acrescentados marcos em `0x34012100` para registrar os estágios do trampoline. No [`ibss-direct-markers`](../fase4/registros/ibss-direct-markers-20261231T172137.273861Z.log), `DIRECT_PROGRESS rc=0 valor=0x00000000` demonstrou que o segundo payload não havia executado. O `R0=0` era uma resposta obsoleta da sonda anterior, não evidência de retorno da iBSS.
+
+### Endereço novo e reenumeração
+
+A causa compatível com todos esses sinais era reutilização de instruções em cache no mesmo endereço da sonda. O trampoline direto foi movido de `0x34012000` para **`0x34012200`**, sem alterar o scratch ou o destino da iBSS. O [`ibss-direct-fresh-address`](../fase4/registros/ibss-direct-fresh-address-20261231T172304.998287Z.log) repetiu o memcheck aprovado e, pela primeira vez nessa sequência, o `EXEC` não retornou (`EXEC resposta rc=-1`). A unidade desapareceu do DFU e reenumerou como **Recovery `05ac:1281`**. Isso comprova efeito do payload direto no handoff, mas não identifica a iBSS.
+
+A [consulta posterior](../fase4/registros/consulta-pos-direct-fresh-20261231T172351.514480Z.log) informou `MODE: Recovery`, `IBFL: 0x1b` e `SRTG: N/A`. Os comandos `getenv build-version`, `getenv build-style`, `help` e `version` não produziram uma versão; com `-v`, o `irecovery` relatou `Command completed successfully`. Assim, **Recovery sem SRTG não foi promovido a execução confirmada de iBSS/iBEC**.
+
+### Segundo incidente de sanitização
+
+O formato `SRNM` sem colchetes não era coberto pelo redator e apareceu na primeira versão pública da consulta. O valor individual não é reproduzido aqui. O log foi imediatamente higienizado, o hash no JSON foi atualizado com nota de revisão, e `executar-registrado.py` passou a redigir `SRNM` com ou sem colchetes. O verificador passou a rejeitar qualquer `SRNM` público que não seja `[REDACTADO]` ou `N/A`.
+
+### Próximo ensaio preparado
+
+A revisão de `payload.S` identificou duas omissões restantes no caminho direto: `platform_get_boot_trampoline` e `platform_bootprep(0)`. O payload agora preserva o destino em `R5`, executa essas chamadas, mantém `usb_quiesce_no_free` e `arch_cpu_quiesce`, e termina em `BLX R5`. Os marcos de entrada, cópia e salto foram mantidos. O assembly e o header de 140 bytes conferem, com SHA-256 `1c0c6ddd4f75692760dca3655274933ba8a1bdad573197beb61f8d93b1c09b25`; o build [`build-loader-platform-handoff-20261231T172647.330781Z`](../fase4/registros/build-loader-platform-handoff-20261231T172647.330781Z.json) terminou com código zero.
+
+A unidade estava em Recovery sem PWND em 17:26:47. O próximo ensaio exige novo ciclo e DFU. **Não houve envio de iBEC ou bundle, Linux físico, restore, demote ou escrita intencional na NAND.**

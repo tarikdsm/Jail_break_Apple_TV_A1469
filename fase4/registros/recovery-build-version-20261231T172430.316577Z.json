@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T172430.316577Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "recovery-build-version",
+  "comando": [
+    ".trabalho/fase4/prefix/bin/irecovery",
+    "-c",
+    "getenv build-version"
+  ],
+  "timeout_s": 30,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:24:30.325380Z",
+  "sha256_log_sanitizado": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

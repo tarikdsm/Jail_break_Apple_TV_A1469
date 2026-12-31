@@ -24,7 +24,9 @@ _Static_assert(sizeof(ibss_direct_payload) == sizeof(bootkit_payload), "trampoli
 
 #define PROBE_ADDRESS 0x34010000U
 #define TRAMPOLINE_ADDRESS 0x34012000U
+#define DIRECT_TRAMPOLINE_ADDRESS 0x34012200U
 #define IBSS_SCRATCH_ADDRESS 0x34016000U
+#define DIRECT_PROGRESS_ADDRESS 0x34012100U
 #define LOAD_ADDRESS 0x8FE00000U
 #define RAM_END 0x9F000000U
 #define CHUNK 0x4000U
@@ -345,19 +347,33 @@ static int ibss_verified(irecv_client_t client, const rom_config_t *config, cons
         /* Repete o memmove após o EXEC ter ocupado o buffer em LOADADDR. */
         memcpy(trampoline, ibss_direct_payload, sizeof(trampoline));
         memcpy(trampoline + marker, &offsets, sizeof(offsets));
-        if (write_block(client, config, TRAMPOLINE_ADDRESS, trampoline, sizeof(trampoline)) != 0 ||
-            read_memory(client, config, TRAMPOLINE_ADDRESS, returned, sizeof(trampoline)) != 0 ||
+        if (write_block(client, config, DIRECT_TRAMPOLINE_ADDRESS, trampoline, sizeof(trampoline)) != 0 ||
+            read_memory(client, config, DIRECT_TRAMPOLINE_ADDRESS, returned, sizeof(trampoline)) != 0 ||
             memcmp(returned, trampoline, sizeof(trampoline)) != 0) {
             fprintf(stderr, "Falha de escrita/releitura do salto direto\n");
             goto fail;
         }
         printf("SALTO_DIRETO_CONFERIDO; reset vector ARM em 0x%x\n", config->loadaddr);
+        uint32_t progress = 0;
+        if (write_block(client, config, DIRECT_PROGRESS_ADDRESS, (uint8_t *)&progress, sizeof(progress)) != 0 ||
+            read_memory(client, config, DIRECT_PROGRESS_ADDRESS, returned, sizeof(progress)) != 0 ||
+            memcmp(returned, &progress, sizeof(progress)) != 0) {
+            fprintf(stderr, "Falha ao zerar o marcador do salto direto\n");
+            goto fail;
+        }
     }
     free(returned);
     free(image);
     uint32_t result = 0;
-    int rc = execute_return(client, TRAMPOLINE_ADDRESS | 1U, 0, &result);
+    uint32_t entry = direct_jump ? DIRECT_TRAMPOLINE_ADDRESS : TRAMPOLINE_ADDRESS;
+    int rc = execute_return(client, entry | 1U, 0, &result);
     printf("Retorno exec: %d; R0=0x%08x; isso não comprova iBSS. Confirme o novo SRTG.\n", rc, result);
+    if (direct_jump && rc == 0) {
+        uint32_t progress = UINT32_MAX;
+        int progress_rc = read_memory(client, config, DIRECT_PROGRESS_ADDRESS,
+                                      (uint8_t *)&progress, sizeof(progress));
+        printf("DIRECT_PROGRESS rc=%d valor=0x%08x\n", progress_rc, progress);
+    }
     printf("IBSS_SALTO_SOLICITADO\n");
     return 0;
 fail:

@@ -84,11 +84,25 @@ direct_quiesce = report(direct_quiesce_path)
 require(direct_quiesce["returncode"] == 0 and
         "R0=0x00000000" in direct_quiesce_path.with_suffix(".log").read_text(),
         "retorno zero do salto preservado sem declarar execucao da iBSS")
+fresh_path = ROOT/"fase4/registros/ibss-direct-fresh-address-20261231T172304.998287Z.json"
+report(fresh_path)
+require("EXEC resposta rc=-1" in fresh_path.with_suffix(".log").read_text() and
+        "DIRECT_PROGRESS" not in fresh_path.with_suffix(".log").read_text(),
+        "endereco novo eliminou resposta obsoleta do segundo EXEC")
+recovery_path = ROOT/"fase4/registros/consulta-pos-direct-fresh-20261231T172351.514480Z.json"
+recovery = report(recovery_path)
+recovery_log = recovery_path.with_suffix(".log").read_text()
+require("MODE: Recovery" in recovery_log and "SRTG: N/A" in recovery_log and
+        "SRNM:[REDACTADO]" in recovery_log and "sanitizacao_adicional" in recovery,
+        "Recovery sem SRTG preservado com SRNM redigido")
 
 source = (ROOT/"fase3/scripts/a1469-loader.c").read_text()
 require("code, (uint32_t)length" in source, "sonda usa comprimento do arquivo")
 require("#define TRAMPOLINE_ADDRESS 0x34012000U" in source and
+        "#define DIRECT_TRAMPOLINE_ADDRESS 0x34012200U" in source and
         "#define IBSS_SCRATCH_ADDRESS 0x34016000U" in source, "mapa compacto DFU")
+require("direct_jump ? DIRECT_TRAMPOLINE_ADDRESS : TRAMPOLINE_ADDRESS" in source,
+        "salto usa endereco novo para evitar cache da sonda anterior")
 require("MEMMOVE_VERIFICADO" in source and "ibss-direct" in source, "ensaio direto implementado")
 require("memcpy(trampoline, ibss_direct_payload, sizeof(trampoline))" in source,
         "salto ARM repete memmove depois do EXEC")
@@ -119,13 +133,19 @@ direct_text = (ROOT/"fase3/config/ibss-direct-payload-8947.h").read_text()
 direct = bytes(int(value, 0) for value in re.findall(r"0x[0-9a-fA-F]+", direct_text))
 require(len(direct) == 140, "trampoline direto tem 140 bytes")
 require(hashlib.sha256(direct).hexdigest() ==
-        "8b702c289aa648e50bc78fff38e4bd16d5c38bd8fa784c0396c2d695a0db5f61",
+        "1c0c6ddd4f75692760dca3655274933ba8a1bdad573197beb61f8d93b1c09b25",
         "hash do trampoline direto")
 direct_source = (ROOT/"fase3/config/ibss-direct-thumb.S").read_text()
-require(direct_source.index("blx r4") < direct_source.index("arch_cpu_quiesce") <
-        direct_source.index("dsb sy") < direct_source.index("isb sy") <
-        direct_source.index("cpsid if") < direct_source.index("bx r0"),
-        "memmove, CPU quiesce, DSB, ISB, CPSID if e BX R0 no salto")
+require(direct_source.index("blx r4") < direct_source.index("usb_quiesce_no_free") <
+        direct_source.index("arch_cpu_quiesce") < direct_source.index("dsb sy") <
+        direct_source.index("isb sy") < direct_source.index("cpsid if") <
+        direct_source.index("blx r5"),
+        "memmove, USB/CPU quiesce, DSB, ISB, CPSID if e BLX R5 no salto")
+require(direct_source.count("MARK ") == 4 and "DIRECT_PROGRESS" in source,
+        "tres marcos instrumentam entrada, copia e salto")
+require("platform_get_boot_trampoline" in direct_source and
+        "platform_bootprep" in direct_source and "blx r5" in direct_source,
+        "destino e preparacao seguem a sequencia de plataforma do bootkit")
 
 payload_text = (ROOT/"fase3/config/bootkit-payload-8947.h").read_text()
 payload = bytes(int(value, 0) for value in re.findall(r"0x[0-9a-fA-F]+", payload_text))
@@ -144,8 +164,8 @@ for log in (ROOT/"fase4/registros").glob("*.log"):
     text = log.read_text(errors="replace")
     require(not re.search(r"(?:ECID|NONC):\s*(?:0x)?[0-9A-Fa-f]{6,}", text),
             f"sem ECID/NONC exposto: {log.name}")
-    for value in re.findall(r"SRNM:\s*\[([^]]*)\]", text):
-        require(value == "REDACTADO", f"SRNM sanitizado: {log.name}")
+    for value in re.findall(r"SRNM:\s*(\[[^]]*\]|[^\s]+)", text):
+        require(value in ("[REDACTADO]", "N/A"), f"SRNM sanitizado: {log.name}")
 
 ci = ROOT/".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
 if ci.is_file():

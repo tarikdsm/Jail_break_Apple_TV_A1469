@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T172056.785003Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-loader-direct-markers",
+  "comando": [
+    "bash",
+    "fase3/scripts/construir-loader-macos.sh"
+  ],
+  "timeout_s": 60,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2026-12-31T17:20:57.046555Z",
+  "sha256_log_sanitizado": "c78dfe21d13fc4b550300e0d75948ebe340e969d4b49edf869758a3f3f0456a2"
+}

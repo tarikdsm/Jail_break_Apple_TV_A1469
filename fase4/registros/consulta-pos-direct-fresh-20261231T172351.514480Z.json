@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T172351.514480Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "consulta-pos-direct-fresh",
+  "comando": [
+    ".trabalho/fase4/prefix/bin/irecovery",
+    "-q"
+  ],
+  "timeout_s": 30,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:23:51.528266Z",
+  "sha256_log_sanitizado": "8e9b0c3d0b36ca72d2dbf44b0f9dc4d12fc54024cebc1aa0cf7fe9caa7a1a5dc",
+  "sanitizacao_adicional": "SRNM sem colchetes redigido; regra do executor e verificador corrigidos."
+}

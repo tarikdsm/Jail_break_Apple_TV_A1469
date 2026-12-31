@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T171840.475274Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-direct-usb-quiesce",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-direct",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:18:41.268151Z",
+  "sha256_log_sanitizado": "76b9924d6825545aa2a25f1fef86baabdcbcef7d3b3555d0e338d6842bb77442"
+}
