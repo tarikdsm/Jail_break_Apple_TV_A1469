@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T180306.010883Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-blackb0x-jailbreak",
+  "comando": [
+    "bash",
+    "-lc",
+    "cmake -S .trabalho/fase4/fontes/Blackb0x-full -B .trabalho/fase4/fontes/Blackb0x-full/build && cmake --build .trabalho/fase4/fontes/Blackb0x-full/build --target jailbreak -j\"$(sysctl -n hw.ncpu)\""
+  ],
+  "timeout_s": 900,
+  "resultado": "falha",
+  "returncode": 2,
+  "fim_utc": "2026-12-31T18:04:00.076088Z",
+  "sha256_log_sanitizado": "7b5306d142505af417319f10085be0e23c7f3c92036ff4d19791f027ed429f01"
+}

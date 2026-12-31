@@ -1,11 +1,12 @@
 # Apple TV A1469 · Linux ARMv7
 
-**31/12/2026 · PWND e cópias íntegras de duas iBSS em SRAM foram comprovados no Mac; o Linux ainda não iniciou na Apple TV.** O reset direto produziu Recovery sem SRTG, e o trampoline de plataforma terminou em soft-DFU. O autor do port Linux documentou uma rota distinta com `etasonATV`, `kloader` e retorno da suspensão, que exige instalação persistente na NAND. Essa instalação não foi executada. O sistema Apple permanece instalado.
+**31/12/2026 · `etasonATV` foi instalado na Apple TV; o Linux físico ainda precisa ser iniciado.** O `blackb0x` enviou iBSS, iBEC, ramdisk, DeviceTree e KernelCache com sucesso, e o `bootx` saiu de Recovery. A fase 5 usará `kloader` e o retorno da suspensão para iniciar o bundle em `0x9f600000`, preservando tvOS. O primeiro boot normal após a instalação está em verificação.
 
 | Para consultar | Conteúdo |
 |---|---|
 | [Diário desde o primeiro pedido](docs/DIARIO.md) | Cronologia em UTC, intervenções físicas, comandos, falhas, correções e registros de cada tentativa recuperável. |
-| [Fase 4 no Mac e guia de retomada](fase4/README.md) | PWND, `memmove` de duas iBSS, handoffs sem confirmação e alternativa persistente com `etasonATV`. |
+| [Fase 4 no Mac e guia de retomada](fase4/README.md) | PWND, `memmove` de duas iBSS e handoffs sem confirmação. |
+| [Fase 5 · etasonATV e wake Linux](fase5/README.md) | Instalação persistente concluída e preparação do `kloader-9f600000`. |
 | [Diário da quarta rodada](docs/DIARIO-4.md) | Histórico completo do trabalho no macOS, incluindo falhas de método e de scripts. |
 | [Pesquisa e estratégia](docs/PESQUISA.md) | Quem iniciou Linux nessa revisão, o que depende do sistema Apple, as limitações e os critérios de sucesso. |
 | [Guia de reprodução](docs/REPRODUCAO.md) | Como verificar os arquivos, reproduzir os testes e reconstruir o kernel sem modificar a unidade. |

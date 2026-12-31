@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T181706.724649Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "preparar-kloader-wake",
+  "comando": [
+    "bash",
+    "-lc",
+    "python3 -B fase5/scripts/preparar-kloader.py .trabalho/fase4/fontes/ios-kexec-utils/kloader fase5/saida/kloader-9f600000 && codesign --identifier kloader --entitlements .trabalho/fase4/fontes/ios-kexec-utils/tfp0.plist --force -s - fase5/saida/kloader-9f600000 && shasum -a 256 fase5/saida/kloader-9f600000"
+  ],
+  "timeout_s": 60,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T18:17:06.816937Z",
+  "sha256_log_sanitizado": "a22aa44fef1e91ca8295c7cc2a46d38a695cfda2f0a345cb89e0913c00ba5933"
+}

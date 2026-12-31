@@ -1,0 +1,54 @@
+blackb0x (regulad's portable port) — Apple TV 2/3 jailbreak tool
+(dry run) Discovery, DFU wait, download, and patch all happen for real.
+(dry run) Only the exploit and the USB upload are skipped.
+
+dist/ has no baked ramdisks yet -- will bake whatever this run specifically needs on demand once a device is connected and its firmware build is known.
+Waiting for an Apple TV 2 or 3 (any mode)...
+
+To enter DFU mode, on the Apple TV's remote:
+
+  1. Hold MENU + DOWN together until the LED starts flashing rapidly
+     (~6 seconds), then let go of BOTH buttons completely.
+     This alone only reaches Recovery Mode, which blinks the same
+     way DFU does -- it is not DFU mode yet.
+  2. Immediately hold MENU + PLAY together until the LED starts
+     flashing rapidly again (~6-7 seconds), then let go. This second
+     step is what actually puts it in DFU mode.
+
+If this repeatedly doesn't take: try a different micro-USB cable
+(a bad cable is a common silent failure) and make sure the remote
+has a clear line of sight to the Apple TV -- a missed button edge
+during the handoff between steps 1 and 2 just leaves it in Recovery
+Mode instead.
+
+Waiting for the device to enter DFU mode...
+Disconnected ([REDACTADO]).
+AppleTV3,2 ([REDACTADO]) is now in Recovery mode.
+Disconnected ([REDACTADO]).
+AppleTV3,2 ([REDACTADO]) is now in DFU mode.
+(dry run) Would try checkm8
+Targeting AppleTV3,2 12H1006 for this run.
+Downloading firmware for AppleTV3,2 12H1006...
+No baked firmware in dist/ for AppleTV3,2 12H1006.
+Fetching the firmware patches published by CI (regulad/Blackb0x--, artifact firmware-patches-AppleTV3,2)...
+Using CI run 49118733110 (newest successful).
+Rebuilding iBSS from Apple's iBSS.j33i.RELEASE.dfu...
+Rebuilding iBEC from Apple's iBEC.j33i.RELEASE.dfu...
+Rebuilding iBECTether from Apple's iBEC.j33i.RELEASE.dfu...
+Rebuilding KernelCache from Apple's kernelcache.release.j33i...
+Rebuilding DeviceTree from Apple's DeviceTree.j33iap.img3...
+Rebuilding RestoreLogo from Apple's applelogo~appletv.s5l8947x.img3...
+Rebuilding RestoreRamDisk from Apple's 048-72014-118.dmg...
+Rebuilt a complete suite for AppleTV3,2 12H1006.
+
+Boot-args (compiled into iBEC): rd=md0 -v debug=0x2 amfi=0xff cs_enforcement_disable=1 amfi_get_out_of_my_way=1 pio-error=0
+(dry run) Would send:
+  iBSS
+  iBEC
+  RestoreLogo
+  Ramdisk
+  DeviceTree
+  KernelCache
+(dry run) Would then wait for the Apple TV to reboot
+
+(dry run) Done — nothing was written to the device.

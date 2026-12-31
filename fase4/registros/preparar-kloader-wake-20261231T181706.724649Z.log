@@ -1,0 +1,3 @@
+KLOADER_9F600000 sha256=cd2e6452ed35ccf1448ba4bf87a0ea9979ceaab22037d27807a464ab17eda006 offset=0xab8a
+fase5/saida/kloader-9f600000: replacing existing signature
+6c9cb477d2f580e42690b5d49753a2be192797545263407bb69ddabacaf2beec  fase5/saida/kloader-9f600000

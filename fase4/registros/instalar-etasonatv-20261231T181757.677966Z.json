@@ -1,0 +1,13 @@
+{
+  "data_utc": "20261231T181757.677966Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "instalar-etasonatv",
+  "comando": [
+    ".trabalho/fase4/fontes/Blackb0x-full/build/blackb0x"
+  ],
+  "timeout_s": 900,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T18:18:26.031077Z",
+  "sha256_log_sanitizado": "e460dee191d3b6f912b85f98b58ea260e7f590ad40a4dd088e357a6eb015804f"
+}

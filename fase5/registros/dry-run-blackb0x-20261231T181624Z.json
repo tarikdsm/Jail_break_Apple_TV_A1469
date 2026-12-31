@@ -1,0 +1,9 @@
+{
+  "executor": "Kimi K3.1 Pro",
+  "acao": "blackb0x --dry-run",
+  "resultado": "aprovado",
+  "suite": "AppleTV3,2 12H1006",
+  "ci_run": "49118733110",
+  "sha256_log_sanitizado": "e3e2b03936e1ba9aa3ea3d8f7ab9e17fccaf656b40268b7dd0ffa1e4b61c4c30",
+  "envio_ao_aparelho": false
+}

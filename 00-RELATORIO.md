@@ -1,6 +1,6 @@
 # Apple TV A1469 e Linux ARMv7
 
-**Resultado até 31/12/2026 · O Linux iniciou no emulador. PWND e execução própria em SRAM foram comprovados na unidade, mas o Linux físico e a Apple TV no sistema substituto continuam pendentes.**
+**Resultado até 31/12/2026 · O Linux iniciou no emulador. `etasonATV` foi instalado com sucesso na unidade, e a partida física do Linux pela fase 5 está pendente.**
 
 Consegui acessar a unidade real, compilar um kernel com suporte experimental à placa, corrigir drivers e executar o Linux ARM até um terminal. Não encontrei uma maneira documentada e reproduzível de a A1469 com o software original entregar o controle a esse kernel mantendo as verificações de assinatura. A instalação física permanece bloqueada antes da primeira instrução do Linux. Não houve restauração, alteração do mecanismo de inicialização nem remoção do sistema da Apple.
 
@@ -9,6 +9,10 @@ Consegui acessar a unidade real, compilar um kernel com suporte experimental à 
 **Executor desta etapa: Kimi K3.1 Pro.** O proprietário autorizou jailbreak e exploração da SecureROM para obter o carregador inicial. Foram 24 tentativas registradas de checkm8 no Linux, com Python 3, C/libusb, gaster e o `pwnedDFU` específico de AppleTV3,2. **Nenhuma produziu `PWND:[checkm8]`; a sonda não executou e o Linux não iniciou fisicamente.** Não houve restore, demote, instalação untethered ou escrita NAND intencional.
 
 **A continuação aconteceu em um MacBook.** A decisão usou IOKit para evitar os problemas observados com libusb. O [diário completo](docs/DIARIO-3.md), o [resumo da fase 3](fase3/README.md) e o [guia macOS](fase3/macos/README.md) registram as tentativas anteriores e a preparação original.
+
+## Atualização da fase 5 · etasonATV instalado; wake Linux pendente
+
+**Executor: Kimi K3.1 Pro.** O proprietário autorizou explicitamente a instalação persistente. O `blackb0x` compilado do commit `444f20dda5287d2f41cc53c0a24d43e8c4f95e8a` enviou iBSS, iBEC, RestoreLogo, ramdisk, DeviceTree e KernelCache da suíte `12H1006`, todos reconhecidos pela unidade. O `bootx` saiu de Recovery e o instalador concluiu sem restore ou demote. O próximo marco é confirmar tvOS com `tfp0`, usar o `kloader-9f600000` e verificar o Linux físico. O [guia da fase 5](fase5/README.md) registra a cadeia e os hashes.
 
 ## Atualização da fase 4 · PWND e execução em SRAM; handoff pendente
 
