@@ -1,12 +1,13 @@
 # Apple TV A1469 · Linux ARMv7
 
-**31/12/2026 · `etasonATV` foi instalado na Apple TV; o Linux físico ainda precisa ser iniciado.** O `blackb0x` enviou iBSS, iBEC, ramdisk, DeviceTree e KernelCache com sucesso, e o `bootx` saiu de Recovery. A fase 5 usará `kloader` e o retorno da suspensão para iniciar o bundle em `0x9f600000`, preservando tvOS. O primeiro boot normal após a instalação está em verificação.
+**Pausa em 31/12/2026 · `etasonATV` foi enviado com sucesso; o acesso root e o Linux físico continuam pendentes.** O `bootx` saiu de Recovery e tvOS iniciou em modo normal. A conexão de arquivos AFC2 falhou e o `sshd` não respondeu, portanto o `postinstall` não está confirmado. A retomada usará `--tether-boot` diagnóstico antes de `kloader-9f600000`. O histórico completo está em [`docs/DIARIO-5.md`](docs/DIARIO-5.md).
 
 | Para consultar | Conteúdo |
 |---|---|
 | [Diário desde o primeiro pedido](docs/DIARIO.md) | Cronologia em UTC, intervenções físicas, comandos, falhas, correções e registros de cada tentativa recuperável. |
 | [Fase 4 no Mac e guia de retomada](fase4/README.md) | PWND, `memmove` de duas iBSS e handoffs sem confirmação. |
-| [Fase 5 · etasonATV e wake Linux](fase5/README.md) | Instalação persistente concluída e preparação do `kloader-9f600000`. |
+| [Fase 5 · etasonATV e wake Linux](fase5/README.md) | Componentes enviados, acesso root pendente e retomada com `--tether-boot`. |
+| [Diário da quinta fase](docs/DIARIO-5.md) | Instalação, dry-run, `kloader`, diagnóstico AFC2/SSH e pausa com comandos de retomada. |
 | [Diário da quarta rodada](docs/DIARIO-4.md) | Histórico completo do trabalho no macOS, incluindo falhas de método e de scripts. |
 | [Pesquisa e estratégia](docs/PESQUISA.md) | Quem iniciou Linux nessa revisão, o que depende do sistema Apple, as limitações e os critérios de sucesso. |
 | [Guia de reprodução](docs/REPRODUCAO.md) | Como verificar os arquivos, reproduzir os testes e reconstruir o kernel sem modificar a unidade. |

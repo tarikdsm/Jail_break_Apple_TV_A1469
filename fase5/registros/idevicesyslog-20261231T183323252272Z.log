@@ -1,0 +1,752 @@
+[connected:[REDACTADO]]
+
+
+Dec 31 21:00:43 gourmet UserEventAgent[47] <Warning>: WiFi is associated NO
+Dec 31 21:00:43 UserEventAgent[47] <Warning>: WiFi is associated NO
+Dec 31 21:00:43 tccd[213] <Notice>: MS:Notice: Injecting: (null) [tccd] (1146.00)
+Dec 31 21:00:43 UserEventAgent[47] <Warning>: Ignoring path: ~/Library/Mobile Documents
+Dec 31 21:00:43 itunesstored[199] <Notice>: MS:Notice: Injecting: com.apple.itunesstored [itunesstored] (1146.00)
+Dec 31 21:00:43 BlueTool[195] <Notice>: (Note ) BlueTool: Loading segment 250
+Dec 31 21:00:43 BlueTool[195] <Notice>: (Note ) BlueTool: Loading segment 300
+Dec 31 21:00:43 BlueTool[195] <Notice>: (Note ) BlueTool: Loading segment 350
+Dec 31 21:00:43 nehelper[218] <Notice>: MS:Notice: Injecting: (null) [nehelper] (1146.00)
+Dec 31 21:00:44 AppleTV[93] <Error>: assertion failed: 12H1006: libxpc.dylib + 51867 [C4C2FD56-421F-3CBD-8450-179D359D3DC9]: 0x7d
+Dec 31 21:00:44 Unknown[93] <Error>: 
+Dec 31 21:00:45 BlueTool[195] <Notice>: (Note ) BlueTool: Loading segment 400
+Dec 31 21:00:45 AppleTV[93] <Warning>: T:[Main] POWER : Set PM idle time to 15 seconds.
+Dec 31 21:00:45 AppleTV[93] <Warning>: T:[Main] POWER : Set PM assertion to hold off idle sleep.
+Dec 31 21:00:45 nsurlsessiond[216] <Notice>: MS:Notice: Injecting: com.apple.nsurlsessiond [nsurlsessiond] (1146.00)
+Dec 31 21:00:45 AppleTV[93] <Warning>: T:[Main] POWER : Set PM assertion to enable idle sleep.
+Dec 31 21:00:45 AppleTV[93] <Notice>: T:[Main] SYSTEM : Resetting idle timer in setupPowerManagement.
+Dec 31 21:00:45 wirelessproxd[83] <Notice>: (Error) updateScanner - central is not powered on: 0
+Dec 31 21:00:45 askpermissiond[109] <Notice>: MS:Notice: Injecting: com.apple.AskPermission [askpermissiond] (1146.00)
+Dec 31 21:00:46 CloudKeychainProxy[222] <Error>:  __45-[UbiqitousKVSProxy doEnsurePeerRegistration]_block_invoke <UB---e-C---> ensurePeerRegistration called, success ((null))
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Initializing
+Dec 31 21:00:46 BTServer[121] <Notice>: BlueTool finished running boot script
+Dec 31 21:00:46 kernel[0] <Notice>: AppleRGBOUT, capabilities:supportsMirroring=0 
+Dec 31 21:00:46 BTServer[121] <Notice>: BlueTool finished running init script
+Dec 31 21:00:46 kernel[0] <Notice>: AppleRGBOUT, capabilities:supportsMirroring=0 
+Dec 31 21:00:46 backboardd[101] <Notice>: 1969-12-31 09:00:46.198852 PM [AppleTVIR] Setting MCU system state to normal
+Dec 31 21:00:46 backboardd[101] <Notice>: 1969-12-31 09:00:46.201117 PM [AppleTVIR] Powering on DisplayPort
+Dec 31 21:00:46 AppleTV[93] <Warning>: Application windows are expected to have a root view controller at the end of application launch
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Attempting to set display to default mode (virtual: (
+	)  nonvirtual: (
+	    "mode:<CADisplayMode 720 x 480; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 480; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 576; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 576; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 640 x 480; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 640 x 480; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 800 x 600; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 800 x 600; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1024 x 768; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1024 x 768; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 720; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 720; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 1024; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 1024; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1920 x 1080; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1920 x 1080; pixelAspect 1> refreshRate:50.000000 isVirtual:NO"
+	))
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Sorted default modes to try: (
+	    "mode:<CADisplayMode 1920 x 1080; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1920 x 1080; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 720; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 720; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 1024; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1280 x 1024; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1024 x 768; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 1024 x 768; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 800 x 600; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 800 x 600; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 480; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 480; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 576; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 720 x 576; pixelAspect 1> refreshRate:50.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 640 x 480; pixelAspect 1> refreshRate:60.000000 isVirtual:NO",
+	    "mode:<CADisplayMode 640 x 480; pixelAspect 1> refreshRate:50.000000 isVirtual:NO"
+	)
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Attempting to set current mode to mode:<CADisplayMode 1920 x 1080; pixelAspect 1> refreshRate:60.000000 isVirtual:NO
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Available UIScreenModes: (
+	    "<UIScreenMode: 0x16d183f0; size = 720.000000 x 480.000000>",
+	    "<UIScreenMode: 0x16d183e0; size = 720.000000 x 576.000000>",
+	    "<UIScreenMode: 0x16d170c0; size = 640.000000 x 480.000000>",
+	    "<UIScreenMode: 0x16dfa580; size = 800.000000 x 600.000000>",
+	    "<UIScreenMode: 0x16dfa570; size = 1024.000000 x 768.000000>",
+	    "<UIScreenMode: 0x16d170f0; size = 1280.000000 x 720.000000>",
+	    "<UIScreenMode: 0x16d170d0; size = 1280.000000 x 1024.000000>",
+	    "<UIScreenMode: 0x16d70990; size = 1920.000000 x 1080.000000>"
+	)
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Setting UIScreenMode <UIScreenMode: 0x16d70990; size = 1920.000000 x 1080.000000> for mode mode:<CADisplayMode 1920 x 1080; pixelAspect 1> refreshRate:60.000000 isVirtual:NO.
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Display mode change successful
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Skipping refresh rate change - already set to 60.000000
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Setting color mode from preferences to 1
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Skipping color mode set - requested mode same as current mode: 1.
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Setting color mode from preferences to 1
+Dec 31 21:00:46 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Skipping color mode set - requested mode same as current mode: 1.
+Dec 31 21:00:46 AppleTV[93] <Warning>: BTM: attaching to BTServer
+Dec 31 21:00:46 AppleTV[93] <Warning>: T:[Main] SYSTEM : Changing time: Using date and time from timestamp file: 2026-12-31 14:52:20 +0000
+Dec 31 21:00:46 BTServer[121] <Error>: Core       Stack is not ready, cannot send VSC 01 07 10 00 00
+Dec 31 21:00:46 BTServer[121] <Error>: Core       Stack is not ready, cannot send VSC 0B 00 00 00 0C
+Dec 31 21:00:46 BTServer[121] <Error>: Core       Stack is not ready, cannot send VSC 10 00 00 00 06
+Dec 31 21:00:46 airtunesd[105] <Notice>: 1969-12-31 09:00:46.847370 PM [AirPlay] BTLE server updated state: 3 (on)
+Dec 31 21:00:46 wirelessproxd[83] <Warning>: BTM: local device power state changed
+Dec 31 21:00:46 wirelessproxd[83] <Warning>: BTM: power is now on
+Dec 31 21:00:46 airtunesd[105] <Notice>: 1969-12-31 09:00:46.873793 PM [AirPlay] BTLE server started
+Dec 31 21:00:46 airtunesd[105] <Notice>: 1969-12-31 09:00:46.875748 PM [AirPlay] BTLE server stopped advertising AirPlay target presence
+Dec 31 21:00:46 airtunesd[105] <Notice>: 1969-12-31 09:00:46.878083 PM [AirPlay] BTLE server stopped scanning for AirPlay source presence
+Dec 31 21:00:46 airtunesd[105] <Notice>: 1969-12-31 09:00:46.878765 PM [AirPlay] BTLE server started advertising AirPlay target presence
+Dec 31 21:00:46 airtunesd[105] <Notice>: 1969-12-31 09:00:46.889898 PM [AirPlay] BTLE server started scanning for AirPlay source presence
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.340303 wlan0.N[30] AppleBCMWLANCore::setASSOCIATE():  [wifid]: lowerAuth = AUTHTYPE_OPEN, upperAuth = AUTHTYPE_WPA2_PSK, key = CIPHER_PMK , don't disassociate    .
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.399568 wlan0.N[31] AppleBCMWLANCore::resetAutoCountry(): EnhancedLocaleEnabled: 0, HostCountry:0, fDefaultCountryCode:XZ, fCurrentHostCountryCode:XZ
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.728047 wlan0.A[32] AppleBCMWLANNetManager::prepareToBringUpLink():  Delaying powersave entry in order to get an IP address
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.728217 wlan0.A[33] AppleBCMWLANNetManager::updateLinkQualityMetrics(): Report LQM to User Land 50, fAverageRSSI -85
+Dec 31 21:00:47 kernel[0] <Notice>: AirPort: Link Up on en1
+Dec 31 21:00:47 kernel[0] <Notice>: en1::startOutputQueues (0)
+Dec 31 21:00:47 kernel[0] <Notice>: en1: BSSID changed to 1c:0b:8b:4c:5c:fa
+Dec 31 21:00:47 kernel[0] <Notice>: en1::IO80211Interface::postMessage bssid changed
+Dec 31 21:00:47 kernel[0] <Notice>: en1: BSSID changed to 1c:0b:8b:4c:5c:fa
+Dec 31 21:00:47 kernel[0] <Notice>: en1::IO80211Interface::postMessage bssid changed
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.743603 wlan0.N[34] AppleBCMWLANJoinManager::handleSupplicantEvent(): status = 6 WLC_SUP_KEYED, reason = 0 Other reason, flags = 0x0, authtype = 0, addr = 00:00:00:00:00:00
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.767805 wlan0.N[35] AppleBCMWLANCore::handleEventPacket():  Country code changed to BR
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.767838 wlan0.N[36] AppleBCMWLANCore::handleEventPacket(): querying fw; old country queried was: XZ
+Dec 31 21:00:47 kernel[0] <Notice>: 000048.767905 wlan0.N[37] AppleBCMWLANCore::startRoamScan(): 4924 Delaying RoamScan; because  Join Mgr Busy 0 isWaitingforIP 1 
+Dec 31 21:00:47 nsurlstoraged[227] <Notice>: MS:Notice: Injecting: (null) [nsurlstoraged] (1146.00)
+Dec 31 21:00:47 apsd[190] <Warning>: WiFi is associated YES
+Dec 31 21:00:47 UserEventAgent[47] <Warning>: WiFi is associated YES
+Dec 31 21:00:47 identityservicesd[79] <Warning>: WiFi is associated YES
+Dec 31 21:00:47 timed[67] <Notice>: (Note ) CoreTime: Received time 12/31/2026 14:52:20±600000.00 from "AppleTVTimestampFile"
+Dec 31 21:00:47 timed[67] <Notice>: (Note ) CoreTime: Want active time in -0.00min. Need active time in -0.00min. Remaining retry interval: 0.000000min.
+Dec 31 12:52:21 com.apple.xpc.launchd[1] <Error>: assertion failed: 12H1006: launchd + 124675 [D9A3F722-5EF6-39EA-8D53-AF3F63556CB9]: 0xe
+Dec 31 12:52:21 timed[67] <Notice>: (Note ) CoreTime: Setting system time to 2026-12-31 14:52:21 +0000 from TMTimeFilter
+Dec 31 12:52:21 lockbot[233] <Notice>: MS:Notice: Injecting: (null) [lockbot] (1146.00)
+Dec 31 12:52:22 identityservicesd[79] <Warning>: [Warning] NULL accountGUIDs passed to CFArrayRef IDSOutgoingMessageRecordCopyUnsentMessagesForAccountsAndPriority(NSArray *, int64_t, int64_t, IDSDataProtectionClass)
+Dec 31 12:52:22 identityservicesd[79] <Warning>: [Warning] NULL accountGUIDs passed to CFArrayRef IDSOutgoingMessageRecordCopyUnsentMessagesForAccountsAndPriority(NSArray *, int64_t, int64_t, IDSDataProtectionClass)
+Dec 31 12:52:22 identityservicesd[79] <Warning>: [Warning] NULL accountGUIDs passed to CFArrayRef IDSOutgoingMessageRecordCopyUnsentMessagesForAccountsAndPriority(NSArray *, int64_t, int64_t, IDSDataProtectionClass)
+Dec 31 12:52:22 wifid[123] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 12:52:22 BTServer[121] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 12:52:22 apsd[190] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 12:52:22 BTLEServer[230] <Notice>: MS:Notice: Injecting: com.apple.BTLEServer [BTLEServer] (1146.00)
+Dec 31 12:52:22 kernel[0] <Notice>: AppleSynopsysOTGDevice - Configuration: Apple Mobile Device
+Dec 31 12:52:22 kernel[0] <Notice>: AppleSynopsysOTGDevice          Interface: AppleUSBMux
+Dec 31 12:52:22 kernel[0] <Notice>: virtual bool AppleUSBDeviceMux::start(IOService *) build: Jan 29 2021 20:37:49
+Dec 31 12:52:22 kernel[0] <Notice>: AppleSynopsysOTGDevice::gated_registerFunction Register function AppleUSBMux
+Dec 31 12:52:22 kernel[0] <Notice>: AppleSynopsysOTGDevice::startUSBStack Starting usb stack
+Dec 31 12:52:23 accountsd[236] <Notice>: MS:Notice: Injecting: com.apple.Accounts [accountsd] (1146.00)
+Dec 31 12:52:23 ReportCrash[203] <Error>: Failed to save stackshot report to /Library/Logs/CrashReporter/stacks-1969-12-31-210042.ips using uid: 0 gid: 0, euid: 0 egid: 0. 1581 logs already present.
+Dec 31 12:52:23 ReportCrash[203] <Error>: Error: 0 Undefined error: 0
+Dec 31 12:52:23 locationd[115] <Notice>: Location icon should now be in state 'Inactive'
+Dec 31 12:52:23 locationd[115] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 12:52:23 locationd[115] <Error>: locationd was started after an unclean shutdown
+Dec 31 12:52:23 timed[67] <Notice>: (Note ) CoreTime: Received source unavailable from "Location"
+Dec 31 12:52:23 timed[67] <Notice>: (Note ) CoreTime: Want active time in -0.00min. Need active time in -0.00min. Remaining retry interval: 0.000000min.
+Dec 31 12:52:23 locationd[115] <Error>: cannot find current or maximum capacity
+Dec 31 12:52:24 wifid[123] <Error>: WiFi:[820421544.076215]: Disable WoW requested by "locationd"
+Dec 31 12:52:24 timed[67] <Notice>: (Note ) CoreTime: Received automatic time zone enabled
+Dec 31 12:52:24 locationd[115] <Warning>: WiFi is associated YES
+Dec 31 12:52:24 locationd[115] <Warning>: WiFi is associated YES
+Dec 31 12:52:24 configd[53] <Notice>: network changed: v4(en1+:192.168.13.29) DNS+ Proxy+
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.497625 PM [AirPlay] BTLE updating for network change
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.504472 PM [AirPlay] BTLE advertiser deregistered for update
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.530148 PM [AirPlay] BTLE server updated state: 3 (on)
+Dec 31 12:52:24 kernel[0] <Notice>: 000052.329540 wlan0.N[38] AppleBCMWLANCore::setPOWER_PROFILE():  Setting Power Profile to kA11PowerProfileDefault. fMaxWoWSleepTime = 930
+Dec 31 12:52:24 kernel[0] <Notice>: 000052.329586 wlan0.N[39] AppleBCMWLANConfigManager::setPowerProfile(): Power profile kA11PowerProfileDefault. Setting default DFRTS
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.551012 PM [AirPlay] BTLE server flags=3 config=1 IPv4=192.168.13.29 
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.559795 PM [AirPlay] BTLE server started
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.561661 PM [AirPlay] BTLE server stopped advertising AirPlay target presence
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.563598 PM [AirPlay] BTLE server stopped scanning for AirPlay source presence
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.564270 PM [AirPlay] BTLE server started advertising AirPlay target presence
+Dec 31 12:52:24 airtunesd[105] <Notice>: 2026-12-31 12:52:24.572379 PM [AirPlay] BTLE server started scanning for AirPlay source presence
+Dec 31 12:52:24 accountsd[236] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 12:52:25 timed[67] <Notice>: (Note ) CoreTime: Received source available from "Location"
+Dec 31 12:52:25 timed[67] <Notice>: (Note ) CoreTime: Received source available from "Location"
+Dec 31 12:52:25 locationd[115] <Error>: Unknown event 13
+Dec 31 12:52:25 locationd[115] <Error>: Trying to set properties for unknown event 13
+Dec 31 12:52:25 kernel[0] <Notice>: 000052.361629 wlan0.N[40] AppleBCMWLANCore::handleIPv4AddressNotificationGated():  Local IPv4  address 192.168.13.29
+Dec 31 12:52:25 kernel[0] <Notice>: 000052.375530 wlan0.A[41] AppleBCMWLANNetManager::receivedIPv4Address():  Received address 192.168.13.29, entering powersave mode 0
+Dec 31 12:52:25 kernel[0] <Notice>: 000052.423733 wlan0.A[42] AppleBCMWLANProximityInterface::doSetSyncState(): Cancelled fAWDLOffTimer
+Dec 31 12:52:25 kernel[0] <Notice>: 000052.552030 wlan0.N[43] AppleBCMWLANCore::startRoamScan(): 4944 starting RoamScan; MultiAPEnv:0 isdualBand:1 isOn5G:1
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Expire time  915043498.000000
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Current time 820421545.368855
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Cert expiration date 2029-12-30 18:44:58 +0000
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Current date         2026-12-31 14:52:25 +0000
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Expire time  915043498.000000
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Current time 820421545.390775
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Cert expiration date 2029-12-30 18:44:58 +0000
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Current date         2026-12-31 14:52:25 +0000
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Lockdown identity cert 0x16dd0d10   (near or at expiry: NO)
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] APS identity cert 0x16dd3d90   (near or at expiry: NO)
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Device identity is not expired
+Dec 31 12:52:25 identityservicesd[79] <Warning>: [Warning] Identity present, not re-certifying
+Dec 31 12:52:25 BTLEServer[230] <Notice>: (Note ) Starting XPC server
+Dec 31 12:52:25 BTLEServer[230] <Notice>: (Note ) CentralManager state is now powered on
+Dec 31 12:52:25 AppleTV[93] <Notice>: T:[Main] SYSTEM : Migration starting...
+Dec 31 12:52:25 AppleTV[93] <Notice>: T:[Main] SYSTEM : Migration unnecessary (7.9 -> 7.9)
+Dec 31 12:52:25 AppleTV[93] <Notice>: T:[Main] SYSTEM : Migration complete.
+Dec 31 12:52:26 AppleTV[93] <Warning>: -[TIKeyboardLayoutFactory init] unable to load keyboard layouts from /System/Library/PrivateFrameworks/TextInput.framework/KBLayouts_AppleTV.dylib
+Dec 31 12:52:26 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : NOT enabling CA root layer scaling.
+Dec 31 12:52:26 AppleTV[93] <Notice>: T:[Main] BRLog : RESTORE: Checking obliterate on boot flag: 0
+Dec 31 12:52:26 AppleTV[93] <Warning>: -[<LTAppDelegate: 0x16d279a0> completeNormalApplicationDidFinishLaunching]
+Dec 31 12:52:26 timed[67] <Notice>: (Note ) CoreTime: Received setup time request.
+Dec 31 12:52:26 timed[67] <Notice>: (Note ) CoreTime: TMSetupTime: timezone already set.
+Dec 31 12:52:26 timed[67] <Notice>: (Note ) CoreTime: Received setup timezone request.
+Dec 31 12:52:26 timed[67] <Notice>: (Note ) CoreTime: TMSetupTimeZone: timezone already set.
+Dec 31 12:52:26 AppleTV[93] <Notice>: T:[Main] NETWORK : SysConfig network changed to available, deferring:0.
+Dec 31 12:52:26 AppleTV[93] <Notice>: T:[Main] NETWORK : Enqueing notification PhysicalNetworkAvailabilityChanged in 0.000000 secs.
+Dec 31 12:52:27 AppleTV[93] <Notice>: T:[Main] NETWORK : Reachability changed from unavailable to available.
+Dec 31 12:52:27 AppleTV[93] <Notice>: T:[Main] NETWORK : Enqueing notification InternetAvailabilityChanged in 0.000000 secs.
+Dec 31 12:52:27 wifid[123] <Error>: WiFi:[820421547.211512]: Enable WoW requested by "AppleTV"
+Dec 31 12:52:27 AppleTV[93] <Warning>: T:[Main] SYSTEM : AP: Setting up for device: <WiFiDeviceClient 0x16fcce30 [0x31cf08d0]>.
+Dec 31 12:52:27 kernel[0] <Notice>: 000055.018595 wlan0.A[44] AppleBCMWLANCore::setProperties(): Active during sleep supported (true)
+Dec 31 12:52:27 networkd_privileged[193] <Notice>: MS:Notice: Injecting: (null) [networkd_privileged] (1146.00)
+Dec 31 12:52:27 mediaremoted[77] <Notice>: MS:Notice: Injecting: ${PRODUCT_NAME} [mediaremoted] (1146.00)
+Dec 31 12:52:27 AppleTV[93] <Notice>: T:[Main] SYSTEM : AP: Setting airport enabled: 1.
+Dec 31 12:52:27 wifid[123] <Error>: WiFi:[820421547.887068]: Enable WoW requested by "AppleTV"
+Dec 31 12:52:28 AppleTV[93] <Warning>: iTunes Store environment is: PV00
+Dec 31 12:52:28 AppleTV[93] <Warning>: [StoreBookkeeper] -[SBKUniversalPlaybackPositionStore _onQueueRunTaskWithName:taskCompletionHandler:runTaskBlock:] _onQueueSync - beginning synchronize operation...
+Dec 31 12:52:28 AppleTV[93] <Warning>: [StoreBookkeeper] -[SBKUniversalPlaybackPositionStore _onQueueLoadBagContextWithCompletionHandler:] _onQueueLoadBag - load bag operation beginning...
+Dec 31 12:52:28 AppleTV[93] <Warning>: Start Playback observation
+Dec 31 12:52:28 AppleTV[93] <Warning>: WLDPlaybackManager: Releasing pending reports transaction.
+Dec 31 12:52:28 backboardd[101] <Notice>: 2026-12-31 12:52:28.896004 PM [AppleTVIR] Setting MCU system state to normal
+Dec 31 12:52:28 backboardd[101] <Notice>: 2026-12-31 12:52:28.898589 PM [AppleTVIR] Powering on DisplayPort
+Dec 31 12:52:28 AppleTV[93] <Notice>: T:[Main] ATVSWU : MON: No lastAttemptUUID, ignoring app restart.
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] BRLog : *** Current Date:31/12/26 12:52 ***
+	*** Time Zone:America/Sao_Paulo (BRST) offset -7200 (Daylight) (set:1) ***
+	*** Serial Number:C1MM3KE1FF54 ***
+	*** OS 8.4.4 [12H1006], ATV SW 7.9 [8163] ***
+	*** OS   partition size/free:1403584512/111394816 (92% used) ***
+	*** data partition size/free:6523650048/4729794560 (27% used) ***
+	*** AVF main repository requested size:4805663130 ***
+	*** AVF secondary repository requested size:209715200 ***
+	AV Cache Info:
+		LocalAndRental: capacity:4805663130 used:39428096 (0% used) items:8
+		OtherContent:   capacity:209715200 used:0 (0% used) items:0
+	*** Activation State:1 ***
+	*** Slow Update Reboot Count:0 ***
+Dec 31 12:52:29 AppleTV[93] <Warning>: T:[Main] AirPlay : AirPlay set should use cloud:  YES  (internet:  YES, prefer:  YES)
+Dec 31 12:52:29 mediaserverd[73] <Notice>: 'FigPlayer - 93' (pid = 93) setting DiscoveryMode = DiscoveryMode_None, currentDiscoveryMode = DiscoveryMode_None
+Dec 31 12:52:29 AppleTV[93] <Warning>: T:[Main] SYSTEM : Attempting to update timestamp file
+Dec 31 12:52:29 AppleTV[93] <Warning>: T:[Main] SYSTEM : Timestamp file /var/mobile/Library/Caches/AppleTV/ATVLastKnownGoodTimestamp updated
+Dec 31 12:52:29 airtunesd[105] <Notice>: 2026-12-31 12:52:29.193558 PM [AirPlay] Updated Bonjour TXT for _airplay._tcp.
+Dec 31 12:52:29 airtunesd[105] <Notice>: 2026-12-31 12:52:29.194935 PM [AirPlay] Bonjour over AWDL Solo is disabled.
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : Skipping initial check: auto-apply enabled.
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : not scheduling dark wake because sleep timeout set.
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : UpdateChecker State:
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Sleep Timeout: 3600  AutoApply: 1
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Normal Check Period: 518400s  Postponed Check Delay: 86400s Sleep Check Delay: 7200s
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Initial Check Task: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Normal Check Task: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Postponed Check Task: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Dark Wake Timer: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : Skipping initial check: auto-apply enabled.
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : not scheduling dark wake because sleep timeout set.
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : UpdateChecker State:
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Sleep Timeout: 3600  AutoApply: 1
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Normal Check Period: 518400s  Postponed Check Delay: 86400s Sleep Check Delay: 7200s
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Initial Check Task: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Normal Check Task: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Postponed Check Task: (null)
+Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] ATVSWU : 	Dark Wake Timer: (null)
+Dec 31 12:52:29 AppleTV[93] <Error>: T:[Main] SYSTEM : What's New: store response failed to set locale (so no What's New) - will retry in 5 seconds
+Dec 31 12:52:29 AppleTV[93] <Error>: T:[Main] SYSTEM : What's New: store response failed to set merchants (so no What's New) - will retry in 5 seconds
+Dec 31 12:52:29 AppleTV[93] <Warning>: T:[Main] SYSTEM : What's New: invoked but needed info currently unavailable (store response ?)
+Dec 31 12:52:29 AppleTV[93] <Warning>: -[<BRApplianceManager: 0x16fb2570> loadAppliances]
+Dec 31 12:52:29 airtunesd[105] <Notice>: 2026-12-31 12:52:29.370263 PM [AirPlay] Updated Bonjour TXT for _raop._tcp.
+Dec 31 12:52:29 AppleTV[93] <Warning>: -[<BRApplianceManager: 0x16fb2570> loadAppliances]
+Dec 31 12:52:29 itunesstored[199] <Warning>: iTunes Store environment is: PV00
+Dec 31 12:52:29 AppleTV[93] <Warning>: [StoreBookkeeper] __81-[SBKUniversalPlaybackPositionStore _onQueueLoadBagContextWithCompletionHandler:]_block_invoke411 _onQueueLoadBag - load bag completed.
+Dec 31 12:52:29 AppleTV[93] <Warning>: [StoreBookkeeper] __89-[SBKUniversalPlaybackPositionStore _onQueueSynchronizeImmediatelyWithCompletionHandler:]_block_invoke _onQueueSync - synchronize operation beginning...
+Dec 31 12:52:30 AppleTV[93] <Alert>: T:[Main] SYSTEM : _resetStoreData ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031ec2b AppleTV + 2374699
+		1   AppleTV                             0x0031dfb7 AppleTV + 2371511
+		2   AppleTV                             0x0031ddb3 AppleTV + 2370995
+		3   AppleTV                             0x003d1fc5 AppleTV + 3108805
+		4   AppleTV                             0x003cfc21 AppleTV + 3099681
+		5   AppleTV                             0x001cbd6b AppleTV + 986475
+		6   AppleTV                             0x001c8f9b AppleTV + 974747
+		7   AppleTV                             0x001cb199 AppleTV + 983449
+		8   AppleTV                             0x001cbacf AppleTV + 985807
+		9   Foundation                          0x267d90f3 <redacted> + 94
+		10  AppleTV                             0x001c7685 AppleTV + 968325
+		11  CoreFoundation                      0x25c5c035 <redacted> + 12
+		12  CoreFoundation                      0x25c5b2f9 <redacted> + 216
+		13  CoreFoundation                      0x25c59ab3 <redacted> + 786
+		14  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		15  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		16  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		17  UIKit                               0x28e23445 UIApplicationMain + 1440
+		18  AppleTV                             0x000deda5 AppleTV + 15781
+		19  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 12:52:30 AppleTV[93] <Alert>: T:[Main] SYSTEM : _loadStoreDataFromURL ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031eded AppleTV + 2375149
+		1   AppleTV                             0x0031e2dd AppleTV + 2372317
+		2   AppleTV                             0x003d389b AppleTV + 3115163
+		3   AppleTV                             0x003d248d AppleTV + 3110029
+		4   UIKit                               0x28dc3349 <redacted> + 68
+		5   UIKit                               0x28dc32cd <redacted> + 24
+		6   AppleTV                             0x003d3717 AppleTV + 3114775
+		7   AppleTVServices                     0x2a10dad3 <redacted> + 194
+		8   AppleTVServices                     0x2a10d943 <redacted> + 438
+		9   AppleTV                             0x003d1dfd AppleTV + 3108349
+		10  AppleTVServices                     0x2a10e3ed <redacted> + 276
+		11  AppleTV                             0x003d22f7 AppleTV + 3109623
+		12  AppleTV                             0x003cfc21 AppleTV + 3099681
+		13  AppleTV                             0x001cbd6b AppleTV + 986475
+		14  AppleTV                             0x001c8f9b AppleTV + 974747
+		15  AppleTV                             0x001cb199 AppleTV + 983449
+		16  AppleTV                             0x001cbacf AppleTV + 985807
+		17  Foundation                          0x267d90f3 <redacted> + 94
+		18  AppleTV                             0x001c7685 AppleTV + 968325
+		19  CoreFoundation                      0x25c5c035 <redacted> + 12
+		20  CoreFoundation                      0x25c5b2f9 <redacted> + 216
+		21  CoreFoundation                      0x25c59ab3 <redacted> + 786
+		22  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		23  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		24  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		25  UIKit                               0x28e23445 UIApplicationMain + 1440
+		26  AppleTV                             0x000deda5 AppleTV + 15781
+		27  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 12:52:30 mediaremoted[77] <Error>: mms: ***** isMmsConfigured = 0
+Dec 31 12:52:30 profiled[240] <Notice>: MS:Notice: Injecting: com.apple.managedconfiguration.profiled [profiled] (1146.00)
+Dec 31 12:52:30 mediaserverd[73] <Notice>: 'FigPlayer - 77' (pid = 77) setting DiscoveryMode = DiscoveryMode_None, currentDiscoveryMode = DiscoveryMode_None
+Dec 31 12:52:30 AppleTV[93] <Warning>: WLKPlaybackSummary - using completion heuristic
+Dec 31 12:52:30 AppleTV[93] <Warning>: WLKPlaybackSummary - Parameter failed validation bundleID. It is nil
+Dec 31 12:52:31 medialibraryd[245] <Notice>: MS:Notice: Injecting: com.apple.medialibraryd [medialibraryd] (1146.00)
+Dec 31 12:52:31 timed[67] <Notice>: (Note ) CoreTime: Received time 12/31/2026 18:23:33±0.01 from "NTP"
+Dec 31 12:52:31 timed[67] <Notice>: (Note ) CoreTime: Want active time in 0.06min. Need active time in 0.06min. Remaining retry interval: 0.133333min.
+Dec 31 16:23:35 timed[67] <Notice>: (Note ) CoreTime: Setting system time to 2026-12-31 18:23:35 +0000 from NTP
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Expire time  915043498.000000
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Current time 820434215.034648
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Cert expiration date 2029-12-30 18:44:58 +0000
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Current date         2026-12-31 18:23:35 +0000
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Expire time  915043498.000000
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Current time 820434215.037054
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Cert expiration date 2029-12-30 18:44:58 +0000
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Current date         2026-12-31 18:23:35 +0000
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Lockdown identity cert 0x16de6310   (near or at expiry: NO)
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] APS identity cert 0x16dd3d90   (near or at expiry: NO)
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Device identity is not expired
+Dec 31 16:23:35 identityservicesd[79] <Warning>: [Warning] Identity present, not re-certifying
+Dec 31 16:23:35 absd[248] <Notice>: MS:Notice: Injecting: (null) [absd] (1146.00)
+Dec 31 16:23:35 AppleTV[93] <Notice>: T:[Main] NETWORK : Generating network change notification (PhysicalNetworkAvailabilityChanged): PhysicalNetworkAvailable:YES InternetAvailable:YES 
+Dec 31 16:23:35 AppleTV[93] <Notice>: T:[Main] NETWORK : Generating network change notification (InternetAvailabilityChanged): PhysicalNetworkAvailable:YES InternetAvailable:YES 
+Dec 31 16:23:35 AppleTV[93] <Warning>: T:[Main] AirPlay : AirPlay set should use cloud:  YES  (internet:  YES, prefer:  YES)
+Dec 31 16:23:35 airtunesd[105] <Notice>: 2026-12-31 04:23:35.939734 PM [AirPlay] Updated Bonjour TXT for _airplay._tcp.
+Dec 31 16:23:35 airtunesd[105] <Notice>: 2026-12-31 04:23:35.940410 PM [AirPlay] Bonjour over AWDL Solo is disabled.
+Dec 31 16:23:35 airtunesd[105] <Notice>: 2026-12-31 04:23:35.946820 PM [AirPlay] Updated Bonjour TXT for _raop._tcp.
+Dec 31 16:23:35 mediaserverd[73] <Notice>: 'FigPlayer - 77' (pid = 77) setting DiscoveryMode = DiscoveryMode_None, currentDiscoveryMode = DiscoveryMode_None
+Dec 31 16:23:35 AppleTV[93] <Warning>: -[<BRApplianceManager: 0x16fb2570> loadAppliances]
+Dec 31 16:23:36 AppleTV[93] <Notice>: T:[Main] ATVSWU : Starting prior asset purge...
+Dec 31 16:23:36 AppleTV[93] <Alert>: T:[Main] SYSTEM : _resetStoreData ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031ec2b AppleTV + 2374699
+		1   AppleTV                             0x0031dfb7 AppleTV + 2371511
+		2   AppleTV                             0x0031ddb3 AppleTV + 2370995
+		3   AppleTV                             0x003d1fc5 AppleTV + 3108805
+		4   AppleTV                             0x003cfc21 AppleTV + 3099681
+		5   AppleTV                             0x001cbd6b AppleTV + 986475
+		6   AppleTV                             0x001c8f9b AppleTV + 974747
+		7   AppleTV                             0x001cb199 AppleTV + 983449
+		8   AppleTV                             0x001c7ef3 AppleTV + 970483
+		9   CoreFoundation                      0x25c4dea5 <redacted> + 12
+		10  CoreFoundation                      0x25ba79ed _CFXNotificationPost + 1800
+		11  Foundation                          0x26866125 __NSFireDelayedPerform + 468
+		12  CoreFoundation                      0x25c5bf3f <redacted> + 14
+		13  CoreFoundation                      0x25c5bac1 <redacted> + 656
+		14  CoreFoundation                      0x25c59d2b <redacted> + 1418
+		15  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		16  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		17  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		18  UIKit                               0x28e23445 UIApplicationMain + 1440
+		19  AppleTV                             0x000deda5 AppleTV + 15781
+		20  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 16:23:36 AppleTV[93] <Alert>: T:[Main] SYSTEM : _loadStoreDataFromURL ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031eded AppleTV + 2375149
+		1   AppleTV                             0x0031e2dd AppleTV + 2372317
+		2   AppleTV                             0x003d389b AppleTV + 3115163
+		3   AppleTV                             0x003d248d AppleTV + 3110029
+		4   UIKit                               0x28dc3349 <redacted> + 68
+		5   UIKit                               0x28dc32cd <redacted> + 24
+		6   AppleTV                             0x003d3813 AppleTV + 3115027
+		7   AppleTVServices                     0x2a10dad3 <redacted> + 194
+		8   AppleTVServices                     0x2a10d943 <redacted> + 438
+		9   AppleTV                             0x003d1dfd AppleTV + 3108349
+		10  AppleTVServices                     0x2a10e3ed <redacted> + 276
+		11  AppleTV                             0x003d22f7 AppleTV + 3109623
+		12  AppleTV                             0x003cfc21 AppleTV + 3099681
+		13  AppleTV                             0x001cbd6b AppleTV + 986475
+		14  AppleTV                             0x001c8f9b AppleTV + 974747
+		15  AppleTV                             0x001cb199 AppleTV + 983449
+		16  AppleTV                             0x001c7ef3 AppleTV + 970483
+		17  CoreFoundation                      0x25c4dea5 <redacted> + 12
+		18  CoreFoundation                      0x25ba79ed _CFXNotificationPost + 1800
+		19  Foundation                          0x26866125 __NSFireDelayedPerform + 468
+		20  CoreFoundation                      0x25c5bf3f <redacted> + 14
+		21  CoreFoundation                      0x25c5bac1 <redacted> + 656
+		22  CoreFoundation                      0x25c59d2b <redacted> + 1418
+		23  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		24  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		25  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		26  UIKit                               0x28e23445 UIApplicationMain + 1440
+		27  AppleTV                             0x000deda5 AppleTV + 15781
+		28  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 16:23:36 AppleTV[93] <Warning>: T:[Main] SYSTEM : Attempting to update timestamp file
+Dec 31 16:23:36 AppleTV[93] <Warning>: T:[Main] SYSTEM : Timestamp file /var/mobile/Library/Caches/AppleTV/ATVLastKnownGoodTimestamp updated
+Dec 31 16:23:36 profiled[240] <Notice>: (Note ) profiled: Service starting...
+Dec 31 16:23:37 mobileassetd[251] <Notice>: MS:Notice: Injecting: (null) [mobileassetd] (1146.00)
+Dec 31 16:23:37 AppleTV[93] <Error>: T:[Main] SYSTEM : What's New: store response failed to set merchants (so no What's New) - will retry in 5 seconds
+Dec 31 16:23:37 adid[254] <Notice>: MS:Notice: Injecting: (null) [adid] (1146.00)
+Dec 31 16:23:38 com.apple.xpc.launchd[1] (com.apple.adid[254]) <Warning>: Endpoint has been activated through legacy launch(3) APIs. Please switch to XPC or bootstrap_check_in(): com.apple.adid
+Dec 31 16:23:38 wifid[123] <Error>: WiFi:[820434218.890148]: Enable WoW requested by "apsd"
+Dec 31 16:23:39 AppleTV[93] <Warning>: -[<BRApplianceManager: 0x16fb2570> _handleStoreMenusDidChangeNotification:NSConcreteNotification 0x18271e70 {name = ATVStoreFrontMenusDidChangeNotification; object = <ATVStoreFront: 0x16fa6ca0>}]
+Dec 31 16:23:39 AppleTV[93] <Alert>: T:[Main] SYSTEM : _resetStoreData ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031ec2b AppleTV + 2374699
+		1   CoreFoundation                      0x25c4dea5 <redacted> + 12
+		2   CoreFoundation                      0x25ba79ed _CFXNotificationPost + 1800
+		3   Foundation                          0x267a63a1 <redacted> + 76
+		4   Foundation                          0x267aaeaf <redacted> + 30
+		5   AppleTVServices                     0x2a151599 <redacted> + 800
+		6   AppleTVServices                     0x2a152005 <redacted> + 180
+		7   CoreFoundation                      0x25c5c035 <redacted> + 12
+		8   CoreFoundation                      0x25c5b2f9 <redacted> + 216
+		9   CoreFoundation                      0x25c59e53 <redacted> + 1714
+		10  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		11  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		12  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		13  UIKit                               0x28e23445 UIApplicationMain + 1440
+		14  AppleTV                             0x000deda5 AppleTV + 15781
+		15  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 16:23:39 AppleTV[93] <Warning>: -[<BRApplianceManager: 0x16fb2570> loadAppliances]
+Dec 31 16:23:39 kernel[0] <Notice>: 000063.935591 wlan0.A[45] AppleBCMWLANNetManager::updateLinkQualityMetrics(): Report LQM to User Land 100, fAverageRSSI -68
+Dec 31 16:23:39 AppleTV[93] <Alert>: T:[Main] SYSTEM : _resetStoreData ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031ec2b AppleTV + 2374699
+		1   AppleTV                             0x0031dfb7 AppleTV + 2371511
+		2   AppleTV                             0x0031ddb3 AppleTV + 2370995
+		3   AppleTV                             0x003c8425 AppleTV + 3068965
+		4   AppleTV                             0x003c7e89 AppleTV + 3067529
+		5   AppleTV                             0x001cbd6b AppleTV + 986475
+		6   AppleTV                             0x001c8f9b AppleTV + 974747
+		7   AppleTV                             0x001cb199 AppleTV + 983449
+		8   AppleTV                             0x001cbacf AppleTV + 985807
+		9   Foundation                          0x267d90f3 <redacted> + 94
+		10  AppleTV                             0x001c7685 AppleTV + 968325
+		11  CoreFoundation                      0x25c5c035 <redacted> + 12
+		12  CoreFoundation                      0x25c5b2f9 <redacted> + 216
+		13  CoreFoundation                      0x25c59e53 <redacted> + 1714
+		14  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		15  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		16  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		17  UIKit                               0x28e23445 UIApplicationMain + 1440
+		18  AppleTV                             0x000deda5 AppleTV + 15781
+		19  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 16:23:39 AppleTV[93] <Alert>: T:[Main] SYSTEM : _resetStoreData ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031ec2b AppleTV + 2374699
+		1   AppleTV                             0x0031dfb7 AppleTV + 2371511
+		2   AppleTV                             0x003c84f9 AppleTV + 3069177
+		3   AppleTV                             0x003c7e89 AppleTV + 3067529
+		4   AppleTV                             0x001cbd6b AppleTV + 986475
+		5   AppleTV                             0x001c8f9b AppleTV + 974747
+		6   AppleTV                             0x001cb199 AppleTV + 983449
+		7   AppleTV                             0x001cbacf AppleTV + 985807
+		8   Foundation                          0x267d90f3 <redacted> + 94
+		9   AppleTV                             0x001c7685 AppleTV + 968325
+		10  CoreFoundation                      0x25c5c035 <redacted> + 12
+		11  CoreFoundation                      0x25c5b2f9 <redacted> + 216
+		12  CoreFoundation                      0x25c59e53 <redacted> + 1714
+		13  CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		14  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		15  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		16  UIKit                               0x28e23445 UIApplicationMain + 1440
+		17  AppleTV                             0x000deda5 AppleTV + 15781
+		18  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 16:23:39 AppleTV[93] <Warning>: -[<BRApplianceManager: 0x16fb2570> loadAppliances]
+Dec 31 16:23:42 lsd[162] <Warning>: LaunchServices: Currently 0 installed placeholders: (
+	)
+Dec 31 16:23:42 AppleTV[93] <Alert>: T:[Main] SYSTEM : _loadStoreDataFromURL ATVMusicStorePresentsProvider (
+		0   AppleTV                             0x0031eded AppleTV + 2375149
+		1   AppleTV                             0x003d24c7 AppleTV + 3110087
+		2   CoreFoundation                      0x25c4dea5 <redacted> + 12
+		3   CoreFoundation                      0x25ba79ed _CFXNotificationPost + 1800
+		4   Foundation                          0x267a63a1 <redacted> + 76
+		5   AppleTVServices                     0x2a15af2d <redacted> + 68
+		6   CoreFoundation                      0x25c5c035 <redacted> + 12
+		7   CoreFoundation                      0x25c5b2f9 <redacted> + 216
+		8   CoreFoundation                      0x25c59a97 <redacted> + 758
+		9   CoreFoundation                      0x25ba56d1 CFRunLoopRunSpecific + 476
+		10  CoreFoundation                      0x25ba54e3 CFRunLoopRunInMode + 106
+		11  GraphicsServices                    0x2c6731a9 GSEventRunModal + 136
+		12  UIKit                               0x28e23445 UIApplicationMain + 1440
+		13  AppleTV                             0x000deda5 AppleTV + 15781
+		14  libdyld.dylib                       0x3199caaf <redacted> + 2
+	)
+Dec 31 16:23:43 WhatsNew[257] <Notice>: MS:Notice: Injecting: com.apple.appletv.WhatsNew [WhatsNew] (1146.00)
+Dec 31 16:23:43 WhatsNew[257] <Error>: assertion failed: 12H1006: libxpc.dylib + 51867 [C4C2FD56-421F-3CBD-8450-179D359D3DC9]: 0x7d
+Dec 31 16:23:43 Unknown[257] <Error>: 
+Dec 31 16:23:43 WhatsNew[257] <Warning>: WN: start:normal
+Dec 31 16:23:43 UserEventAgent[47] <Warning>: Tracking com.apple.appletv.WhatsNew (via activity)
+Dec 31 16:23:43 WhatsNew[257] <Warning>: WN: Successfully localized button title (Continuar).
+Dec 31 16:23:43 wifid[123] <Error>: WiFi:[820434223.560863]: -[WiFiManagerCoreLocationWrapper locationManager:didFailWithError:]: Error: Error Domain=kCLErrorDomain Code=0 "The operation couldn\U2019t be completed. (kCLErrorDomain error 0.)"
+Dec 31 16:23:43 WhatsNew[257] <Warning>: WN: Successfully localized window title (Novidades).
+Dec 31 16:23:44 WhatsNew[257] <Warning>: Failed to load DataDetectorsUI.framework (dlopen(/System/Library/PrivateFrameworks/DataDetectorsUI.framework/DataDetectorsUI, 4): image not found)
+Dec 31 16:23:45 ReportCrash[259] <Notice>: MS:Notice: Injecting: (null) [ReportCrash] (1146.00)
+Dec 31 16:23:45 ReportCrash[259] <Error>: task_set_exception_ports(B07, 400, F03, 0, 0) failed with error (4: (os/kern) invalid argument)
+Dec 31 16:23:45 ReportCrash[259] <Notice>: ReportCrash acting against PID 251
+Dec 31 16:23:46 ReportCrash[259] <Warning>: os_activity_diagnostic_for_pid() failed!
+Dec 31 16:23:46 ReportCrash[259] <Error>: Failed while requesting activity/breadcrumb diagnostics
+Dec 31 16:23:46 ReportCrash[259] <Notice>: Formulating crash report for process mobileassetd[251]
+Dec 31 16:23:46 timed[67] <Notice>: (Note ) CoreTime: Received time 12/31/2026 18:23:44±0.01 from "NTP"
+Dec 31 16:23:46 timed[67] <Notice>: (Note ) CoreTime: Want active time in 0.05min. Need active time in 0.05min. Remaining retry interval: 0.116667min.
+Dec 31 16:23:52 kernel[0] <Notice>: 000074.095633 wlan0.A[46] AppleBCMWLANCore::dumpWmeCounters():  per AC tx counters: 531 0 0 25, rx counters: 396 33 0 6 
+Dec 31 16:23:52 kernel[0] <Notice>: 000074.095670 wlan0.A[47] AppleBCMWLANCore::dumpWmeCounters():                AWDL: Tx 52 0 0 0      Rx: 0 0 0 0 
+Dec 31 16:23:52 WhatsNew[257] <Warning>: WN: exit-normal
+Dec 31 16:23:53 AppleTV[93] <Warning>: [StoreBookkeeper] [SBKAsynchronousTask.m:62] [SBKAsynchronousTask] WARNING: task timed out: <SBKAsynchronousTask: 0x1808a1a0> 'SBKUPPStore Synchronize'
+Dec 31 16:23:53 AppleTV[93] <Warning>: Application 'UIKitApplication:com.apple.appletv.WhatsNew[0x31a2]' exited voluntarily.
+Dec 31 16:23:53 assertiond[103] <Warning>: pid_suspend failed for <BKNewProcess: 0x1556a080; com.apple.appletv.WhatsNew; pid: 257; hostpid: -1>: Unknown error: -1, Unknown error: -1
+Dec 31 16:23:53 assertiond[103] <Warning>: Could not set priority of <BKNewProcess: 0x1556a080; com.apple.appletv.WhatsNew; pid: 257; hostpid: -1> to 2, priority: No such process
+Dec 31 16:23:53 assertiond[103] <Warning>: Could not set priority of <BKNewProcess: 0x1556a080; com.apple.appletv.WhatsNew; pid: 257; hostpid: -1> to 4096, priority: No such process
+Dec 31 16:23:53 UserEventAgent[47] <Warning>: id=com.apple.appletv.WhatsNew pid=257, state=0
+Dec 31 16:23:55 timed[67] <Notice>: (Note ) CoreTime: Received time 12/31/2026 18:23:54±0.01 from "NTP"
+Dec 31 16:23:55 timed[67] <Notice>: (Note ) CoreTime: Want active time in 0.05min. Need active time in 0.05min. Remaining retry interval: 0.133333min.
+Dec 31 16:24:05 timed[67] <Notice>: (Note ) CoreTime: Received time 12/31/2026 18:24:04±0.01 from "NTP"
+Dec 31 16:24:05 timed[67] <Notice>: (Note ) CoreTime: Want active time in 1584.58min. Need active time in 3961.76min. Remaining retry interval: 0.133333min.
+Dec 31 16:24:06 AppleTV[93] <Warning>: [StoreBookkeeper] __96-[SBKUniversalPlaybackPositionStore _onQueueRunTaskWithName:taskCompletionHandler:runTaskBlock:]_block_invoke279 _onQueueSync - synchronize completed. 
+Dec 31 16:24:06 UserEventAgent[47] <Warning>: BTA <ERROR>: validateAndAddDefaults(com.apple.timed): End Time (inf) > now (820434246.3) + BACKGROUND_TASK_AGENT_JOB_WINDOW_MAX_TIME_FROM_NOW_SEC (3024000.0) + BACKGROUND_TASK_AGENT_JOB_TIME_ERROR_MARGIN (300.0)
+Dec 31 16:24:06 timed[67] <Notice>: (Error) CoreTime: Error requesting proactive time check job
+Dec 31 16:24:08 mtmergeprops[63] <Error>: Driver did not appear after 60 seconds. Exiting.
+Dec 31 16:24:08 itunescloudd[265] <Notice>: MS:Notice: Injecting: com.apple.itunescloudd [itunescloudd] (1146.00)
+Dec 31 16:24:13 itunescloudd[265] <Warning>: Framework SetupAssistant could not be found.
+Dec 31 16:24:13 itunescloudd[265] <Warning>: Framework SetupAssistant could not be found.
+Dec 31 16:24:13 itunescloudd[265] <Warning>: Framework SetupAssistant could not be found.
+Dec 31 16:24:15 kernel[0] <Notice>: AppleRGBOUT: DP cable removed
+Dec 31 16:24:15 kernel[0] <Notice>: virtual void IOMobileFramebuffer::hotPlug_notify(uint64_t) (0)
+Dec 31 16:24:15 kernel[0] <Notice>: bool AppleRGBOUT::power_down_hardware_gated()
+Dec 31 16:24:15 kernel[0] <Notice>: bool AppleRGBOUT::power_down_hardware_gated(), stop the link
+Dec 31 16:24:15 kernel[0] <Notice>: bool AppleRGBOUT::power_down_hardware_gated(), clock down RGBOUT
+Dec 31 16:24:15 kernel[0] <Notice>: AppleRGBOUT, Completed Link 
+Dec 31 16:24:15 kernel[0] <Notice>: bool AppleRGBOUT::power_down_hardware_gated(), close the DP
+Dec 31 16:24:15 kernel[0] <Notice>: bool AppleRGBOUT::power_down_hardware_gated(), release DP driver
+Dec 31 16:24:15 kernel[0] <Notice>: IOReturn AppleRGBOUT::set_display_device_gated(uint32_t), 1
+Dec 31 16:24:15 kernel[0] <Notice>: void AppleRGBOUT::verify_swap_gated(IOMFBSwapIORequest *, bool *) failed fIsDPOut: 1 fDPDriver: 0 fTVOUTDelegate: 0
+Dec 31 16:24:15 kernel[0] <Notice>: AppleRGBOUT: verify_swap failed for swap id: 809
+Dec 31 16:24:15 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Current mode: <CADisplayMode 0 x 0; pixelAspect 1>
+Dec 31 16:24:15 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Available modes changed: new modes: (
+	)
+Dec 31 16:24:15 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : *** DISPLAY UNPLUGGED ***
+Dec 31 16:24:15 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Display mode did change; new mode: <CADisplayMode 0 x 0; pixelAspect 1>
+Dec 31 16:24:15 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Invalid refresh rate (0) returned for display <CADisplay:TVOut external>
+Dec 31 16:24:15 AppleTV[93] <Notice>: T:[Main] BRLog : T:[Main] Display : Invalid refresh rate (0) returned for display <CADisplay:TVOut external>
+Dec 31 16:24:15 itunesstored[199] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:24:15 itunesstored[199] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoIMEI
+Dec 31 16:24:20 kernel[0] <Notice>: AppleARMPMUCharger: AppleUSBCableDetect 1
+Dec 31 16:24:20 kernel[0] <Notice>: AppleARMPMUCharger: AppleUSBCableType USBHost
+Dec 31 16:24:20 itunesstored[199] <Warning>: AuthenticateAttemptOperation: Prompting for authentication for client: itunescloudd
+Dec 31 16:24:20 kernel[0] <Notice>: stallSetupRequest USB request: 80 06 0f00 0000 0005
+Dec 31 16:24:20 kernel[0] <Notice>: stallSetupRequest USB request: 80 06 0f00 0000 0005
+Dec 31 16:24:21 keybagd[49] <Error>: 0x39d000 verifyNVRam: Could not create string for value
+Dec 31 16:24:21 keybagd[49] <Error>: 0x39d000 __handle_IsKeyRolling_block_invoke: nvram keyroll check success
+Dec 31 16:24:26 AppleTV[93] <Notice>: T:[Main] SYSTEM : Posting modal dialog: ATVCFUserNotificationModalIdentifier
+Dec 31 16:24:28 locationd[115] <Error>: Unknown event 13
+Dec 31 16:24:28 locationd[115] <Error>: Trying to set properties for unknown event 13
+Dec 31 16:24:28 timed[67] <Notice>: (Note ) CoreTime: Received source available from "Location"
+Dec 31 16:24:51 airtunesd[105] <Notice>: 2026-12-31 04:24:51.841799 PM [AirPlay] BTLE found Solo capable device with UUID c3210dbf-0726-e7ae-ca00-daa800000000.
+Dec 31 16:24:51 airtunesd[105] <Notice>: 2026-12-31 04:24:51.852750 PM [AirPlay] Updated Bonjour TXT for _airplay._tcp.
+Dec 31 16:24:52 airtunesd[105] <Notice>: 2026-12-31 04:24:52.027409 PM [AirPlay] Enable Bonjour over AWDL Solo
+Dec 31 16:24:52 airtunesd[105] <Notice>: 2026-12-31 04:24:52.028865 PM [AirPlay] Bonjour over AWDL Solo is enabled.
+Dec 31 16:24:52 airtunesd[105] <Notice>: 2026-12-31 04:24:52.034777 PM [AirPlay] Updated Bonjour TXT for _raop._tcp.
+Dec 31 16:24:53 AppleTV[93] <Notice>: T:[0x2c25000] ATVSWU : Prior asset purge complete.
+Dec 31 16:24:54 profiled[240] <Notice>: (Error) MC: Could not load BiometricKit.framework
+Dec 31 16:24:54 profiled[240] <Notice>: (Error) MC: Fingerprint unlock state is not available after first unlock. Ignoring.
+Dec 31 16:24:54 coreduetd[174] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 16:24:54 syncdefaultsd[210] <Notice>: (Note ) marked "com.me.keyvalueservice" topic as "opportunistic" on <APSConnection: 0x1556d520>
+Dec 31 16:24:54 com.apple.xpc.launchd[1] <Error>: assertion failed: 12H1006: launchd + 124675 [D9A3F722-5EF6-39EA-8D53-AF3F63556CB9]: 0xe
+Dec 31 16:24:54 com.apple.xpc.launchd[1] <Error>: assertion failed: 12H1006: launchd + 124675 [D9A3F722-5EF6-39EA-8D53-AF3F63556CB9]: 0xe
+Dec 31 16:24:55 com.apple.xpc.launchd[1] (com.apple.nfsconf[107]) <Warning>: Could not find program specified by service: 2: No such file or directory: /sbin/mount_nfs
+Dec 31 16:24:55 com.apple.xpc.launchd[1] (com.apple.nfsconf[107]) <Notice>: Service setup event to handle failure and will not launch until it fires.
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for controller AppleUSBNCMData
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for controller AppleUSBEthernetController
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for controller AppleUSBEthernetHost
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for controller AppleUSBDeviceNCMData
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for controller AppleBCM5776x
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for all interfaces
+Dec 31 16:24:55 syncdefaultsd[210] <Notice>: (Note ) SYDAccount: no account
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Looking for network interfaces...
+Dec 31 16:24:55 addNetworkInterface[220] <Alert>: Kicked on behalf of com.apple.iokit.matching: event=network_interface id=4294967862
+Dec 31 16:24:55 notification_proxy[268] <Notice>: MS:Notice: Injecting: (null) [notification_proxy] (1146.00)
+Dec 31 16:24:55 mstreamd[51] <Notice>: MS:Notice: Injecting: com.apple.mediastream.mstreamd [mstreamd] (1146.00)
+Dec 31 16:24:55 itunescloudd[265] <Warning>: Updating media purchase history for app launch poll...
+Dec 31 16:24:56 sharingd[55] <Notice>: MS:Notice: Injecting: com.apple.sharingd [sharingd] (1146.00)
+Dec 31 16:24:57 DumpPanic[117] <Notice>: MS:Notice: Injecting: (null) [DumpPanic] (1146.00)
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoMEID
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoIMEI
+Dec 31 16:24:57 TSSAgent[158] <Notice>: MS:Notice: Injecting: (null) [TSSAgent] (1146.00)
+Dec 31 16:24:57 CFNetworkAgent[243] <Notice>: MS:Notice: Injecting: com.apple.cfnetwork.CFNetworkAgent [CFNetworkAgent] (1146.00)
+Dec 31 16:24:57 fileproviderd[81] <Notice>: MS:Notice: Injecting: (null) [fileproviderd] (1146.00)
+Dec 31 16:24:57 prdaily[69] <Notice>: MS:Notice: Injecting: (null) [prdaily] (1146.00)
+Dec 31 16:24:57 CrashHousekeeping[119] <Notice>: MS:Notice: Injecting: (null) [CrashHousekeeping] (1146.00)
+Dec 31 16:24:57 AppleIDAuthAgent[95] <Notice>: MS:Notice: Injecting: $(CFBundleIdentifier) [AppleIDAuthAgent] (1146.00)
+Dec 31 16:24:57 fud[89] <Notice>: MS:Notice: Injecting: (null) [fud] (1146.00)
+Dec 31 16:24:57 softwarebehaviorservicesd[111] <Notice>: MS:Notice: Injecting: com.apple.${PRODUCT_NAME:rfc1034Identifier} [softwarebehaviorservicesd] (1146.00)
+Dec 31 16:24:57 installd[71] <Notice>: MS:Notice: Injecting: (null) [installd] (1146.00)
+Dec 31 16:24:57 softwareupdated[75] <Notice>: MS:Notice: Injecting: (null) [softwareupdated] (1146.00)
+Dec 31 16:24:57 OTACrashCopier[65] <Notice>: MS:Notice: Injecting: (null) [OTACrashCopier] (1146.00)
+Dec 31 16:24:57 cainjector[289] <Notice>: MS:Notice: Injecting: (null) [cainjector] (1146.00)
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoMEID
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:24:57 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoIMEI
+Dec 31 16:24:58 TSSAgent[158] <Warning>: Processing blobs...
+Dec 31 16:24:58 aggregated[61] <Notice>: MS:Notice: Injecting: (null) [aggregated] (1146.00)
+Dec 31 16:24:58 nsurlstoraged[227] <Error>: realpath() returned NULL for /var/root/Library/Caches/TSSAgent
+Dec 31 16:24:58 nsurlstoraged[227] <Error>: The read-connection to the DB=/var/root/Library/Caches/TSSAgent/Cache.db is NOT valid.  Unable to determine schema version.
+Dec 31 16:24:58 nsurlstoraged[227] <Error>: realpath() returned NULL for /var/root/Library/Caches/TSSAgent
+Dec 31 16:24:58 nsurlstoraged[227] <Error>: realpath() returned NULL for /var/root/Library/Caches/TSSAgent
+Dec 31 16:24:59 nsurlstoraged[227] <Error>: ERROR: unable to determine file-system usage for FS-backed cache at /var/root/Library/Caches/TSSAgent/fsCachedData. Errno=13
+Dec 31 16:24:59 fileproviderd[81] <Notice>: (Note ) FileProvider: /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd starting.
+Dec 31 16:24:59 prdaily[69] <Warning>: BTA job doesn't exist
+Dec 31 16:24:59 prdaily[69] <Warning>: Woke up before 30.000000 seconds from due time, so not resetting planned wake up time
+Dec 31 16:24:59 softwarebehaviorservicesd[111] <Warning>: Starting the server: keepAlive = DISABLED
+Dec 31 16:24:59 softwarebehaviorservicesd[111] <Warning>: *********** Beginning XPC transaction : SBMinimumLaunchTransaction ***********
+Dec 31 16:24:59 installd[71] <Notice>: MS:Notice: Loading: /Library/MobileSubstrate/DynamicLibraries/patcyh.dylib
+Dec 31 16:24:59 prdaily[69] <Warning>: wakeupstatus was wakeupstatus too early
+Dec 31 16:24:59 prdaily[69] <Warning>: already dumped today!!
+Dec 31 16:24:59 softwarebehaviorservicesd[111] <Warning>: Notifying observers of start
+Dec 31 16:24:59 softwarebehaviorservicesd[111] <Warning>: Initializing Timers Manager
+Dec 31 16:24:59 prdaily[69] <Warning>: rescheduling current trigger and not dumping the log
+Dec 31 16:25:00 softwarebehaviorservicesd[111] <Warning>: Behavior bundle support is not present
+Dec 31 16:25:00 softwarebehaviorservicesd[111] <Warning>: Behavior bundle is not supported, not starting the update check timer
+Dec 31 16:25:01 fud[89] <Notice>: Initializing fud...
+Dec 31 16:25:01 fud[89] <Error>: There are no plugins with group name 'Modal UI'
+Dec 31 16:25:01 fud[89] <Error>: Failed to register: Error Domain=com.apple.MobileAccessoryUpdater.fud Code=1 "Failed to register client:com.apple.fud.defaultmodalclient for group:Modal UI" UserInfo=0x15d7c110 {NSLocalizedDescription=Failed to register client:com.apple.fud.defaultmodalclient for group:Modal UI}
+Dec 31 16:25:01 fud[89] <Error>: Failed to create MAU updater for DMC: Error Domain=com.apple.MobileAccessoryUpdater Code=1 "Failed to register for plugins with fud" UserInfo=0x15d7c0d0 {NSLocalizedDescription=Failed to register for plugins with fud}
+Dec 31 16:25:01 fud[89] <Error>: Failed to create default modal client
+Dec 31 16:25:01 fud[89] <Error>: Default client failed to register with group. Maybe no plugins match registration group?!?
+Dec 31 16:25:01 familynotificationd[85] <Notice>: MS:Notice: Injecting: com.apple.FamilyNotification [familynotificationd] (1146.00)
+Dec 31 16:25:01 installd[71] <Notice>: 0x339979dc main: Reboot detected
+Dec 31 16:25:01 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: MS:Notice: Injecting: com.apple.MobileSoftwareUpdate.CleanupPreparePathService [com.apple.MobileSoftwareUpdate.CleanupPreparePathService] (1146.00)
+Dec 31 16:25:01 deleted[301] <Notice>: MS:Notice: Injecting: com.apple.CacheDelete [deleted] (1146.00)
+Dec 31 16:25:01 pkd[295] <Notice>: MS:Notice: Injecting: com.apple.pluginkit.pkd [pkd] (1146.00)
+Dec 31 16:25:01 mstreamd[51] <Notice>: (Note ) mstreamd: mstreamd starting up.
+Dec 31 16:25:01 mstreamd[51] <Notice>: (Note ) PS: The subscription plugin class does not support push notification refreshing.
+Dec 31 16:25:01 mstreamd[51] <Notice>: (Note ) PS: Media stream daemon starting...
+Dec 31 16:25:01 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 339979dc : Disabling unmounting when resizing.
+Dec 31 16:25:02 installd[71] <Notice>: 0x339979dc is_build_upgrade: Current build version (12H1006) equal to last version recorded; skipping upgrade
+Dec 31 16:25:03 installd[71] <Notice>: 0x339979dc __47-[MIDeveloperDiskImageTracker checkMountPoint:]_block_invoke: /Developer/Applications is not present now or before
+Dec 31 16:25:03 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : could not deserialize CommandParameters
+Dec 31 16:25:03 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : Cleaning up unused prepared updates
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : entering adjust_partition_preflight
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : partition:2 requiredSize=0
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : update partition does not exist
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : entering maximize_data_partition
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : entering adjust_partition_preflight
+Dec 31 16:25:04 mstreamd[51] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : partition:1 requiredSize=4503599627370496
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : maximizing data partition to 6523650047 bytes
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : entering adjust_partition_preflight
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : partition:1 requiredSize=1592688
+Dec 31 16:25:04 com.apple.MobileSoftwareUpdate.CleanupPreparePathService[293] <Notice>: 003c9000 : no change in size
+Dec 31 16:25:05 sharingd[55] <Notice>: 16:25:05.030 : Starting Up...
+Dec 31 16:25:05 containermanagerd[304] <Notice>: MS:Notice: Injecting: (null) [containermanagerd] (1146.00)
+Dec 31 16:25:05 sharingd[55] <Notice>: 16:25:05.320 : Device Capabilities (Handoff:NO, Instant Hotspot:NO, AirDrop:NO, Legacy AirDrop:NO, Remote Disc:NO)
+Dec 31 16:25:05 sharingd[55] <Warning>: [Warning] Services all disappeared, removing all accounts
+Dec 31 16:25:05 sharingd[55] <Warning>: [Warning] Services all disappeared, removing all enabled accounts
+Dec 31 16:25:05 sharingd[55] <Warning>: [Warning] Services all disappeared, removing all dependent devices
+Dec 31 16:25:05 containermanagerd[304] <Notice>: 0x339979dc main: containermanagerd performing first boot initialization
+Dec 31 16:25:05 sharingd[55] <Notice>: 16:25:05.840 : Device has already been unlocked
+Dec 31 16:25:06 sharingd[55] <Warning>: BTM: attaching to BTServer
+Dec 31 16:25:06 sharingd[55] <Error>: 16:25:06.163 : SDUnlockSecurityManager::deleteEscrowWithLabel: Failed to delete escrow record = -25300
+Dec 31 16:25:06 kernel[0] <Notice>: AppleKeyStore: operation failed (pid: 55 sel: 44 ret: e00002c2)
+Dec 31 16:25:06 sharingd[55] <Error>: 16:25:06.216 : sendProtobuf: returned NO for SDURLSessionProxy startup message, error Error Domain=com.apple.identityservices.error Code=7 "Could not find valid account" UserInfo=0x15d5f1c0 {NSLocalizedDescription=Could not find valid account}
+Dec 31 16:25:06 sharingd[55] <Error>: 16:25:06.799 : SDStatusMonitor::_CSCopyAccountStatusForAppleID (null)
+Dec 31 16:25:10 softwarebehaviorservicesd[111] <Warning>: *********** Ended XPC transaction : SBMinimumLaunchTransaction ***********
+Dec 31 16:25:16 OTACrashCopier[65] <Warning>: Scheduling on exit
+Dec 31 16:25:16 fud[89] <Notice>: Nothing left to do, exiting.
+Dec 31 16:25:16 fud[89] <Notice>: Successfully serialized to disk
+Dec 31 16:25:16 locationd[115] <Error>: Unknown event 13
+Dec 31 16:25:16 locationd[115] <Error>: Trying to set properties for unknown event 13
+Dec 31 16:25:17 locationd[115] <Notice>: NETWORK: query, cells, 0, 0, 0, 0, wifis, 5
+Dec 31 16:25:24 locationd[115] <Error>: Unknown event 13
+Dec 31 16:25:24 locationd[115] <Error>: Trying to set properties for unknown event 13
+Dec 31 16:25:24 locationd[115] <Notice>: Potentially setting system time zone to America/Sao_Paulo
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:25 locationd[115] <Warning>: CFNetwork SSLHandshake failed (-9824)
+Dec 31 16:25:26 timed[67] <Notice>: (Note ) CoreTime: Current mcc: '0' simulated:'0'.
+Dec 31 16:25:26 timed[67] <Notice>: (Note ) CoreTime: Received timezone "America/Sao_Paulo" from "Location" with mcc 0
+Dec 31 16:25:26 timed[67] <Notice>: (Note ) CoreTime: Not setting time zone to America/Sao_Paulo from Location because time zone is unchanged
+Dec 31 16:25:28 timed[67] <Notice>: (Note ) CoreTime: Received source available from "Location"
+Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.826637 PM [AirPlay] BTLE device with UUID c3210dbf-0726-e7ae-ca00-daa800000000 no longer present
+Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.836456 PM [AirPlay] Updated Bonjour TXT for _airplay._tcp.
+Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.962442 PM [AirPlay] Disable Bonjour over AWDL Solo
+Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.963141 PM [AirPlay] Bonjour over AWDL Solo is disabled.
+Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.971005 PM [AirPlay] Updated Bonjour TXT for _raop._tcp.
+Dec 31 16:25:44 sshd[314] <Critical>: fatal: Write failed: Broken pipe
+Dec 31 16:25:44 com.apple.xpc.launchd[1] (com.openssh.sshd.1F06D8A8-E5F0-4B2F-9985-B68EED3E575D[314]) <Warning>: Service exited with abnormal code: 255
+Dec 31 16:25:45 mstreamd[51] <Notice>: (Note ) mstreamd: Not monitoring for external power.
+Dec 31 16:25:45 mstreamd[51] <Notice>: (Note ) PS: Media stream daemon stopping.
+Dec 31 16:25:45 mstreamd[51] <Notice>: (Note ) AS: <MSIOSAlbumSharingDaemon: 0x15553350>: Shared Streams daemon has shut down.
+Dec 31 16:25:45 mstreamd[51] <Notice>: (Warn ) mstreamd: mstreamd shutting down.
+Dec 31 16:25:49 com.apple.xpc.launchd[1] (com.openssh.sshd.50EFEE65-1E27-4B0D-817D-65793EE4717E[309]) <Warning>: Service exited with abnormal code: 255
+Dec 31 16:26:05 https[319] <Notice>: MS:Notice: Injecting: (null) [https] (1146.00)
+Dec 31 16:26:06 http[320] <Notice>: MS:Notice: Injecting: (null) [http] (1146.00)
+Dec 31 16:26:06 http[322] <Notice>: MS:Notice: Injecting: (null) [http] (1146.00)
+Dec 31 16:26:06 http[323] <Notice>: MS:Notice: Injecting: (null) [http] (1146.00)
+Dec 31 16:26:06 http[324] <Notice>: MS:Notice: Injecting: (null) [http] (1146.00)
+Dec 31 16:26:06 http[326] <Notice>: MS:Notice: Injecting: (null) [http] (1146.00)
+Dec 31 16:26:06 https[327] <Notice>: MS:Notice: Injecting: (null) [https] (1146.00)
+Dec 31 16:26:15 AppleTV[93] <Warning>: [StoreBookkeeper] -[SBKUniversalPlaybackPositionStore _onQueueRunTaskWithName:taskCompletionHandler:runTaskBlock:] _onQueueSync - beginning synchronize operation...
+Dec 31 16:26:15 AppleTV[93] <Warning>: [StoreBookkeeper] -[SBKUniversalPlaybackPositionStore _onQueueLoadBagContextWithCompletionHandler:] _onQueueLoadBag - load bag operation beginning...
+Dec 31 16:26:15 AppleTV[93] <Warning>: [StoreBookkeeper] __81-[SBKUniversalPlaybackPositionStore _onQueueLoadBagContextWithCompletionHandler:]_block_invoke411 _onQueueLoadBag - load bag completed.
+Dec 31 16:26:15 AppleTV[93] <Warning>: [StoreBookkeeper] __89-[SBKUniversalPlaybackPositionStore _onQueueSynchronizeImmediatelyWithCompletionHandler:]_block_invoke _onQueueSync - synchronize operation beginning...
+Dec 31 16:26:15 AppleTV[93] <Warning>: [StoreBookkeeper] [SBKTransactionController.m:447] Transaction Failed: <SBKSyncTransaction: 0x18053160> domain = com.apple.upp, SYNC: anchor=0 -- Error: <SBKStoreError:0x180881d0> "Error Code = SBKStoreErrorCodeStoreAccountSessionExpired (-1004)"
+Dec 31 16:26:15 AppleTV[93] <Warning>: [StoreBookkeeper] __96-[SBKUniversalPlaybackPositionStore _onQueueRunTaskWithName:taskCompletionHandler:runTaskBlock:]_block_invoke279 _onQueueSync - synchronize completed.  ERROR = 'Error Code = SBKStoreErrorCodeStoreAccountSessionExpired (-1004)'.
+Dec 31 16:26:49 cydia.postinst[435] <Notice>: MS:Notice: Injecting: (null) [cydia.postinst] (1146.00)
+Dec 31 16:27:02 syncdefaultsd[210] <Notice>: (Note ) marked "com.me.keyvalueservice" topic as "opportunistic" on <APSConnection: 0x1556d520>
+Dec 31 16:27:06 UserEventAgent[47] <Warning>: scheduled session log
+Dec 31 16:27:06 UserEventAgent[47] <Warning>: Filtering only beta sessions
+Dec 31 16:27:06 UserEventAgent[47] <Warning>: Session log: no events recorded
+Dec 31 16:27:07 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:27:07 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoMEID
+Dec 31 16:27:07 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:61: _CTServerConnectionCopyMobileEquipmentInfo: CommCenter error: 1:45 (Operation not supported)
+Dec 31 16:27:07 ind[206] <Error>: libMobileGestalt MGBasebandSupport.c:190: No CT mobile equipment info dictionary while fetching kCTMobileEquipmentInfoIMEI
+Dec 31 16:27:29 com.apple.xpc.launchd[1] (xyz.regulad.blackb0x.postinstall[154]) <Warning>: Service exited with abnormal code: 100
+Dec 31 16:27:39 com.apple.xpc.launchd[1] (lockdown.7296123297.com.apple.afc2[463]) <Warning>: Service exited with abnormal code: 1
+Dec 31 16:28:32 configd[53] <Notice>: network changed: v4(en1:192.168.13.29) DNS* Proxy
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.481277 PM [AirPlay] BTLE updating for network change
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.487935 PM [AirPlay] BTLE advertiser deregistered for update
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.510846 PM [AirPlay] BTLE server updated state: 3 (on)
+Dec 31 16:28:32 kernel[0] <Notice>: 000356.808889 wlan0.A[48] AppleBCMWLANNetManager::receivedIPv6Address():  Received IPv6 addresses fd:14:db:fd:39:ac:45:c314:1b:98:b4:19:c0:6:9c 
+Dec 31 16:28:32 kernel[0] <Notice>: 000356.808942 wlan0.A[49] AppleBCMWLANNetManager::receivedIPv6Address():  Received IPv6 addresses fd:14:db:fd:39:ac:45:c37c:94:e3:aa:ce:62:b0:dd 
+Dec 31 16:28:32 kernel[0] <Notice>: 000356.808983 wlan0.N[50] AppleBCMWLANCore::startRoamScan(): 4917 RoamScan already done 
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.522848 PM [AirPlay] BTLE server flags=3 config=2 IPv4=192.168.13.29 
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.531466 PM [AirPlay] BTLE server started
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.533025 PM [AirPlay] BTLE server stopped advertising AirPlay target presence
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.536051 PM [AirPlay] BTLE server stopped scanning for AirPlay source presence
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.536739 PM [AirPlay] BTLE server started advertising AirPlay target presence
+Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.542765 PM [AirPlay] BTLE server started scanning for AirPlay source presence
+Dec 31 16:28:47 com.apple.xpc.launchd[1] (lockdown.8921372759.com.apple.afc2[469]) <Warning>: Service exited with abnormal code: 1
+Dec 31 16:30:06 com.apple.xpc.launchd[1] (lockdown.10821530933.com.apple.afc2[472]) <Warning>: Service exited with abnormal code: 1
+Dec 31 16:31:30 afcd[475] <Notice>: MS:Notice: Injecting: com.apple.afcd [afcd] (1146.00)
+Dec 31 16:31:49 com.apple.xpc.launchd[1] (lockdown.13279961516.com.apple.afc2[478]) <Warning>: Service exited with abnormal code: 1
+Dec 31 16:31:49 com.apple.xpc.launchd[1] (lockdown.13282308116.com.apple.afc2[481]) <Warning>: Service exited with abnormal code: 1
+Dec 31 16:32:39 com.apple.xpc.launchd[1] (lockdown.14489255443.com.apple.afc2[484]) <Warning>: Service exited with abnormal code: 1
+Dec 31 16:33:07 freemem-watcher[489] <Notice>: Check apsd memory usage...
+Dec 31 16:33:07 freemem-watcher[499] <Notice>: Process apsd real mem is 5204 KB
+Dec 31 16:33:23 syslog_relay[501] <Notice>: MS:Notice: Injecting: (null) [syslog_relay] (1146.00)
+Dec 31 16:33:24 syslog_relay[501] <Notice>: syslog_relay read 51 total bytes: 
+	========================
+	ASL is here to serve you
+Dec 31 16:33:24 syslog_relay[501] <Notice>: syslog_relay found the ASL prompt. Starting...

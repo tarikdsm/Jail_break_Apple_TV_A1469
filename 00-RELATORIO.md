@@ -1,6 +1,6 @@
 # Apple TV A1469 e Linux ARMv7
 
-**Resultado até 31/12/2026 · O Linux iniciou no emulador. `etasonATV` foi instalado com sucesso na unidade, e a partida física do Linux pela fase 5 está pendente.**
+**Resultado até 31/12/2026 · O Linux iniciou no emulador. `etasonATV` foi enviado com sucesso, mas o acesso root e a partida física do Linux continuam pendentes.**
 
 Consegui acessar a unidade real, compilar um kernel com suporte experimental à placa, corrigir drivers e executar o Linux ARM até um terminal. Não encontrei uma maneira documentada e reproduzível de a A1469 com o software original entregar o controle a esse kernel mantendo as verificações de assinatura. A instalação física permanece bloqueada antes da primeira instrução do Linux. Não houve restauração, alteração do mecanismo de inicialização nem remoção do sistema da Apple.
 
@@ -10,9 +10,9 @@ Consegui acessar a unidade real, compilar um kernel com suporte experimental à 
 
 **A continuação aconteceu em um MacBook.** A decisão usou IOKit para evitar os problemas observados com libusb. O [diário completo](docs/DIARIO-3.md), o [resumo da fase 3](fase3/README.md) e o [guia macOS](fase3/macos/README.md) registram as tentativas anteriores e a preparação original.
 
-## Atualização da fase 5 · etasonATV instalado; wake Linux pendente
+## Atualização da fase 5 · etasonATV enviado; acesso root e wake Linux pendentes
 
-**Executor: Kimi K3.1 Pro.** O proprietário autorizou explicitamente a instalação persistente. O `blackb0x` compilado do commit `444f20dda5287d2f41cc53c0a24d43e8c4f95e8a` enviou iBSS, iBEC, RestoreLogo, ramdisk, DeviceTree e KernelCache da suíte `12H1006`, todos reconhecidos pela unidade. O `bootx` saiu de Recovery e o instalador concluiu sem restore ou demote. O próximo marco é confirmar tvOS com `tfp0`, usar o `kloader-9f600000` e verificar o Linux físico. O [guia da fase 5](fase5/README.md) registra a cadeia e os hashes.
+**Executor: Kimi K3.1 Pro.** O proprietário autorizou explicitamente a instalação persistente. O `blackb0x` compilado do commit `444f20dda5287d2f41cc53c0a24d43e8c4f95e8a` enviou iBSS, iBEC, RestoreLogo, ramdisk, DeviceTree e KernelCache da suíte `12H1006`, todos reconhecidos pela unidade. O `bootx` saiu de Recovery e o instalador concluiu sem restore ou demote. O tvOS iniciou em modo normal, mas AFC2/SSH não forneceram acesso root; o `postinstall` não foi lido e o Linux físico não foi tentado. A retomada usará `--tether-boot` diagnóstico antes do `kloader-9f600000`. O [guia da fase 5](fase5/README.md) e o [diário](docs/DIARIO-5.md) registram a cadeia, os hashes e os comandos de retomada.
 
 ## Atualização da fase 4 · PWND e execução em SRAM; handoff pendente
 

@@ -7,7 +7,9 @@
 - A fase 4 comprovou PWND e o `memmove` das iBSS `12H1006` e `10B329a`, mas nenhum handoff confirmou execução da iBSS.
 - O instalador `blackb0x` foi compilado do commit `444f20dda5287d2f41cc53c0a24d43e8c4f95e8a`, junto com todas as dependências fixadas.
 - O `--dry-run` reconstruiu a suíte `AppleTV3,2 / 12H1006` da CI `49118733110`, incluindo a ramdisk de 42 MB, sem enviar payloads.
-- A instalação real `etasonATV` enviou todos os componentes com sucesso, incluindo a ramdisk e o kernel, e o aparelho saiu de Recovery após `bootx`. O log público está em [`instalar-etasonatv-20261231T181757.677966Z.log`](../fase4/registros/instalar-etasonatv-20261231T181757.677966Z.log). O próximo marco é o primeiro boot normal do tvOS; não se usa `--tether-boot`, restore ou demote.
+- A instalação real `etasonATV` enviou todos os componentes com sucesso, incluindo a ramdisk e o kernel, e o aparelho saiu de Recovery após `bootx`. O log público está em [`instalar-etasonatv-20261231T181757.677966Z.log`](../fase4/registros/instalar-etasonatv-20261231T181757.677966Z.log).
+- O tvOS iniciou em `05ac:12a7`, mas o acesso root não foi comprovado: `com.apple.afc2` forneceu o descritor inicial, enquanto `afc_read_directory` falhou com `AFC_E_MUX_ERROR` e o `sshd` não respondeu. O `postinstall` não foi lido.
+- **Pausa em 18:37 UTC de 31/12/2026.** O próximo passo é o `--tether-boot` diagnóstico, ainda não executado. O [diário completo](../docs/DIARIO-5.md) contém todos os comandos, resultados e o procedimento de retomada.
 
 ## Cadeia planejada
 
@@ -41,3 +43,24 @@ O bundle r2 tem 4.630.176 bytes (`0x46a6a0`) e ocupará `0x9f600000..0x9fa6a6a0`
 - [`registros/`](registros/): dry-run sanitizado, instalação, preparação do `kloader` e evidências físicas posteriores.
 
 Os firmwares e fontes derivados dos IPSWs permanecem em `.trabalho/`, fora do Git. Os logs públicos omitem ECID, NONC, SRNM e identificadores individuais.
+
+## Retomada
+
+Com a unidade em SecureROM DFU (`05ac:1227`, CPID `8947`, SRTG `iBoot-1458.2`, sem PWND):
+
+```bash
+python3 -B fase4/scripts/usb-estado.py
+
+env -u GIT_CONFIG_COUNT -u GIT_CONFIG_KEY_0 -u GIT_CONFIG_VALUE_0 \
+  python3 -B fase4/scripts/executar-registrado.py tether-boot-diagnostico 900 \
+  .trabalho/fase4/fontes/Blackb0x-full/build/blackb0x --tether-boot
+```
+
+Depois do boot normal:
+
+```bash
+fase5/saida/afc2-estado
+fase5/saida/afc2-arquivo list /
+```
+
+Somente com shell root funcional, copiar o `kloader` e o bundle, definir `nvram auto-boot=true` e executar o wake. Se a memória falhar, preparar `pin`/`stage1`. Não repetir a instalação persistente automaticamente.
