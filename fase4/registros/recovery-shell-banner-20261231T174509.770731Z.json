@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T174509.770731Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "recovery-shell-banner",
+  "comando": [
+    ".trabalho/fase4/prefix/bin/irecovery",
+    "-s"
+  ],
+  "timeout_s": 30,
+  "resultado": "falha",
+  "erro": "TimeoutExpired: comando excedeu 30 segundos",
+  "fim_utc": "2026-12-31T17:45:39.778232Z",
+  "sha256_log_sanitizado": "3e8d24d736073283dab7a98214bcaf7e83da8dcbd563785f69ed1430b84ffef2"
+}

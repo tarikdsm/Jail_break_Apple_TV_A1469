@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T174256.519918Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-reset-platform-handoff",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-direct",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:42:57.290144Z",
+  "sha256_log_sanitizado": "2105d1e451815480d95267dbb0e35485b7df4751f9f568fc779e2659751a66e6"
+}

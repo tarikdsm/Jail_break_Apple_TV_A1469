@@ -1,0 +1,16 @@
+
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase3/sonda-macos/plataforma-trampoline.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <plataforma_trampoline>:
+   0:	b510      	push	{r4, lr}
+   2:	4c01      	ldr	r4, [pc, #4]	@ (8 <target>)
+   4:	47a0      	blx	r4
+   6:	bd10      	pop	{r4, pc}
+
+00000008 <target>:
+   8:	00006c75 	.word	0x00006c75
+   c:	0000      	.short	0x0000
+   e:	bf00      	nop

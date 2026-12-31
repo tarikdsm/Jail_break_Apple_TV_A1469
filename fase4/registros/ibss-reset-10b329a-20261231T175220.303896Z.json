@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T175220.303896Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-reset-10b329a",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-direct",
+    ".trabalho/fase4/firmware-10B329a/iBSS.patched"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:52:21.042112Z",
+  "sha256_log_sanitizado": "a875f529cacc42190c120ce86924b0aaa5883f143156e875bc87a4c2c4820c28"
+}

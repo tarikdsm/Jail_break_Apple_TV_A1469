@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T174833.586646Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-platform-call-args",
+  "comando": [
+    "fase4/saida/blackb0x-pwn",
+    "checkm8"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:48:36.606633Z",
+  "sha256_log_sanitizado": "010d205222f809606ac6597b78aec858106e6ffa5d515288b89bbfe055a02eba"
+}

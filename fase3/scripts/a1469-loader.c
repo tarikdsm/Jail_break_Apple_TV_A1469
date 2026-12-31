@@ -194,7 +194,7 @@ static int verify_client(irecv_client_t client, const rom_config_t **out) {
 }
 
 static int probe(irecv_client_t client, const rom_config_t *config, const char *path,
-                 uint32_t address, bool execute_code) {
+                 uint32_t address, bool execute_code, uint32_t expected) {
     size_t length;
     uint8_t *code = read_file(path, &length);
     if (!code || length != 14) {
@@ -233,8 +233,8 @@ static int probe(irecv_client_t client, const rom_config_t *config, const char *
         fprintf(stderr, "Falha exec da sonda\n");
         return -1;
     }
-    printf("EXEC retorno=0x%08x esperado=0xb372c67b\n", result);
-    if (result != 0xB372C67BU) {
+    printf("EXEC retorno=0x%08x esperado=0x%08x\n", result, expected);
+    if (result != expected) {
         fprintf(stderr, "Retorno divergente\n");
         return -1;
     }
@@ -435,9 +435,10 @@ int main(int argc, char **argv) {
     setvbuf(stdout, NULL, _IONBF, 0);
     printf("Executor: Kimi K3.1 Pro; a1469-loader macOS, sem escrita NAND.\n");
     if (argc != 3 || (strcmp(argv[1], "probe") != 0 && strcmp(argv[1], "dram-probe") != 0 &&
-                      strcmp(argv[1], "ibss-verified") != 0 && strcmp(argv[1], "ibss-memcheck") != 0 &&
-                      strcmp(argv[1], "ibss-direct") != 0 && strcmp(argv[1], "boot") != 0)) {
-        fprintf(stderr, "Uso: a1469-loader probe sonda.bin | dram-probe sonda.bin | ibss-verified iBSS.raw | ibss-memcheck iBSS.raw | ibss-direct iBSS.raw | boot bundle.bin\n");
+                      strcmp(argv[1], "platform-probe") != 0 && strcmp(argv[1], "ibss-verified") != 0 &&
+                      strcmp(argv[1], "ibss-memcheck") != 0 && strcmp(argv[1], "ibss-direct") != 0 &&
+                      strcmp(argv[1], "boot") != 0)) {
+        fprintf(stderr, "Uso: a1469-loader probe sonda.bin | dram-probe sonda.bin | platform-probe sonda.bin | ibss-verified iBSS.raw | ibss-memcheck iBSS.raw | ibss-direct iBSS.raw | boot bundle.bin\n");
         return 2;
     }
     irecv_client_t client = NULL;
@@ -449,9 +450,11 @@ int main(int argc, char **argv) {
     int rc = verify_client(client, &config);
     if (rc == 0) {
         if (strcmp(argv[1], "probe") == 0)
-            rc = probe(client, config, argv[2], PROBE_ADDRESS, true);
+            rc = probe(client, config, argv[2], PROBE_ADDRESS, true, 0xB372C67BU);
         else if (strcmp(argv[1], "dram-probe") == 0)
-            rc = probe(client, config, argv[2], LOAD_ADDRESS, false);
+            rc = probe(client, config, argv[2], LOAD_ADDRESS, false, 0);
+        else if (strcmp(argv[1], "platform-probe") == 0)
+            rc = probe(client, config, argv[2], PROBE_ADDRESS, true, config->loadaddr);
         else if (strcmp(argv[1], "ibss-verified") == 0)
             rc = ibss_verified(client, config, argv[2], false, false);
         else if (strcmp(argv[1], "ibss-memcheck") == 0)

@@ -1,6 +1,6 @@
 # Continuação no MacBook · IOKit
 
-> **Documento histórico da preparação da fase 3. Para retomar o trabalho, use [o guia da fase 4](../../fase4/README.md).** A fase 4 obteve PWND e aprovou a sonda em SRAM, mas demonstrou que a DRAM externa está desligada na SecureROM. **Não execute o `boot` direto para `0x8fe00000` descrito abaixo.** O `memmove` da iBSS já foi comprovado; a investigação atual é o handoff e a quiescência USB. iBSS/iBEC precisam inicializar a DRAM antes do bundle.
+> **Documento histórico da preparação da fase 3. Para retomar o trabalho, use [o guia da fase 4](../../fase4/README.md).** A fase 4 obteve PWND e aprovou a sonda em SRAM, mas demonstrou que a DRAM externa está desligada na SecureROM. **Não execute o `boot` direto para `0x8fe00000` descrito abaixo.** O `memmove` das iBSS foi comprovado; os handoffs não confirmaram iBSS/iBEC. A alternativa persistente com `etasonATV` exige autorização específica antes de qualquer escrita na NAND.
 
 **Responsável por esta parte: Kimi K3.1 Pro, com intervenções físicas do proprietário.** Este guia continuou a fase 3 após as tentativas Linux sem `PWND`. A compilação IOKit ainda não havia sido executada no Mac quando o texto foi preparado; ela já ocorreu na fase 4.
 

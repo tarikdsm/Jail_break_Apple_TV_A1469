@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T174142.903417Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "platform-probe",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "platform-probe",
+    "fase3/saida/plataforma-trampoline.bin"
+  ],
+  "timeout_s": 60,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2026-12-31T17:41:43.144071Z",
+  "sha256_log_sanitizado": "09500a1f97f424e30c4371c385c712935015113c3327159b8e25e3d56d25bf91"
+}

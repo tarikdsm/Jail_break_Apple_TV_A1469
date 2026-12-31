@@ -34,6 +34,10 @@ require(sha(ROOT/"fase3/saida/sonda-thumb.bin") ==
         "0c25e26f0f893cad8feb736e7960150addc732e7b71dd916a2ff8eaca680adf4", "hash da sonda")
 require(sha(ROOT/"fase2/saida/j33i/boot-bundle-s5l8947x-j33iap.bin") ==
         "027ef53e6c4f18bfd6b955b0b1579e5718eec70be5936fe949c962017f3d922a", "hash do bundle r2")
+platform_probe = ROOT/"fase3/saida/plataforma-trampoline.bin"
+require(platform_probe.stat().st_size == 14 and sha(platform_probe) ==
+        "9cbf33a29eed2c4affdf64cb5cf50127201ed7b467bf8b763585d350e6600d4c",
+        "sonda do endereco de plataforma tem 14 bytes e hash fixado")
 
 pwn_path = ROOT/"fase4/registros/pwn-blackb0x-20261231T154705.322707Z.json"
 pwn = report(pwn_path)
@@ -95,9 +99,21 @@ recovery_log = recovery_path.with_suffix(".log").read_text()
 require("MODE: Recovery" in recovery_log and "SRTG: N/A" in recovery_log and
         "SRNM:[REDACTADO]" in recovery_log and "sanitizacao_adicional" in recovery,
         "Recovery sem SRTG preservado com SRNM redigido")
+platform_probe_path = ROOT/"fase4/registros/platform-probe-20261231T174142.903417Z.json"
+report(platform_probe_path)
+require("EXEC retorno=0x3402eb20 esperado=0x34000000" in
+        platform_probe_path.with_suffix(".log").read_text(),
+        "endereco real do trampoline de plataforma preservado")
+reset_old_path = ROOT/"fase4/registros/ibss-reset-10b329a-20261231T175220.303896Z.json"
+report(reset_old_path)
+require("comparação Thumb dos 69632 bytes" in reset_old_path.with_suffix(".log").read_text() and
+        "IBSS_SALTO_SOLICITADO" in reset_old_path.with_suffix(".log").read_text(),
+        "memmove da iBSS 10B329a preservado sem declarar execucao")
 
 source = (ROOT/"fase3/scripts/a1469-loader.c").read_text()
 require("code, (uint32_t)length" in source, "sonda usa comprimento do arquivo")
+require("platform-probe" in source and "true, config->loadaddr" in source,
+        "sonda mede o retorno de platform_get_boot_trampoline")
 require("#define TRAMPOLINE_ADDRESS 0x34012000U" in source and
         "#define DIRECT_TRAMPOLINE_ADDRESS 0x34012200U" in source and
         "#define IBSS_SCRATCH_ADDRESS 0x34016000U" in source, "mapa compacto DFU")
@@ -133,19 +149,19 @@ direct_text = (ROOT/"fase3/config/ibss-direct-payload-8947.h").read_text()
 direct = bytes(int(value, 0) for value in re.findall(r"0x[0-9a-fA-F]+", direct_text))
 require(len(direct) == 140, "trampoline direto tem 140 bytes")
 require(hashlib.sha256(direct).hexdigest() ==
-        "1c0c6ddd4f75692760dca3655274933ba8a1bdad573197beb61f8d93b1c09b25",
+        "0bc1b581bccec27fabf828d123381690ec1cc6d381de7bade778f4961bb7f665",
         "hash do trampoline direto")
 direct_source = (ROOT/"fase3/config/ibss-direct-thumb.S").read_text()
 require(direct_source.index("blx r4") < direct_source.index("usb_quiesce_no_free") <
         direct_source.index("arch_cpu_quiesce") < direct_source.index("dsb sy") <
         direct_source.index("isb sy") < direct_source.index("cpsid if") <
-        direct_source.index("blx r5"),
-        "memmove, USB/CPU quiesce, DSB, ISB, CPSID if e BLX R5 no salto")
+        direct_source.index("bx r0"),
+        "memmove, USB/CPU quiesce, DSB, ISB, CPSID if e BX R0 no salto")
 require(direct_source.count("MARK ") == 4 and "DIRECT_PROGRESS" in source,
         "tres marcos instrumentam entrada, copia e salto")
-require("platform_get_boot_trampoline" in direct_source and
-        "platform_bootprep" in direct_source and "blx r5" in direct_source,
-        "destino e preparacao seguem a sequencia de plataforma do bootkit")
+require("platform_get_boot_trampoline" not in direct_source and
+        "platform_bootprep" not in direct_source and "bx r0" in direct_source,
+        "ensaio 10B329a entra diretamente no reset vector")
 
 payload_text = (ROOT/"fase3/config/bootkit-payload-8947.h").read_text()
 payload = bytes(int(value, 0) for value in re.findall(r"0x[0-9a-fA-F]+", payload_text))

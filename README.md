@@ -1,11 +1,11 @@
 # Apple TV A1469 · Linux ARMv7
 
-**31/12/2026 · PWND e cópia íntegra da iBSS em SRAM foram comprovados no Mac; o Linux ainda não iniciou na Apple TV.** O `blackb0x-pwn` com IOKit obteve `PWND:[checkm8]`, e uma sonda Thumb comprovou o `memmove` dos 73.728 bytes. Um endereço novo para o trampoline eliminou resposta obsoleta de cache e produziu reenumeração em Recovery, mas `SRTG: N/A` não confirma iBSS/iBEC. O próximo ensaio usa as chamadas de plataforma e `BLX R5`. O sistema Apple permanece instalado e não houve escrita intencional na NAND.
+**31/12/2026 · PWND e cópias íntegras de duas iBSS em SRAM foram comprovados no Mac; o Linux ainda não iniciou na Apple TV.** O reset direto produziu Recovery sem SRTG, e o trampoline de plataforma terminou em soft-DFU. O autor do port Linux documentou uma rota distinta com `etasonATV`, `kloader` e retorno da suspensão, que exige instalação persistente na NAND. Essa instalação não foi executada. O sistema Apple permanece instalado.
 
 | Para consultar | Conteúdo |
 |---|---|
 | [Diário desde o primeiro pedido](docs/DIARIO.md) | Cronologia em UTC, intervenções físicas, comandos, falhas, correções e registros de cada tentativa recuperável. |
-| [Fase 4 no Mac e guia de retomada](fase4/README.md) | PWND, `memmove` da iBSS comprovado, diagnóstico de cache, Recovery sem SRTG e handoff de plataforma. |
+| [Fase 4 no Mac e guia de retomada](fase4/README.md) | PWND, `memmove` de duas iBSS, handoffs sem confirmação e alternativa persistente com `etasonATV`. |
 | [Diário da quarta rodada](docs/DIARIO-4.md) | Histórico completo do trabalho no macOS, incluindo falhas de método e de scripts. |
 | [Pesquisa e estratégia](docs/PESQUISA.md) | Quem iniciou Linux nessa revisão, o que depende do sistema Apple, as limitações e os critérios de sucesso. |
 | [Guia de reprodução](docs/REPRODUCAO.md) | Como verificar os arquivos, reproduzir os testes e reconstruir o kernel sem modificar a unidade. |

@@ -20,12 +20,6 @@ ibss_direct:
     ldr r2, imagesize
     blx r4
     MARK 2
-    ldr r4, platform_get_boot_trampoline
-    blx r4
-    mov r5, r0
-    movs r0, #0
-    ldr r4, platform_bootprep
-    blx r4
     ldr r4, usb_quiesce_no_free
     blx r4
     ldr r4, arch_cpu_quiesce
@@ -33,9 +27,9 @@ ibss_direct:
     dsb sy
     isb sy
     cpsid if
-    mov r0, r5
+    ldr r0, loadaddr
     MARK 5
-    blx r5
+    bx r0
 
 .org 92
 loadaddr:
@@ -46,10 +40,8 @@ imagesize:
     .word 0xdead0003
 memmove:
     .word 0xdead0004
-platform_get_boot_trampoline:
-    .word 0xdead0005
-platform_bootprep:
-    .word 0xdead0006
+
+.org 116
 usb_quiesce_no_free:
     .word 0xdead0007
 

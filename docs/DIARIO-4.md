@@ -6,7 +6,7 @@
 
 ## Situação da unidade
 
-Na leitura inicial desta rodada, o Mac reconheceu pelo hub USB 2.0 um dispositivo Apple em modo de recuperação. Uma leitura posterior, descrita na [seção 7](#dfu-iokit), identificou o aparelho em SecureROM DFU. O `blackb0x-pwn` obteve PWND repetidamente e a sonda Thumb comprovou execução própria em SRAM. A iBSS e o trampoline foram relidos integralmente, e a sonda com `R4/R5` preservados comprovou o `memmove` dos 73.728 bytes. Um endereço novo para o trampoline eliminou a resposta obsoleta de cache e produziu Recovery sem SRTG. **A partida física do Linux segue pendente; o próximo ensaio incorpora as chamadas de plataforma e `BLX R5`.** A última identificação normal da unidade continua sendo a referência `8.4.4 / 12H1006` de 30/12.
+Na leitura inicial desta rodada, o Mac reconheceu pelo hub USB 2.0 um dispositivo Apple em modo de recuperação. Uma leitura posterior, descrita na [seção 7](#dfu-iokit), identificou o aparelho em SecureROM DFU. O `blackb0x-pwn` obteve PWND repetidamente e a sonda Thumb comprovou execução própria em SRAM. A iBSS e o trampoline foram relidos integralmente, e a sonda com `R4/R5` preservados comprovou o `memmove` dos 73.728 bytes. Os handoffs com duas iBSS produziram Recovery sem SRTG ou soft-DFU. **A partida física do Linux segue pendente; a alternativa documentada com `etasonATV` exige autorização para instalação persistente.** A última identificação normal da unidade continua sendo a referência `8.4.4 / 12H1006` de 30/12.
 
 ## Índice cronológico
 
@@ -43,6 +43,7 @@ Na leitura inicial desta rodada, o Mac reconheceu pelo hub USB 2.0 um dispositiv
 | 16:55:07–16:58:30 | [Retorno USB do memcheck e correção da preservação R4/R5](#memcheck-abi). |
 | 17:04:09–17:12:39 | [Memmove comprovado, três handoffs sem nova identidade e checkpoint Git](#memmove-handoffs). |
 | 17:18:40–17:26:47 | [Cache de instruções, Recovery sem SRTG e handoff de plataforma preparado](#cache-recovery). |
+| 17:36:03–17:54:55 | [Comparação de handoffs, duas iBSS e alternativa documentada com etasonATV](#handoffs-etason). |
 
 <a id="inicio"></a>
 
@@ -692,3 +693,32 @@ O formato `SRNM` sem colchetes não era coberto pelo redator e apareceu na prime
 A revisão de `payload.S` identificou duas omissões restantes no caminho direto: `platform_get_boot_trampoline` e `platform_bootprep(0)`. O payload agora preserva o destino em `R5`, executa essas chamadas, mantém `usb_quiesce_no_free` e `arch_cpu_quiesce`, e termina em `BLX R5`. Os marcos de entrada, cópia e salto foram mantidos. O assembly e o header de 140 bytes conferem, com SHA-256 `1c0c6ddd4f75692760dca3655274933ba8a1bdad573197beb61f8d93b1c09b25`; o build [`build-loader-platform-handoff-20261231T172647.330781Z`](../fase4/registros/build-loader-platform-handoff-20261231T172647.330781Z.json) terminou com código zero.
 
 A unidade estava em Recovery sem PWND em 17:26:47. O próximo ensaio exige novo ciclo e DFU. **Não houve envio de iBEC ou bundle, Linux físico, restore, demote ou escrita intencional na NAND.**
+
+<a id="handoffs-etason"></a>
+
+## 32. 17:36:03–17:54:55 · Comparação de handoffs e alternativa etasonATV
+
+**Executor e responsável: Kimi K3.1 Pro.** Esta sequência comparou o reset direto e o trampoline de plataforma com duas iBSS distintas. O memcheck foi aprovado em todas as chamadas válidas, inclusive na iBSS `10B329a`, agora com 69.632 bytes.
+
+| Ensaio | Destino e argumentos | Resultado USB |
+|---|---|---|
+| [`ibss-platform-handoff`](../fase4/registros/ibss-platform-handoff-20261231T173606.814826Z.log) | `R5 = platform_get_boot_trampoline`; `R0 = R5`, incorreto | Sem enumeração após 60 segundos |
+| [`platform-probe`](../fase4/registros/platform-probe-20261231T174142.903417Z.log) | Medição direta do retorno de `platform_get_boot_trampoline` | **`R0 = 0x3402eb20`**; o handoff foi bloqueado porque se esperava `0x34000000` |
+| [`ibss-reset-platform-handoff`](../fase4/registros/ibss-reset-platform-handoff-20261231T174256.519918Z.log) | Reset `0x34000000` com chamadas de plataforma | Recovery `05ac:1281`, `SRTG: N/A` |
+| [`ibss-platform-call-args`](../fase4/registros/ibss-platform-call-args-20261231T174836.669919Z.log) | `BLX R5`; `R0 = 0x34000000`, `R1/R2/R3 = 0` | Soft-DFU `05ac:1227`, sem SRTG/PWND |
+| [`ibss-reset-10b329a`](../fase4/registros/ibss-reset-10b329a-20261231T175220.303896Z.log) | Reset `0x34000000`, iBSS `10B329a` | Recovery `05ac:1281`, `SRTG: N/A` |
+
+O `platform-probe` mostrou que `0x3402eb20` é o endereço do trampoline de plataforma, que deve ser chamado com `R0 = LOADADDR` e os demais argumentos zerados. A chamada com `R0 = R5` foi um erro de método. Corrigir os argumentos reproduziu o soft-DFU original; o reset direto continuou produzindo Recovery nas duas iBSS. Duas aberturas do shell Recovery expiraram sem banner ou resposta: [primeira](../fase4/registros/recovery-shell-banner-20261231T174509.770731Z.log), [segunda](../fase4/registros/recovery-shell-exit-20261231T174546.327381Z.log). Assim, **nenhuma forma obteve confirmação de execução da iBSS, e nenhuma iBEC foi enviada**.
+
+### Rota documentada diferente da cadeia iBSS/iBEC
+
+A [releitura integral do relato do codetiger](https://github.com/codetiger/blog/blob/abd7fe5cd9a27fcbdaa8dc1f074dd7cddd53c415/src/content/posts/booting-mainline-linux-on-a-13-year-old-apple-tv-3.mdx) esclareceu o método que realmente produziu Linux em sua bancada:
+
+1. tvOS permanece na NAND e recebe o jailbreak untethered `etasonATV`;
+2. `tfp0`, `kloader`, `pin` com `mlock` e registros de 4 KiB colocam a imagem Linux na DRAM;
+3. `stage1` assume pelo caminho de retorno da suspensão, reúne os registros e inicia o kernel;
+4. o relato mede 3 min 38 s da partida a frio ao SSH.
+
+Essa rota **não depende da entrega SecureROM → iBSS → iBEC** que está bloqueada nesta unidade. Por outro lado, exige instalação persistente do jailbreak e componentes no sistema Apple. A fase 3 havia escolhido explicitamente não usar a instalação untethered neste primeiro caminho. Portanto, o executor não iniciou essa instalação nem escreveu na NAND; ela exige autorização específica do proprietário.
+
+Não houve Linux físico, iBEC, restore, demote ou escrita intencional na NAND. O próximo passo depende da decisão do proprietário entre continuar a pesquisa volátil ou autorizar a rota persistente documentada.

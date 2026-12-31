@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T174546.327381Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "recovery-shell-exit",
+  "comando": [
+    ".trabalho/fase4/prefix/bin/irecovery",
+    "-s"
+  ],
+  "timeout_s": 15,
+  "resultado": "falha",
+  "erro": "TimeoutExpired: comando excedeu 15 segundos",
+  "fim_utc": "2026-12-31T17:46:01.334821Z",
+  "sha256_log_sanitizado": "ce59a8d98b23bcb8fd7fd3b6dbf8d124b4f029d7fa80d17828db093f6aa29977"
+}
