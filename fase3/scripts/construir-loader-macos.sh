@@ -7,7 +7,7 @@ command -v clang >/dev/null
 src="$base/.trabalho/fase3/fontes/checkm8_bootkit"
 out="$base/fase3/saida/macos"
 mkdir -p "$out"
-clang -O2 -I"$src/lilirecovery" -I"$src/src/libbootkit" \
+clang -O2 -I"$src/lilirecovery" -I"$src/src/libbootkit" -I"$base/fase3/config" \
     "$base/fase3/scripts/a1469-loader.c" \
     "$src/src/libbootkit/protocol.c" \
     "$src/src/libbootkit/dfu.c" \

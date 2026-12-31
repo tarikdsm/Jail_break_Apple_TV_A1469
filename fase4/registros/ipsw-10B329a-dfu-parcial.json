@@ -1,0 +1,22 @@
+{
+  "fonte_url": "https://secure-appldnld.apple.com/AppleTV/091-2665.20130319.M1nul/AppleTV3,2_5.2.1_10B329a_Restore.ipsw",
+  "ipsw_bytes": 656210571,
+  "ipsw_sha256_catalogo": "c8292c9184e5d3e6a05da5d6a8cc605fda1de879d2b4d1d305df38df9c400ed2",
+  "metodo": "HTTP Range explícito; somente iBSS/iBEC; sem restore",
+  "arquivos": [
+    {
+      "entrada": "Firmware/dfu/iBSS.j33iap.RELEASE.dfu",
+      "arquivo": "iBSS.j33iap.RELEASE.dfu",
+      "bytes": 72196,
+      "sha256": "337236394002391cff1e1e9f976615900b97e8ef395fb5a21bb9df3b11bebb5d",
+      "crc32": "f45a68c8"
+    },
+    {
+      "entrada": "Firmware/dfu/iBEC.j33iap.RELEASE.dfu",
+      "arquivo": "iBEC.j33iap.RELEASE.dfu",
+      "bytes": 268804,
+      "sha256": "2224fa867139caa09a89746d790d73ee77d47b8eda258700c26aa1f636d38e10",
+      "crc32": "90801041"
+    }
+  ]
+}

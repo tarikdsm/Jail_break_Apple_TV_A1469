@@ -1,0 +1,9 @@
+Executor: Kimi K3.1 Pro
+Ação: boot; nenhuma escrita NAND solicitada.
+Executor: Kimi K3.1 Pro; a1469-loader macOS, sem escrita NAND.
+Bundle: 4630176 bytes; SHA-256 027ef53e6c4f18bfd6b955b0b1579e5718eec70be5936fe949c962017f3d922a
+DFU_DNLOAD ret = -11 (Timeout talking to device)
+failed to prepare command sending
+MEMC escrita: send_command retornou -1
+Falha de escrita em 0x0
+RuntimeError: a1469-loader retornou 1

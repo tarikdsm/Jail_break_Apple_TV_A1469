@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T164055.596503Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-ibss-direct-memcheck",
+  "comando": [
+    "fase4/saida/blackb0x-pwn",
+    "checkm8"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T16:40:58.632809Z",
+  "sha256_log_sanitizado": "efc0b2caef3618ebacb9fac17969e227dad17f9a6e1185e92c5854d61effb8cb"
+}

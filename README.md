@@ -1,10 +1,12 @@
 # Apple TV A1469 · Linux ARMv7
 
-**30/12/2026 · O acesso USB funciona. A Apple TV continua executando o sistema Apple.** O kernel Linux 7.3.11 foi compilado, copiado como arquivo e conferido depois de desligar e ligar a unidade. A mesma imagem de kernel iniciou em uma máquina virtual ARM. Ainda falta a inicialização do Linux na própria Apple TV.
+**31/12/2026 · PWND, execução própria e cópia íntegra da iBSS em SRAM foram comprovados no Mac; o Linux ainda não iniciou na Apple TV.** O `blackb0x-pwn` com IOKit obteve `PWND:[checkm8]`. Uma sonda Thumb preservando o handler USB comprovou o `memmove` dos 73.728 bytes da iBSS. Os handoffs diretos continuam sem a identidade `iBoot-2261`; a próxima investigação é a quiescência USB. O sistema Apple permanece instalado e não houve escrita intencional na NAND.
 
 | Para consultar | Conteúdo |
 |---|---|
 | [Diário desde o primeiro pedido](docs/DIARIO.md) | Cronologia em UTC, intervenções físicas, comandos, falhas, correções e registros de cada tentativa recuperável. |
+| [Fase 4 no Mac e guia de retomada](fase4/README.md) | PWND, sonda em SRAM, `memmove` da iBSS comprovado, handoff e quiescência USB, artefatos locais e verificações. |
+| [Diário da quarta rodada](docs/DIARIO-4.md) | Histórico completo do trabalho no macOS, incluindo falhas de método e de scripts. |
 | [Pesquisa e estratégia](docs/PESQUISA.md) | Quem iniciou Linux nessa revisão, o que depende do sistema Apple, as limitações e os critérios de sucesso. |
 | [Guia de reprodução](docs/REPRODUCAO.md) | Como verificar os arquivos, reproduzir os testes e reconstruir o kernel sem modificar a unidade. |
 | [Arquivos compilados](saida/) e [manifesto](saida/SHA256SUMS) | Kernel, árvores da placa física e da virtual, configuração e pacote ARM. |
@@ -20,7 +22,7 @@ Foi criada uma pasta nova, `/Linux-A1469`, no serviço de arquivos Apple File Co
 
 ## O que impede a substituição
 
-O [mantenedor do Velliangiri](https://github.com/codetiger/velliangiri/issues/1#issuecomment-7075212975) não publicou o componente necessário para entregar o controle do aparelho ao pacote. O [Cascadia para J33i](https://github.com/evnchn-agentic/Project-Cascadia/tree/d48217cf9e77fd46feee04465b2a45e7964a61a6) relata uma partida sem computador em equipamento previamente preparado, com uma etapa de inicialização da Apple. Não foi encontrada uma instalação autônoma autorizada pelo USB normal para esta revisão. Nenhuma imagem de restauração foi enviada.
+A exploração volátil da SecureROM foi superada na quarta fase, mas a entrega à iBSS continua bloqueando a cadeia. A DRAM externa está desligada na SecureROM, portanto o bundle não pode ser escrito diretamente nesse estágio. É necessário confirmar primeiro a iBSS, depois a iBEC e somente então carregar o Linux em RAM. O `memmove` da iBSS foi comprovado; o handoff direto ainda não produziu nova identidade USB e a quiescência USB está sob investigação. Nenhuma imagem de restauração foi enviada.
 
 A instrução do dono é manter o sistema Apple até o substituto funcionar na unidade. Para demonstrar sucesso, será preciso obter uma sessão Linux na placa física, iniciar novamente só pela tomada e confirmar que o novo sistema independe das partes a remover. O perfil atual é de diagnóstico em RAM, com os controladores de armazenamento interno desativados.
 

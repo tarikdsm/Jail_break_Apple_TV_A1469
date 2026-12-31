@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T170517.102968Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "probe-pos-direct",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "probe",
+    "fase3/saida/sonda-thumb.bin"
+  ],
+  "timeout_s": 60,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:05:17.124774Z",
+  "sha256_log_sanitizado": "077e71443e9fce97d346a07481daffe909cf635b573cbe42c8f40416cfe4be23"
+}

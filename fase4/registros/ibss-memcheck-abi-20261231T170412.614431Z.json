@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T170412.614431Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-memcheck-abi",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-memcheck",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:04:13.346527Z",
+  "sha256_log_sanitizado": "ac85df0996b06537f7be48ab5efa5da4e50a564a6845c12ae7a09069c48d5ef2"
+}

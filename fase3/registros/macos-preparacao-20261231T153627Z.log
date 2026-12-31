@@ -1,0 +1,58 @@
+Executor: Kimi K3.1 Pro; preparação macOS sem acesso USB.
+xxd -iC payload_A9.bin payload_A9.h
+xxd -iC payload_notA9.bin payload_notA9.h
+xxd -iC payload_notA9_armv7.bin payload_notA9_armv7.h
+xxd -iC payload_handle_checkm8_request.bin payload_handle_checkm8_request.h
+xxd -iC payload_handle_checkm8_request_armv7.bin payload_handle_checkm8_request_armv7.h
+xcrun -sdk macosx clang -mmacosx-version-min=10.9 -Weverything gaster.c lzfse.c -o gaster -framework CoreFoundation -framework IOKit -Os
+gaster.c:395:18: warning: implicit conversion when initializing 'transfer_ret_t *' with an expression of type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+  395 |         transfer_ret_t *transfer_ret = refcon;
+      |                         ^              ~~~~~~
+gaster.c:504:444: warning: implicit conversion when assigning to 'char *' from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+  504 |         if(send_usb_control_request(handle, 0x80, 6, 1U << 8U, 0, &device_descriptor, sizeof(device_descriptor), &transfer_ret) && transfer_ret.ret == USB_TRANSFER_OK && transfer_ret.sz == sizeof(device_descriptor) && send_usb_control_request(handle, 0x80, 6, (3U << 8U) | device_descriptor.i_serial_number, 0x409, buf, sizeof(buf), &transfer_ret) && transfer_ret.ret == USB_TRANSFER_OK && transfer_ret.sz == buf[0] && (sz = buf[0] / 2) != 0 && (str = malloc(sz)) != NULL) {
+      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ^ ~~~~~~~~~~
+gaster.c:996:78: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+  996 |                 if(fseek(fp, 0, SEEK_END) == 0 && (*len = (size_t)ftell(fp)) != 0 && (*buf = malloc(*len)) != NULL) {
+      |                                                                                            ^ ~~~~~~~~~~~~
+gaster.c:1071:11: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1071 |                                         data = calloc(1, payload_sz + sizeof(A9) + payload_handle_checkm8_request_sz + sizeof(handle_checkm8_request));
+      |                                              ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1073:11: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1073 |                                         data = calloc(1, DFU_MAX_TRANSFER_SZ + payload_sz + sizeof(notA9) + payload_handle_checkm8_request_sz + sizeof(handle_checkm8_request));
+      |                                              ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1075:11: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1075 |                                         data = calloc(1, payload_sz + sizeof(notA9) + payload_handle_checkm8_request_sz + sizeof(handle_checkm8_request));
+      |                                              ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1085:9: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1085 |                         data = calloc(1, payload_sz + sizeof(notA9_armv7) + payload_handle_checkm8_request_sz + sizeof(handle_checkm8_request_armv7));
+      |                              ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1443:52: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1443 |         if(img4.im4p.data.len > sizeof(comp_hdr) && (data = malloc(img4.im4p.data.len)) != NULL) {
+      |                                                           ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1448:136: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1448 |                                 if((der = der_decode_uint64(der, der_end, &r)) != NULL && r == 1 && der_decode_uint64(der, der_end, &r) != NULL && r != 0 && (*dec = malloc((size_t)r)) != NULL) {
+      |                                                                                                                                                                    ^ ~~~~~~~~~~~~~~~~~
+gaster.c:1458:297: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1458 |                                 if(comp_hdr.magic == __builtin_bswap32(COMP_HDR_MAGIC) && comp_hdr.type == __builtin_bswap32(COMP_HDR_TYPE_LZSS) && (comp_hdr.comp_sz = __builtin_bswap32(comp_hdr.comp_sz)) <= img4.im4p.data.len - sizeof(comp_hdr) && (comp_hdr.uncomp_sz = __builtin_bswap32(comp_hdr.uncomp_sz)) != 0 && (*dec = malloc(comp_hdr.uncomp_sz)) != NULL) {
+      |                                                                                                                                                                                                                                                                                                                                     ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1465:21: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1465 |                                 } else if((*dec = malloc(img4.im4p.data.len)) != NULL) {
+      |                                                 ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+gaster.c:1483:28: warning: implicit conversion when passing 'void *' to parameter of type 'uint8_t *' (aka 'unsigned char *') is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1483 |                 if(dfu_send_data(handle, request_data, request_len) && (*response = malloc(response_len)) != NULL) {
+      |                                          ^~~~~~~~~~~~
+gaster.c:977:52: note: passing argument to parameter 'data' here
+  977 | dfu_send_data(const usb_handle_t *handle, uint8_t *data, size_t len) {
+      |                                                    ^
+gaster.c:1483:69: warning: implicit conversion when assigning to 'uint8_t *' (aka 'unsigned char *') from type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+ 1483 |                 if(dfu_send_data(handle, request_data, request_len) && (*response = malloc(response_len)) != NULL) {
+      |                                                                                   ^ ~~~~~~~~~~~~~~~~~~~~
+13 warnings generated.
+lzfse.c:535:23: warning: implicit conversion when initializing 'lzfse_decoder_state *' with an expression of type 'void *' is not permitted in C++ [-Wimplicit-void-ptr-cast]
+  535 |         lzfse_decoder_state *s = scratch_buffer;
+      |                              ^   ~~~~~~~~~~~~~~
+1 warning generated.
+rm -f payload_A9.h payload_notA9.h payload_notA9_armv7.h payload_handle_checkm8_request.h payload_handle_checkm8_request_armv7.h
+0c25e26f0f893cad8feb736e7960150addc732e7b71dd916a2ff8eaca680adf4  /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase3/saida/sonda-thumb.bin
+027ef53e6c4f18bfd6b955b0b1579e5718eec70be5936fe949c962017f3d922a  /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase2/saida/j33i/boot-bundle-s5l8947x-j33iap.bin
+MACOS_PRONTO: gaster, loader, sonda e bundle disponíveis. Nenhum dispositivo aberto.

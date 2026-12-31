@@ -1,0 +1,20 @@
+{
+  "utc_registro": "2026-12-31T15:36:41Z",
+  "origem": "Relato do executor principal sobre consulta com ioreg -p IOUSB -l -w 0; registro documental sem nova operação no aparelho",
+  "dispositivos": [
+    {
+      "usb_id": "05ac:1227",
+      "modo": "SecureROM DFU",
+      "nome_usb": "Apple Mobile Device (DFU Mode)",
+      "hubs_usb_2_0": 2,
+      "CPID": "8947",
+      "BDID": "00",
+      "SRTG": "iBoot-1458.2"
+    }
+  ],
+  "observacoes": [
+    "Leitura posterior ao estado inicial de Recovery 05ac:1281 registrado nesta fase.",
+    "ECID e números de série individuais omitidos.",
+    "Não comprova PWND, execução de sonda ou inicialização de Linux na unidade física."
+  ]
+}

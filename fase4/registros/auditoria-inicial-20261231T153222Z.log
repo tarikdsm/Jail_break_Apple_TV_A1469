@@ -1,0 +1,68 @@
+2026-12-31T15:32:22Z
+python3 -B testes/evidencias.py
+OK Cinco arquivos do manifesto local, com SHA-256 válido
+OK A zImage ARM é a mesma dos registros da Apple TV e da VM
+OK Árvores distintas da J33iAP e da VExpress
+OK O pacote ARM contém o kernel e a árvore da Apple TV
+OK Linux descompactado e versão identificada
+OK Configuração embutida idêntica a kernel.config
+OK Configuração de diagnóstico em RAM com suporte às duas placas
+OK Executável incorporado confere com sistema/init
+OK Executável incorporado confere com sistema/iniciar-rede
+OK Executável incorporado confere com sistema/diagnostico
+OK Executável incorporado confere com sistema/console-local
+OK Uma chave pública autorizada e nenhum cabeçalho de chave privada no kernel
+OK Três leituras coincidem quanto ao hardware, à confiança, ao sistema Apple e ao DTB
+OK 15 faixas e 12 listas de interrupções comparadas com o DTB
+OK AFC 19:11:40 UTC, 5 arquivos e 9.884.830 bytes
+OK AFC 19:12:06 UTC, 5 arquivos e 9.884.830 bytes
+OK AFC 19:16:28 UTC, 5 arquivos e 9.884.830 bytes
+OK Tentativa de leitura sem sucesso preservada
+OK Sequência USB em modo normal, recuperação e retorno ao modo normal
+OK Teste de execução vinculado à zImage e à placa virtual V2P-CA9
+Os registros documentam a persistência dos dados na Apple TV e o boot no QEMU.
+Nenhum desses testes comprova que o Linux iniciou na Apple TV.
+Retorno 0
+2026-12-31T15:32:22Z
+python3 -B testes/operacoes.py
+test_ciclo_simulado_com_recuperacao_e_afc_tardio (__main__.Operacoes.test_ciclo_simulado_com_recuperacao_e_afc_tardio) ... ok
+test_consulta_nao_cria_pasta (__main__.Operacoes.test_consulta_nao_cria_pasta) ... ok
+test_nao_sobrescreve_pasta_existente (__main__.Operacoes.test_nao_sobrescreve_pasta_existente) ... ok
+test_opcao_de_reinicio_obrigatoria (__main__.Operacoes.test_opcao_de_reinicio_obrigatoria) ... ok
+test_recusa_duas_unidades (__main__.Operacoes.test_recusa_duas_unidades) ... ok
+test_recusa_espaco_insuficiente (__main__.Operacoes.test_recusa_espaco_insuficiente) ... ok
+test_recusa_outra_revisao (__main__.Operacoes.test_recusa_outra_revisao) ... ok
+test_recusa_sem_confianca (__main__.Operacoes.test_recusa_sem_confianca) ... ok
+test_reinicio_bloqueado_se_unidade_trocou (__main__.Operacoes.test_reinicio_bloqueado_se_unidade_trocou) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.030s
+
+OK
+Retorno 0
+2026-12-31T15:32:22Z
+python3 -B fase2/testes/verificar.py
+j33i · 4585832 bytes · 7.3.11-a1469-r2 · 43 entradas CPIO · 1182b489c80ccebeca81f2724ca655b35688dd7e76cbdedf623f3716e58ec9d8
+bancada · 4642544 bytes · 7.3.11-a1469-lab · 45 entradas CPIO · 87abd23ef634051e18981b168de1f0a4a90b44d428a2f9c83bd384802a9be5ca
+A1469 física · 15 blocos, 12 comparações de IRQ, 17 índices propostos e 5 arquivos AFC íntegros.
+8 casos de boot finais e SSH local conferidos. Histórico adicional com 12 aprovações e 5 falhas preservadas.
+QTest v3 · 6 configurações verificadas, com e sem Ethernet e notificação suprimida.
+Reconstruções · 15 comparações registradas e QTest independente com 1.492 verificações.
+Conferência local concluída. A execução de Linux foi em máquinas virtuais.
+Retorno 0
+2026-12-31T15:32:23Z
+python3 -B fase2/testes/controles.py
+Início 2026-12-31T15:32:23.083594+00:00
+Controle positivo aprovado
+Controle negativo detectado Hash divergente de
+Controle negativo detectado Hash divergente de
+Controle negativo detectado Hash divergente de
+Controle negativo detectado Console alterado
+Controle negativo detectado Faltam testes finais
+Controle negativo detectado Sem consulta real vinculada
+Controle negativo detectado QTest da reconstrução independente
+Controle negativo detectado Lista de arquivos da reconstrução independente
+Controle positivo aprovado
+Fim 2026-12-31T15:32:26.388735+00:00
+Retorno 0
+2026-12-31T15:32:26Z

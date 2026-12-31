@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T160053.295617Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "probe",
+  "resultado": "aprovado",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "identidade": {
+    "CPID": "8947",
+    "SRTG": "[iBoot-1458.2]",
+    "PWND": "[checkm8]"
+  },
+  "implementacao": "IOKit/a1469-loader",
+  "fim_utc": "2026-12-31T16:00:53.316177Z",
+  "sha256_log": "2ce86cb217cc0db7d7d719c88b5c84c99e73f9ad0954fa2db9bdda98d59a1322"
+}

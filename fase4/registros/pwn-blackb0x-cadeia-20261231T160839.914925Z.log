@@ -1,0 +1,52 @@
+Usage: fase4/saida/blackb0x-pwn <checkm8|shatter> [--ecid <hex-or-decimal>]
+
+  checkm8  Apple TV 3,1/3,2 (S5L8947X) SecureROM DFU exploit
+  shatter  Apple TV 2,1 SecureROM DFU exploit
+
+Runs Blackb0x's own original, hand-ported exploit implementations
+directly over libirecovery's native IOKit backend. Waits for a single
+already-connected DFU-mode device; if
+--ecid is omitted, the first one found is used.
+
+env (DEBUG_-prefixed investigation knobs -- every default is the
+behaviour confirmed working on real AppleTV3,2 hardware, so leaving
+them unset changes nothing):
+  DEBUG_CANCEL_DELAY_US
+      Microseconds to let checkm8's bug-setup DFU_DNLOAD run before
+      aborting it. Default 100, from the original implementation.
+  DEBUG_OVERWRITE_TIMEOUT_MS
+      Milliseconds to let the overwrite transfer deliver its payload.
+      Default 100, likewise from the macOS original.
+  DEBUG_KEEP_CONNECTION
+      Hold one connection from the bug setup through the overwrite
+      instead of closing, sleeping 500ms and reopening in between.
+      Unset by default (the macOS behaviour).
+  DEBUG_RECONNECT_ATTEMPTS
+      One-second reconnect retries per stage. Default 30, from the
+      macOS original; lower it to fail fast while sweeping.
+  DEBUG_IGNORE_GROOM_ERRORS
+      Report heap-groom requests that answer unexpectedly instead of
+      aborting the run. Unset by default (the macOS behaviour).
+  DEBUG_DFU_STATUS
+      Query DFU_GETSTATUS at four points and print the device's own
+      bStatus/bState. Answers what the transfer trace cannot: the bug
+      setup reports 'consumed 0' on a WORKING macOS run and a FAILING
+      Linux one alike, because IOKit cancels a pipe whose SETUP already
+      went out while libusb may dequeue the URB before it transmits at
+      all. dfuDNLOAD_IDLE/dfuDNBUSY after the bug setup means the device
+      is holding a buffer; dfuIDLE means it never saw the request.
+      NOT PASSIVE -- GETSTATUS advances the DFU state machine, so a run
+      with this set is not evidence about a run without it, and it may
+      break an exploit that would otherwise work. Set it on BOTH
+      platforms and compare; never leave it on.
+  DEBUG_TRACE_TRANSFERS
+      Print a table of every control transfer the run made, after it
+      finishes: request fields, return value, how many bytes the host
+      controller believes moved (kept even on a stall or timeout, which
+      neither USB backend's ordinary wrapper does), and elapsed
+      microseconds. Buffered -- nothing is printed while the exploit is
+      running, since a write() between the bug setup and the overwrite
+      would land inside the window being measured.
+      This exists because macOS will not give up the wire: its USB
+      capture interfaces need SIP fully disabled and are reported broken
+      on 15.6.1+ regardless. Run this on both platforms and diff.

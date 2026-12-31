@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T161004.963338Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "consulta-pos-ibss",
+  "comando": [
+    ".trabalho/fase4/prefix/bin/irecovery",
+    "-q"
+  ],
+  "timeout_s": 30,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T16:10:05.193719Z",
+  "sha256_log_sanitizado": "23b0bb07131ff0ee738d58e82614b4beeb70d5e90b37a04dd9a87c308c29c1fe",
+  "sanitizacao_adicional": "ECID e NONC redigidos após revisão do formato com espaços"
+}

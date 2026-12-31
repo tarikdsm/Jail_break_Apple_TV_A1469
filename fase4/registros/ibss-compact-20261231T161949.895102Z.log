@@ -1,0 +1,15 @@
+Executor: Kimi K3.1 Pro; a1469-loader macOS, sem escrita NAND.
+MEMC escrita: trigger_command retornou 1
+iBSS conferida: 0x0 + 0x4000
+MEMC escrita: trigger_command retornou 1
+iBSS conferida: 0x4000 + 0x4000
+MEMC escrita: trigger_command retornou 1
+iBSS conferida: 0x8000 + 0x4000
+MEMC escrita: trigger_command retornou 1
+iBSS conferida: 0xc000 + 0x4000
+MEMC escrita: trigger_command retornou 1
+iBSS conferida: 0x10000 + 0x2000
+MEMC escrita: trigger_command retornou 1
+IBSS_E_TRAMPOLINE_CONFERIDOS; solicitando execução em 0x34012001
+Retorno exec: -1; isso não comprova iBSS. Confirme o novo SRTG.
+IBSS_SALTO_SOLICITADO

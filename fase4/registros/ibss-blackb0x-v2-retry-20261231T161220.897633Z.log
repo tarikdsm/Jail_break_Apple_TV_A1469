@@ -1,0 +1,3 @@
+bootkit: ERROR: failed to send dummy data
+bootkit: ERROR: failed to send command
+blackb0x dfu_boot retornou -1; confirme a identidade USB

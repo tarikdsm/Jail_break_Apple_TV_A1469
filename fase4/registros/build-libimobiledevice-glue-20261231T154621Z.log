@@ -1,0 +1,199 @@
+glibtoolize: putting auxiliary files in '.'.
+glibtoolize: copying file './ltmain.sh'
+glibtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+glibtoolize: copying file 'm4/libtool.m4'
+glibtoolize: copying file 'm4/ltoptions.m4'
+glibtoolize: copying file 'm4/ltsugar.m4'
+glibtoolize: copying file 'm4/ltversion.m4'
+glibtoolize: copying file 'm4/lt~obsolete.m4'
+configure.ac:32: installing './compile'
+configure.ac:35: installing './config.guess'
+configure.ac:35: installing './config.sub'
+configure.ac:6: installing './install-sh'
+configure.ac:6: installing './missing'
+src/Makefile.am: installing './depcomp'
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 2
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... mkdir -p
+checking for gawk... no
+checking for mawk... no
+checking for nawk... no
+checking for awk... awk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '501' is supported by ustar format... yes
+checking whether GID '20' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... -std=gnu23
+checking whether gcc -std=gnu23 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu23... gcc3
+checking build system type... aarch64-apple-darwin27.3.0
+checking host system type... aarch64-apple-darwin27.3.0
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc -std=gnu23... /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
+checking if the linker (/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld) is GNU ld... no
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 786432
+checking how to convert aarch64-apple-darwin27.3.0 file names to aarch64-apple-darwin27.3.0 format... func_convert_file_noop
+checking how to convert aarch64-apple-darwin27.3.0 file names to toolchain format... func_convert_file_noop
+checking for /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... no
+checking for strip... strip
+checking command to parse /usr/bin/nm -B output from gcc -std=gnu23 object... ok
+checking for sysroot... no
+checking for a working dd... /bin/dd
+checking how to truncate binary pipes... /bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dsymutil... dsymutil
+checking for nmedit... nmedit
+checking for lipo... lipo
+checking for otool... otool
+checking for otool64... no
+checking for -single_module linker flag... ld: warning: -single_module is obsolete
+no
+checking for -no_fixup_chains linker flag... yes
+checking for -exported_symbols_list linker flag... yes
+checking for -force_load linker flag... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking which variant of shared library versioning to provide... (default) aix
+checking for objdir... .libs
+checking if gcc -std=gnu23 supports -fno-rtti -fno-exceptions... yes
+checking for gcc -std=gnu23 option to produce PIC... -fno-common -DPIC
+checking if gcc -std=gnu23 PIC flag -fno-common -DPIC works... yes
+checking if gcc -std=gnu23 static flag -static works... no
+checking if gcc -std=gnu23 supports -c -o file.o... yes
+checking if gcc -std=gnu23 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu23 linker (/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... darwin27.3.0 dyld
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking for pkg-config... /Users/tarikmohallem/.homebrew/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for libplist-2.0 >= 2.3.0... yes
+checking for stdint.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for an ANSI C-conforming const... yes
+checking for size_t... yes
+checking for ssize_t... yes
+checking for uint16_t... yes
+checking for uint32_t... yes
+checking for uint8_t... yes
+checking for asprintf... yes
+checking for strcasecmp... yes
+checking for strdup... yes
+checking for strerror... yes
+checking for strndup... yes
+checking for stpcpy... yes
+checking for vasprintf... yes
+checking for getifaddrs... yes
+checking for poll... yes
+checking for library containing socket... none required
+checking for endian.h... no
+checking whether byte ordering is bigendian... no
+checking for platform-specific build settings... darwin27.3.0
+checking how to run the C preprocessor... gcc -std=gnu23 -E
+checking for egrep -e... (cached) /usr/bin/grep -E
+checking whether gcc -std=gnu23 is Clang... yes
+checking whether pthreads work with "-pthread" and "-lpthread"... yes
+checking whether Clang needs flag to prevent "argument unused" warning when linking with -pthread... no
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for pthread_once... yes
+checking for pthread_cancel... yes
+checking for struct dirent.d_type... yes
+checking for plist_new_unix_date... yes
+checking for supported compiler flags...  -Wall -Wextra -Wmissing-declarations -Wredundant-decls -Wshadow -Wpointer-arith -Wwrite-strings -Wswitch-default -Wno-unused-parameter -fsigned-char -fvisibility=hidden
+checking for gcc -std=gnu23 option to support large files... none needed
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating src/libimobiledevice-glue-1.0.pc
+config.status: creating include/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+
+Configuration for libimobiledevice-glue 1.3.2-5-gda770a7:
+-------------------------------------------
+
+  Install prefix: .........: /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix
+
+  Now type 'make' to build libimobiledevice-glue 1.3.2-5-gda770a7,
+  and then 'make install' for installation.
+
+/Applications/Xcode.app/Contents/Developer/usr/bin/make  all-recursive
+Making all in src
+  CC       glue.lo
+  CC       nskeyedarchive.lo
+  CC       collection.lo
+  CC       cbuf.lo
+  CC       thread.lo
+  CC       socket.lo
+  CC       opack.lo
+  CC       termcolors.lo
+  CC       utils.lo
+  CC       tlv.lo
+  CC       sha1.lo
+  CC       sha256.lo
+  CC       sha512.lo
+  CCLD     libimobiledevice-glue-1.0.la
+Making all in include
+make[2]: Nothing to be done for `all'.
+make[2]: Nothing to be done for `all-am'.
+Making install in src
+ mkdir -p '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libimobiledevice-glue-1.0.la '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib'
+libtool: install: /usr/bin/install -c .libs/libimobiledevice-glue-1.0.lai /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib/libimobiledevice-glue-1.0.la
+libtool: install: /usr/bin/install -c .libs/libimobiledevice-glue-1.0.a /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib/libimobiledevice-glue-1.0.a
+libtool: install: chmod 644 /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib/libimobiledevice-glue-1.0.a
+libtool: install: ranlib /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib/libimobiledevice-glue-1.0.a
+ mkdir -p '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libimobiledevice-glue-1.0.pc '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/lib/pkgconfig'
+Making install in include
+make[2]: Nothing to be done for `install-exec-am'.
+ mkdir -p '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/include'
+ mkdir -p '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/include/libimobiledevice-glue'
+ /usr/bin/install -c -m 644  libimobiledevice-glue/glue.h libimobiledevice-glue/socket.h libimobiledevice-glue/thread.h libimobiledevice-glue/utils.h libimobiledevice-glue/nskeyedarchive.h libimobiledevice-glue/collection.h libimobiledevice-glue/termcolors.h libimobiledevice-glue/cbuf.h libimobiledevice-glue/opack.h libimobiledevice-glue/tlv.h libimobiledevice-glue/sha.h '/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/prefix/include/libimobiledevice-glue'
+make[2]: Nothing to be done for `install-exec-am'.
+make[2]: Nothing to be done for `install-data-am'.

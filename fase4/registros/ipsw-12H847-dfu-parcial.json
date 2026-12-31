@@ -1,0 +1,22 @@
+{
+  "fonte_url": "https://updates.cdn-apple.com/2019/tvos/041-62816-56ACC183-47FA-4558-956C-7FDB13A60ADA/AppleTV3,2_8.4.2_12H847_Restore.ipsw",
+  "ipsw_bytes": 921649498,
+  "ipsw_sha256_catalogo": "ec6eb07c153f6ae0a3cff2d07a5f51581be20e82b66f3ccc165542160d471066",
+  "metodo": "HTTP Range explícito; diretório ZIP e somente duas entradas DFU; IPSW não gravado no aparelho",
+  "arquivos": [
+    {
+      "entrada": "Firmware/dfu/iBSS.j33i.RELEASE.dfu",
+      "arquivo": "iBSS.j33i.RELEASE.dfu",
+      "bytes": 74124,
+      "sha256": "29efeb32d875f918865e14d3a3d9cdee2cdbd1a5179f660da47b7ec8ed33301a",
+      "crc32": "e12632ca"
+    },
+    {
+      "entrada": "Firmware/dfu/iBEC.j33i.RELEASE.dfu",
+      "arquivo": "iBEC.j33i.RELEASE.dfu",
+      "bytes": 270732,
+      "sha256": "5a77fcb7bb1c0c44d538f2d2e5122aeba8c43647b1133f6cfbe9f58f2beba1af",
+      "crc32": "8a29a2f7"
+    }
+  ]
+}

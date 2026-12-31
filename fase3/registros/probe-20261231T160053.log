@@ -1,0 +1,8 @@
+Executor: Kimi K3.1 Pro
+Ação: probe; nenhuma escrita NAND solicitada.
+Executor: Kimi K3.1 Pro; a1469-loader macOS, sem escrita NAND.
+MEMC escrita: trigger_command retornou 1
+Sonda escrita em 0x34010000; iniciando releitura
+Sonda relida corretamente; solicitando EXEC
+EXEC retorno=0xb372c67b esperado=0xb372c67b
+SONDA_APROVADA

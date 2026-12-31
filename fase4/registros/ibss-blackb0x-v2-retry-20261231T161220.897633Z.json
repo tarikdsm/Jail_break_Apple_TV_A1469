@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T161220.897633Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-blackb0x-v2-retry",
+  "comando": [
+    "fase4/saida/blackb0x-ibss",
+    ".trabalho/fase4/firmware-j33i/iBSS.patched"
+  ],
+  "timeout_s": 90,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2026-12-31T16:12:36.084575Z",
+  "sha256_log_sanitizado": "b41d639f04eeb195153ac7d4f524e5ac20b0f525ee9e5aa72af9870c45c5ced8"
+}

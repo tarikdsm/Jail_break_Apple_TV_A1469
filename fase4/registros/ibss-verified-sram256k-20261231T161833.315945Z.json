@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T161833.315945Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-verified-sram256k",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-verified",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 180,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2026-12-31T16:18:36.024745Z",
+  "sha256_log_sanitizado": "bd17356270749c35d3ad74133781538e588142628f9355495fbab2fcf14796d3"
+}

@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T170705.650050Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-direct-copy",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-direct",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T17:07:06.421383Z",
+  "sha256_log_sanitizado": "e54df3a1b77a25c48f200c0dc51aa58eb680794b9d990c39a3428ec31393a341"
+}

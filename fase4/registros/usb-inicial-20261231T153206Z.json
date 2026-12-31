@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-31T15:32:06+00:00",
+  "fonte": "/usr/sbin/ioreg -p IOUSB -a -l -w0",
+  "dispositivos": [
+    {
+      "usb_id": "05ac:1281",
+      "modo": "recuperação",
+      "hubs_usb": 1,
+      "CPID": "8947",
+      "BDID": "00"
+    }
+  ]
+}

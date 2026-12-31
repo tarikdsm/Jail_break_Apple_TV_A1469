@@ -1,0 +1,5 @@
+Executor: Kimi K3.1 Pro; a1469-loader macOS, sem escrita NAND.
+DFU_DNLOAD ret = -11 (Timeout talking to device)
+failed to prepare command sending
+MEMC escrita: send_command retornou -1
+Falha de escrita/releitura da iBSS em 0x0

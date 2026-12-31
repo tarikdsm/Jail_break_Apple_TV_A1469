@@ -1,0 +1,14 @@
+{
+  "data_utc": "20261231T160046.796738Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-blackb0x",
+  "fonte": "regulad/Blackb0x--@444f20dda5287d2f41cc53c0a24d43e8c4f95e8a",
+  "binario_sha256": "bbd96fd362d274d956bb566daf3383e1a4f160ab3a59781dfda9953d6fa5fd21",
+  "resultado": "aprovado",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "ambiente_debug": "padrão; nenhuma variável DEBUG_* definida",
+  "returncode": 0,
+  "pwnd_checkm8": true,
+  "fim_utc": "2026-12-31T16:00:49.830895Z",
+  "sha256_log_sanitizado": "7e9b73dce5ea3eed22b96f249c77b6556ef6c0a596fda5126066e3cff8357f1c"
+}

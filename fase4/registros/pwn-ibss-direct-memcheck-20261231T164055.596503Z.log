@@ -1,0 +1,12 @@
+Configuring checkm8 exploit
+0x8947 configuration
+Exploiting with checkm8
+Preparing for overwrite
+bug setup: cancel delay 100 us -> device consumed 0 of 2048 bytes (range 0 < n <= 1632 is NOT the success condition), call took 327 us
+Grooming heap
+Overwriting task struct
+overwrite: 1660 bytes offered with a 100 ms timeout -> ret -10, host moved 0 (stalled -- device rejected it outright)
+Uploading payload
+Executing payload
+serial string: CPID:8947 CPRV:00 CPFM:03 SCEP:10 BDID:00 ECID:[REDACTADO] IBFL:00 SRTG:[iBoot-1458.2] PWND:[checkm8]
+Checkm8 successful

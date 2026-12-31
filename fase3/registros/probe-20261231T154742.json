@@ -1,0 +1,10 @@
+{
+  "data_utc": "20261231T154742.776929Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "probe",
+  "resultado": "falha",
+  "persistencia_nand": "nenhuma escrita solicitada",
+  "erro": "RuntimeError: a1469-loader retornou 1",
+  "fim_utc": "2026-12-31T15:47:42.959177Z",
+  "sha256_log": "aad79b8370afa8866c7e161aec695233c4b728b49f5bad4c17ec3b2722254e88"
+}

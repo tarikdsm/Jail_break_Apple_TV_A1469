@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T161416.459863Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-10b329a",
+  "comando": [
+    "fase4/saida/checkm8_bootkit",
+    "boot",
+    ".trabalho/fase4/firmware-10B329a/iBSS.patched"
+  ],
+  "timeout_s": 90,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2026-12-31T16:14:16.694633Z",
+  "sha256_log_sanitizado": "5275ff8b470c3181f8db7aa3310e6e811a0c556a45f1672257a3157c82822450"
+}

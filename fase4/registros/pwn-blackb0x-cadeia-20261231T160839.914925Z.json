@@ -1,0 +1,11 @@
+{
+  "data_utc": "20261231T160839.914925Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-blackb0x-cadeia",
+  "comando": "fase4/saida/blackb0x-pwn",
+  "timeout_s": 180,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2026-12-31T16:08:39.925258Z",
+  "sha256_log_sanitizado": "084ef9ae613f947fd4bc38603c1a8d74332508b14e1de44f3453c8ccc09e0e4d"
+}

@@ -1,0 +1,101 @@
+.trabalho/fase4/fontes/iBoot32Patcher/finders.c:193:79: warning: multi-character character constant [-Wmultichar]
+  193 |     void* movw = find_next_MOVW_insn_with_value(iboot_in->buf, iboot_in->len, 'RT');
+      |                                                                               ^
+.trabalho/fase4/fontes/iBoot32Patcher/finders.c:320:14: warning: incompatible pointer to integer conversion initializing 'uint32_t' (aka 'unsigned int') with an expression of type 'void *' [-Wint-conversion]
+  320 |     uint32_t boot_partition_loc = GET_IBOOT_ADDR(iboot_in, memmem(iboot_in -> buf, iboot_in -> len, "boot-partition", strlen("boot-partition")));
+      |              ^                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/finders.c:325:67: warning: format specifies type 'void *' but the argument has type 'uint32_t' (aka 'unsigned int') [-Wformat]
+  325 |     printf("%s: Found boot-partition string: %p\n", __FUNCTION__, boot_partition_loc);
+      |                                              ~~                   ^~~~~~~~~~~~~~~~~~
+      |                                              %u
+.trabalho/fase4/fontes/iBoot32Patcher/finders.c:337:14: warning: incompatible pointer to integer conversion initializing 'uint32_t' (aka 'unsigned int') with an expression of type 'void *' [-Wint-conversion]
+  337 |     uint32_t boot_ramdisk_loc = GET_IBOOT_ADDR(iboot_in, memmem(iboot_in -> buf, iboot_in -> len, "boot-ramdisk", strlen("boot-ramdisk")));
+      |              ^                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/finders.c:342:65: warning: format specifies type 'void *' but the argument has type 'uint32_t' (aka 'unsigned int') [-Wformat]
+  342 |     printf("%s: Found boot-ramdisk string: %p\n", __FUNCTION__, boot_ramdisk_loc);
+      |                                            ~~                   ^~~~~~~~~~~~~~~~
+      |                                            %u
+5 warnings generated.
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:236:14: warning: address of function 'find_rsa_check_4' will always evaluate to 'true' [-Wpointer-bool-conversion]
+  236 |         if (!find_rsa_check_4)
+      |             ~^~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:236:14: note: prefix with the address-of operator to silence this warning
+  236 |         if (!find_rsa_check_4)
+      |              ^
+      |              &
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:382:63: warning: data argument not used by format string [-Wformat-extra-args]
+  382 |         printf("%s: Unable to find firstBL!\n", __FUNCTION__, "debug-uarts");
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:388:64: warning: data argument not used by format string [-Wformat-extra-args]
+  388 |         printf("%s: Unable to find secondBL!\n", __FUNCTION__, "debug-uarts");
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:394:63: warning: data argument not used by format string [-Wformat-extra-args]
+  394 |         printf("%s: Unable to find thefunc!\n", __FUNCTION__, "debug-uarts");
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:401:63: warning: data argument not used by format string [-Wformat-extra-args]
+  401 |         printf("%s: Unable to find afterBL!\n", __FUNCTION__, "debug-uarts");
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:407:61: warning: data argument not used by format string [-Wformat-extra-args]
+  407 |         printf("%s: afterbl is too close!\n", __FUNCTION__, "debug-uarts");
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:414:59: warning: data argument not used by format string [-Wformat-extra-args]
+  414 |         printf("%s: Unable to find dst!\n", __FUNCTION__, "debug-uarts");
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:442:59: warning: format specifies type 'void *' but the argument has type 'uint32_t' (aka 'unsigned int') [-Wformat]
+  442 |     printf("%s: Found iBoot baseaddr %p\n", __FUNCTION__, get_iboot_base_address(iboot_in->buf));
+      |                                      ~~                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                      %u
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:446:31: warning: cast to smaller integer type 'uint32_t' (aka 'unsigned int') from 'const char *' [-Wpointer-to-int-cast]
+  446 |     uint32_t vers_str_iboot = (uint32_t)GET_IBOOT_ADDR(iboot_in, iboot_vers_str);
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:457:35: warning: cast to smaller integer type 'uint32_t' (aka 'unsigned int') from 'char *' [-Wpointer-to-int-cast]
+  457 |     uint32_t *str_pointer_iboot = (uint32_t)GET_IBOOT_ADDR(iboot_in, str_pointer);
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:457:15: warning: incompatible integer to pointer conversion initializing 'uint32_t *' (aka 'unsigned int *') with an expression of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion]
+  457 |     uint32_t *str_pointer_iboot = (uint32_t)GET_IBOOT_ADDR(iboot_in, str_pointer);
+      |               ^                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:461:82: warning: cast to smaller integer type 'uint32_t' (aka 'unsigned int') from 'uint32_t *' (aka 'unsigned int *') [-Wpointer-to-int-cast]
+  461 |         if (!(iboot_str_3_xref = MEMMEM_RELATIVE(iboot_in, iboot_str_3_xref + 1, pointer(str_pointer_iboot), 4)))
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:427:36: note: expanded from macro 'pointer'
+  427 | #define pointer(p) (__pointer[0] = (uint32_t)p & 0xff, __pointer[1] = ((uint32_t)p / 0x100) & 0xff, __pointer[2] = ((uint32_t)p / 0x10000) & 0xff, __pointer[3] = ((uint32_t)p / 0x1000000) & 0xff, _pointer)
+      |                                    ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:27:143: note: expanded from macro 'MEMMEM_RELATIVE'
+   27 | #define MEMMEM_RELATIVE(iboot_in, bufstart, needle, needleLen) memmem(bufstart, iboot_in->len - ((char *)(bufstart) - (char *)iboot_in->buf), needle, needleLen)
+      |                                                                                                                                               ^~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:461:82: warning: cast to smaller integer type 'uint32_t' (aka 'unsigned int') from 'uint32_t *' (aka 'unsigned int *') [-Wpointer-to-int-cast]
+  461 |         if (!(iboot_str_3_xref = MEMMEM_RELATIVE(iboot_in, iboot_str_3_xref + 1, pointer(str_pointer_iboot), 4)))
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:427:72: note: expanded from macro 'pointer'
+  427 | #define pointer(p) (__pointer[0] = (uint32_t)p & 0xff, __pointer[1] = ((uint32_t)p / 0x100) & 0xff, __pointer[2] = ((uint32_t)p / 0x10000) & 0xff, __pointer[3] = ((uint32_t)p / 0x1000000) & 0xff, _pointer)
+      |                                                                        ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:27:143: note: expanded from macro 'MEMMEM_RELATIVE'
+   27 | #define MEMMEM_RELATIVE(iboot_in, bufstart, needle, needleLen) memmem(bufstart, iboot_in->len - ((char *)(bufstart) - (char *)iboot_in->buf), needle, needleLen)
+      |                                                                                                                                               ^~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:461:82: warning: cast to smaller integer type 'uint32_t' (aka 'unsigned int') from 'uint32_t *' (aka 'unsigned int *') [-Wpointer-to-int-cast]
+  461 |         if (!(iboot_str_3_xref = MEMMEM_RELATIVE(iboot_in, iboot_str_3_xref + 1, pointer(str_pointer_iboot), 4)))
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:427:117: note: expanded from macro 'pointer'
+  427 | #define pointer(p) (__pointer[0] = (uint32_t)p & 0xff, __pointer[1] = ((uint32_t)p / 0x100) & 0xff, __pointer[2] = ((uint32_t)p / 0x10000) & 0xff, __pointer[3] = ((uint32_t)p / 0x1000000) & 0xff, _pointer)
+      |                                                                                                                     ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:27:143: note: expanded from macro 'MEMMEM_RELATIVE'
+   27 | #define MEMMEM_RELATIVE(iboot_in, bufstart, needle, needleLen) memmem(bufstart, iboot_in->len - ((char *)(bufstart) - (char *)iboot_in->buf), needle, needleLen)
+      |                                                                                                                                               ^~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:461:82: warning: cast to smaller integer type 'uint32_t' (aka 'unsigned int') from 'uint32_t *' (aka 'unsigned int *') [-Wpointer-to-int-cast]
+  461 |         if (!(iboot_str_3_xref = MEMMEM_RELATIVE(iboot_in, iboot_str_3_xref + 1, pointer(str_pointer_iboot), 4)))
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:427:164: note: expanded from macro 'pointer'
+  427 | #define pointer(p) (__pointer[0] = (uint32_t)p & 0xff, __pointer[1] = ((uint32_t)p / 0x100) & 0xff, __pointer[2] = ((uint32_t)p / 0x10000) & 0xff, __pointer[3] = ((uint32_t)p / 0x1000000) & 0xff, _pointer)
+      |                                                                                                                                                                    ^
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:27:143: note: expanded from macro 'MEMMEM_RELATIVE'
+   27 | #define MEMMEM_RELATIVE(iboot_in, bufstart, needle, needleLen) memmem(bufstart, iboot_in->len - ((char *)(bufstart) - (char *)iboot_in->buf), needle, needleLen)
+      |                                                                                                                                               ^~~~~~
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:693:67: warning: format specifies type 'void *' but the argument has type 'long' [-Wformat]
+  693 |         printf("%s: Found MOV R1, #'logo' at %p\n", __FUNCTION__, (void *)MOV_r1_logo_ptr - (iboot_in->buf));
+      |                                              ~~                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                              %ld
+.trabalho/fase4/fontes/iBoot32Patcher/patchers.c:706:69: warning: format specifies type 'void *' but the argument has type 'long' [-Wformat]
+  706 |         printf("%s: Found setbgcolor() args at %p\n", __FUNCTION__, (void *)setbgcolor_args_ptr - (iboot_in->buf));
+      |                                                ~~                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                %ld
+17 warnings generated.

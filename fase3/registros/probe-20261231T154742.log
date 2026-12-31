@@ -1,0 +1,8 @@
+Executor: Kimi K3.1 Pro
+Ação: probe; nenhuma escrita NAND solicitada.
+Executor: Kimi K3.1 Pro; a1469-loader macOS, sem escrita NAND.
+MEMC escrita: trigger_command retornou 1
+Sonda escrita em 0x34010000; iniciando releitura
+Releitura da sonda divergente
+49f20301caf24611000000000000
+RuntimeError: a1469-loader retornou 1

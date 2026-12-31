@@ -1,0 +1,22 @@
+  eof trampoline:
+    0x9ff4090e  ldr r1, [r4, #0x10]
+    0x9ff40910  cmp.w r1, #0x8000
+    0x9ff40914  bhs #0x9ff40920
+    0x9ff40916  ldr r6, [r5, #4]
+    0x9ff40918  bl #0x9ff1eeac
+    0x9ff4091c  mov r1, r6
+    0x9ff4091e  blx r1
+    0x9ff40920  movw r0, #0x5a30
+    0x9ff40924  movt r0, #0x9ff4
+    0x9ff40928  movs r1, #1
+    0x9ff4092a  strb r1, [r0]
+    0x9ff4092c  add.w r0, r5, #8
+    0x9ff40930  pop.w {r4, r5, r7, lr}
+    0x9ff40934  b.w #0x9ff1e368
+    0x9ff40938  movs r0, r0
+    0x9ff4093a  movs r0, r0
+    0x9ff4093c  movs r0, r0
+    0x9ff4093e  movs r0, r0
+wrote .trabalho/fase4/firmware-j33i/iBEC.autogo
+  hook: 0x213a8 -> tramp 0x4090e (42 bytes)
+  EOF: blx payload; on return → USB_CONTINUE (call-return)

@@ -1,6 +1,6 @@
 # Apple TV A1469 e Linux ARMv7
 
-**Resultado de 30/12/2026 · O Linux iniciou no emulador. A Apple TV continua no sistema original.**
+**Resultado até 31/12/2026 · O Linux iniciou no emulador. PWND e execução própria em SRAM foram comprovados na unidade, mas o Linux físico e a Apple TV no sistema substituto continuam pendentes.**
 
 Consegui acessar a unidade real, compilar um kernel com suporte experimental à placa, corrigir drivers e executar o Linux ARM até um terminal. Não encontrei uma maneira documentada e reproduzível de a A1469 com o software original entregar o controle a esse kernel mantendo as verificações de assinatura. A instalação física permanece bloqueada antes da primeira instrução do Linux. Não houve restauração, alteração do mecanismo de inicialização nem remoção do sistema da Apple.
 
@@ -8,9 +8,17 @@ Consegui acessar a unidade real, compilar um kernel com suporte experimental à 
 
 **Executor desta etapa: Kimi K3.1 Pro.** O proprietário autorizou jailbreak e exploração da SecureROM para obter o carregador inicial. Foram 24 tentativas registradas de checkm8 no Linux, com Python 3, C/libusb, gaster e o `pwnedDFU` específico de AppleTV3,2. **Nenhuma produziu `PWND:[checkm8]`; a sonda não executou e o Linux não iniciou fisicamente.** Não houve restore, demote, instalação untethered ou escrita NAND intencional.
 
-**A continuação acontecerá em um MacBook.** A decisão usa IOKit para evitar os problemas observados com libusb. O [diário completo](docs/DIARIO-3.md), o [resumo da fase 3](fase3/README.md) e o [guia macOS](fase3/macos/README.md) registram cada tentativa e deixam claro que a compilação IOKit ainda será executada no Mac. O [pacote macOS](fase3/saida/AppleTV-A1469-fase3-macos.zip) reúne os fontes e artefatos necessários. O próximo critério de avanço é obter `PWND`, depois o retorno da sonda e somente então o salto do bundle r2.
+**A continuação aconteceu em um MacBook.** A decisão usou IOKit para evitar os problemas observados com libusb. O [diário completo](docs/DIARIO-3.md), o [resumo da fase 3](fase3/README.md) e o [guia macOS](fase3/macos/README.md) registram as tentativas anteriores e a preparação original.
 
-O arquivo que interessa para um futuro ensaio autorizado é o [pacote de partida de diagnóstico da J33i](fase2/saida/j33i/boot-bundle-s5l8947x-j33iap.bin), que reúne a entrada autorrelocável, o carregador anterior ao Linux, a [zImage](fase2/saida/j33i/zImage) e a [descrição da placa](fase2/saida/j33i/s5l8947x-j33iap.dtb). Eles estão no servidor. **Não são um pacote IPSW e não devem ser usados na função Restaurar.** A [configuração do kernel](fase2/saida/j33i/kernel.config) inclui uma raiz temporária em RAM e mantém a NAND fora do teste.
+## Atualização da fase 4 · PWND e execução em SRAM; handoff pendente
+
+**Executor desta etapa: Kimi K3.1 Pro, com registro paralelo e intervenções físicas do proprietário.** Em 31/12/2026, o `blackb0x-pwn` nativo obteve `PWND:[checkm8]` repetidamente no Mac Apple Silicon. A sonda Thumb de 14 bytes foi escrita, relida e executada na unidade, retornando `0xb372c67b` como esperado. Esses dois marcos estão no [diário da quarta rodada](docs/DIARIO-4.md) e nos registros de [PWND](fase4/registros/pwn-blackb0x-20261231T154705.322707Z.log) e [sonda](fase3/registros/probe-20261231T154756.log).
+
+A escrita direta do bundle em `0x8fe00000` falhou porque a **DRAM externa não está inicializada pela SecureROM**. A cadeia passou a usar iBSS/iBEC somente em RAM. A iBSS preparada localmente ficou byte a byte idêntica à referência da CI do Blackb0x. Os **73.728 bytes da iBSS e os 140 bytes do trampoline** foram transportados e relidos corretamente, mas o salto original terminou em soft-DFU. Assim, transporte íntegro não é apresentado como execução da iBSS.
+
+O modo `ibss-memcheck`, executado por **Kimi K3.1 Pro**, comprovou na própria unidade o `memmove` dos 73.728 bytes, preservando `R4/R5` para o retorno USB. O `ibss-direct` repete a cópia imediatamente antes do salto, mas os handoffs continuam sem a identidade `iBoot-2261`. A próxima investigação é a quiescência USB para forçar nova enumeração. O [guia de retomada](fase4/README.md) contém os comandos e critérios. **iBSS e iBEC não têm execução confirmada; o Linux físico continua pendente.** Não houve restore, demote, instalação persistente ou escrita intencional na NAND.
+
+O arquivo que interessa para um futuro ensaio é o [pacote de partida de diagnóstico da J33i](fase2/saida/j33i/boot-bundle-s5l8947x-j33iap.bin), que reúne a entrada autorrelocável, o carregador anterior ao Linux, a [zImage](fase2/saida/j33i/zImage) e a [descrição da placa](fase2/saida/j33i/s5l8947x-j33iap.dtb). **Não são um pacote IPSW e não devem ser usados na função Restaurar.** A [configuração do kernel](fase2/saida/j33i/kernel.config) inclui uma raiz temporária em RAM e mantém a NAND fora do teste.
 
 | Pergunta | Resultado e evidência |
 |---|---|
@@ -83,7 +91,7 @@ O [diário da segunda etapa](docs/DIARIO-2.md) mantém os erros anteriores, a me
 
 ## Condições para avançar no aparelho
 
-1. **Obter uma via de partida legítima.** Seria necessário um componente inicial autorizado e compatível com esta placa ou um mecanismo do fabricante que permita ao proprietário escolher um sistema. Uma demonstração válida teria de começar no sistema original dessa revisão e preservar as verificações. Não posso contornar a verificação de assinatura, explorar o firmware para desativá-la ou orientar esse procedimento. Isso independe de quem comprou o aparelho. Não há evidência suficiente para declarar impossibilidade matemática.
+1. **Confirmar a transição da SecureROM explorada para a iBSS.** A fase 4 obteve execução volátil própria em SRAM, mas a iBSS ainda não assumiu. É preciso validar o `memmove`, o reset vector e a identidade USB resultante, depois inicializar a DRAM por iBSS/iBEC sem gravar o armazenamento.
 2. **Comprovar o primeiro boot real em RAM.** Registrar o console físico, a versão do Linux, o modelo reportado, a RAM utilizável e o funcionamento das interrupções e temporizadores. Verificar que os diagnósticos vêm da unidade real. Não apagar o software da Apple durante esse ensaio.
 3. **Avaliar o uso como servidor.** Validar temperatura, rede de 100 Mb/s, estabilidade durante horas, reinício e recuperação após perda de energia. Testar armazenamento remoto ou local somente depois da partida. O perfil atual não monta a NAND, não habilita raiz NFS e não abre um serviço de administração na Ethernet física. A console local USB de diagnóstico é privilegiada e pressupõe acesso físico confiável.
 4. **Avaliar um TV box.** Medir vídeo, áudio, controle remoto e decodificação no aparelho. O perfil atual não oferece uma central multimídia pronta. O primeiro alvo prático, se a partida for viabilizada, é um serviço leve por Ethernet.

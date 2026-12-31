@@ -1,0 +1,35 @@
+.syntax unified
+.thumb
+.section .text
+.balign 4
+.global ibss_direct
+.type ibss_direct, %function
+
+ibss_direct:
+    ldr r4, memmove
+    ldr r0, loadaddr
+    ldr r1, imageaddr
+    ldr r2, imagesize
+    blx r4
+    ldr r4, arch_cpu_quiesce
+    blx r4
+    dsb sy
+    isb sy
+    cpsid if
+    ldr r0, loadaddr
+    bx r0
+
+.org 92
+loadaddr:
+    .word 0xdead0001
+imageaddr:
+    .word 0xdead0002
+imagesize:
+    .word 0xdead0003
+memmove:
+    .word 0xdead0004
+
+.org 136
+arch_cpu_quiesce:
+    .word 0xdead000c
+.size ibss_direct, . - ibss_direct

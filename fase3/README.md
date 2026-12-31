@@ -2,7 +2,9 @@
 
 **Executor desta etapa: Kimi K3.1 Pro.** O objetivo é obter execução inicial volátil na `AppleTV3,2` / `J33iAP` / `S5L8947X`, depois carregar o Linux r2 já compilado na fase 2. O build instalado é `12H1006`; a exploração ocorre na SecureROM `iBoot-1458.2`, que não depende desse build.
 
-> **Estado ao migrar para macOS: nenhuma tentativa produziu `PWND:[checkm8]`, a sonda não executou e o Linux não iniciou fisicamente.** A continuação acontecerá em um **MacBook com IOKit**. O sistema Apple permanece instalado. Não foram executados restore, demote, instalação untethered ou escrita NAND.
+> **Estado ao migrar para macOS: nenhuma tentativa produziu `PWND:[checkm8]`, a sonda não executou e o Linux não iniciou fisicamente.** A continuação aconteceria em um **MacBook com IOKit**. O sistema Apple permanece instalado. Não foram executados restore, demote, instalação untethered ou escrita NAND.
+>
+> **Atualização:** a [fase 4](../fase4/README.md) obteve PWND e execução da sonda em SRAM. O handoff da iBSS e o Linux físico continuam pendentes.
 
 ## Documentos e evidências
 

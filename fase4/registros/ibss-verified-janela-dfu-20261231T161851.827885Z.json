@@ -1,0 +1,15 @@
+{
+  "data_utc": "20261231T161851.827885Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-verified-janela-dfu",
+  "comando": [
+    "fase3/saida/macos/a1469-loader",
+    "ibss-verified",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 180,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2026-12-31T16:19:03.191761Z",
+  "sha256_log_sanitizado": "071bfc537400915a98793e53b8c426fdd6e6cc7f9abebbfa82b1b6c82f2bfeba"
+}

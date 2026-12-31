@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/scripts/patch-ibec-autogo.py", line 217, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/scripts/patch-ibec-autogo.py", line 207, in main
+    info = patch_autogo(data, base)
+  File "/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/scripts/patch-ibec-autogo.py", line 175, in patch_autogo
+    tramp = build_trampoline(base)
+  File "/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/scripts/patch-ibec-autogo.py", line 134, in build_trampoline
+    raw = _link_bytes(ld, asm)
+  File "/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/scripts/patch-ibec-autogo.py", line 76, in _link_bytes
+    return subprocess.run(
+           ~~~~~~~~~~~~~~^
+        [
+        ^
+    ...<9 lines>...
+        capture_output=True,
+        ^^^^^^^^^^^^^^^^^^^^
+    ).stdout
+    ^
+  File "/Users/tarikmohallem/.homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 722, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command ['arm-none-eabi-objcopy', '-O', 'binary', '-j', '.text', '/var/folders/kk/bs27vz6s1qn5k0nk3zx2ky200000gn/T/tmpt4wubm4y/patch.elf', '/dev/stdout'] returned non-zero exit status 1.
