@@ -1,0 +1,12 @@
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase4/saida/blackb0x-ibss.tmp.19216: Mach-O 64-bit executable arm64
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase4/saida/blackb0x-ibss.tmp.19216:
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5027.2.9)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)
+1058ef506d29c62ca8503ac577a24f81e80c190c7230647a117963cb255edd1c  /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase4/saida/blackb0x-ibss
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase4/saida/linux-direto.tmp.19216: Mach-O 64-bit executable arm64
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase4/saida/linux-direto.tmp.19216:
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5027.2.9)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)
+0dcd791d0c8f68e20823c184dfa0a7b78864935b889823d4fcc3e9f08aa162a7  /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase4/saida/linux-direto

@@ -1,0 +1,10 @@
+spawn scp -F fase5/config/ssh-a1469.conf fase5/saida/mcu-version 127.0.0.1:/tmp/mcu-version
+
+root@127.0.0.1's password:
+
+mcu-version                                     0%    0     0.0KB/s   --:-- ETA
+mcu-version                                   100%   50KB   3.4MB/s   00:00
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 chmod 700 /tmp/mcu-version; /tmp/mcu-version
+
+root@127.0.0.1's password:
+MCU_TCSETATTR_FALHOU

@@ -1,0 +1,60 @@
+blackb0x (regulad's portable port) — Apple TV 2/3 jailbreak tool
+Waiting for an Apple TV 2 or 3 (any mode)...
+Trying checkm8...
+Exploiting with checkm8
+Configuring checkm8 exploit
+0x8947 configuration
+Exploiting with checkm8
+Preparing for overwrite
+bug setup: cancel delay 100 us -> device consumed 0 of 2048 bytes (range 0 < n <= 1632 is NOT the success condition), call took 252 us
+Grooming heap
+Overwriting task struct
+overwrite: 1660 bytes offered with a 100 ms timeout -> ret -10, host moved 0 (stalled -- device rejected it outright)
+Uploading payload
+Executing payload
+serial string: CPID:8947 CPRV:00 CPFM:03 SCEP:10 BDID:00 ECID:[REDACTADO] IBFL:00 SRTG:[iBoot-1458.2] PWND:[checkm8]
+Checkm8 successful
+Checkm8 successful
+AppleTV3,2 ([REDACTADO]) is now in DFU mode.
+Targeting AppleTV3,2 12H1006 for this run.
+Downloading firmware for AppleTV3,2 12H1006...
+
+--tether-boot: didn't see the device in Normal mode to read its OS version -- tether boot may not work (it needs the installed OS on this AppleTV3,2 to be 12H1006). Proceeding anyway.
+
+Boot-args (compiled into iBECTether): rd=disk0s1s1 -v debug=0x2 amfi=0xff cs_enforcement_disable=1 amfi_get_out_of_my_way=1 pio-error=0
+Sending iBSS...
+sendiBSS: device reports product_type "AppleTV3,2" (isATV31=0, isATV32=1), stockRecovery=0, stockSecurerom=0 -> using checkm8 soft-DFU boot_client() route.
+Disconnected ([REDACTADO]).
+iBSS sent.
+Waiting for device to come back up in Recovery mode...
+Sending iBEC...
+AppleTV3,2 ([REDACTADO]) is now in Recovery mode.
+Disconnected ([REDACTADO]).
+iBEC sent.
+Sending RestoreLogo...
+sendRestoreLogo: sent /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/fontes/Blackb0x-full/dist/RestoreLogo-AppleTV3,2_12H1006 and device acknowledged the 'setpicture 4' command.
+RestoreLogo sent.
+Sending DeviceTree...
+sendDeviceTree: sent /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/fontes/Blackb0x-full/dist/DeviceTree-AppleTV3,2_12H1006 and device acknowledged the 'devicetree' command.
+DeviceTree sent.
+Sending KernelCache...
+sendKernelCache: expecting the tether iBEC's baked boot-args (rd=disk0s1s1 -v debug=0x2 amfi=0xff cs_enforcement_disable=1 amfi_get_out_of_my_way=1 pio-error=0)
+sendKernelCache: sent /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/.trabalho/fase4/fontes/Blackb0x-full/dist/KernelCache-AppleTV3,2_12H1006 and device acknowledged the 'bootx' command.
+sendKernelCache: 'bootx' acknowledged. A working boot hands off well under 5s -- checking whether the device actually leaves Recovery mode within that window.
+Disconnected ([REDACTADO]).
+  (reconnect attempt 1/6: Unable to connect to device, retrying...)
+  (reconnect attempt 2/6: Unable to connect to device, retrying...)
+  (reconnect attempt 3/6: Unable to connect to device, retrying...)
+  (reconnect attempt 4/6: Unable to connect to device, retrying...)
+  (reconnect attempt 5/6: Unable to connect to device, retrying...)
+  (reconnect attempt 6/6: Unable to connect to device, retrying...)
+ERROR: Unable to connect to device
+sendKernelCache: device left Recovery mode after 1s -- boot handoff succeeded.
+KernelCache sent.
+Waiting for Apple TV to boot
+
+Done. --tether-boot DIAGNOSTIC: the Apple TV should now boot the OS already on
+NAND using the patched kernel (no ramdisk, no rd=md0). If the OS comes up on the
+TV screen, checkm8 -> iBEC -> the patched/-z KernelCache is intact end to end and a
+jailbreak failure is downstream in the ramdisk/entrypoint.c path; if it hangs the
+same way, the kernel/DeviceTree is implicated. The Apple TV was NOT jailbroken.

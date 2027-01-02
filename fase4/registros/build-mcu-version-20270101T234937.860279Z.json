@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T234937.860279Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-mcu-version",
+  "comando": [
+    "bash",
+    "fase5/scripts/compilar-mcu-version.sh"
+  ],
+  "timeout_s": 120,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2027-01-01T23:49:37.910950Z",
+  "sha256_log_sanitizado": "16bcad5519a8eb5ed2e131efa648febfa3ef98a167d61b832d41fc20c0a32325"
+}

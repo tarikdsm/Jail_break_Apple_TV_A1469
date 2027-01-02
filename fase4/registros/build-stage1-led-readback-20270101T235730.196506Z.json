@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T235730.196506Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-stage1-led-readback",
+  "comando": [
+    "bash",
+    "fase5/scripts/construir-pin-stage1.sh"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T23:57:30.977824Z",
+  "sha256_log_sanitizado": "105afa94668bc83c1561b68e06b671701ab0cd935518ad30b421b6829ae565e9"
+}

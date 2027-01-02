@@ -1,0 +1,12 @@
+{"bundle": "boot-bundle-s5l8947x-j33iap.bin", "sha256_bundle": "027ef53e6c4f18bfd6b955b0b1579e5718eec70be5936fe949c962017f3d922a", "build_id": "027ef53e6c4f18bf", "magic_hex": "41313436394c5231", "record_size": 4096, "header_size": 32, "payload_size": 4064, "records": 1140, "bundle_size": 4630176, "bundle_crc32": "46362adb", "records_size": 4669440, "sha256_records": "0e3eb1b1e8c99a6adc7628b4496e03e840ee2ac87066d06c028562953b473896"}
+ok: registros fora de ordem
+ok: duplicata não é contada duas vezes
+ok: CRC corrompido rejeitado
+ok: build divergente rejeitado
+ok: registro ausente rejeitado
+STAGE1_CORE_TEST_OK
+Undefined symbols for architecture armv7:
+  "stage1_main", referenced from:
+      _start in stage1-start.o
+ld: symbol(s) not found for architecture armv7
+clang: error: linker command failed with exit code 1 (use -v to see invocation)

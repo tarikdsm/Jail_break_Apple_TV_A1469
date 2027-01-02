@@ -1,6 +1,10 @@
 # Fase 4 · macOS, PWND e handoff da iBSS
 
-**Estado em 31/12/2026: o Linux ainda não iniciou na unidade física.** O Mac obteve `PWND:[checkm8]` e comprovou o `memmove` das iBSS `12H1006` e `10B329a`. O reset direto produziu Recovery sem SRTG; `BLX R5` com argumentos corretos reproduziu soft-DFU. Nenhuma execução de iBSS/iBEC está confirmada. O autor do port Linux documentou uma rota distinta com `etasonATV` persistente, `kloader` e retorno da suspensão; ela depende de autorização para instalação na NAND.
+**Estado em 31/12/2026: o Linux ainda não iniciou na unidade física.** O Mac obteve `PWND:[checkm8]` e comprovou o `memmove` das iBSS `12H1006` e `10B329a`. O reset direto produziu Recovery sem SRTG; `BLX R5` com argumentos corretos reproduziu soft-DFU. **Nos handoffs manuais desta fase, nenhuma execução de iBSS/iBEC foi confirmada.** O autor do port Linux documentou uma rota distinta com `etasonATV` persistente, `kloader` e retorno da suspensão; ela depende de autorização para instalação na NAND.
+
+> **Distinção necessária em 01/01/2027:** a cadeia completa do instalador Blackb0x avançou posteriormente por iBSS/iBEC e chegou ao `bootx` do XNU. A falha acima é limitada aos loaders manuais. A [nova estratégia](../docs/ESTRATEGIA-SUBSTITUICAO.md) reutiliza `dfu_boot()` e a iBEC autogo para tentar o Linux direto, sem `kloader`.
+>
+> **Pausa atual em 02/01/2027:** a unidade está em modo normal, mas a descoberta da base do XNU falha após a escrita do stage1 de 8 KiB. Não repetir esses artefatos. O estado físico e a próxima hipótese de uma página estão em [fase5/README.md](../fase5/README.md) e [docs/DIARIO-6.md](../docs/DIARIO-6.md). As instruções abaixo preservam a rota direta da fase 4 e exigem nova evidência antes de outro handoff.
 
 ## Marcos comprovados
 
@@ -55,7 +59,7 @@ bash fase3/scripts/construir-loader-macos.sh
 
 ### 2. Preparar a unidade
 
-Na pausa, a última sessão terminou em soft-DFU; **não há PWND ativo**. Desligue a alimentação por 10 segundos, religue e repita a sequência de DFU no controle. Não selecione Restaurar.
+Na pausa histórica desta fase 4, a última sessão terminou em soft-DFU. Para o estado atual, usar a nota de 02/01/2027 acima e a retomada da fase 5. Se a rota direta for retomada com nova hipótese, **não há PWND ativo**: desligue a alimentação por 10 segundos, religue e repita a sequência de DFU no controle. Não selecione Restaurar.
 
 Confira o barramento sem imprimir ECID, NONC ou serial individual:
 

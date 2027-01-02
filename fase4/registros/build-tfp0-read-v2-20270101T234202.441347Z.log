@@ -1,0 +1,13 @@
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase5/saida/tfp0-read.tmp.54275: Mach-O executable arm_v7
+Executable=/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase5/saida/tfp0-read.tmp.54275
+Identifier=tfp0-read
+Format=Mach-O thin (armv7)
+CodeDirectory v=20400 size=738 flags=0x2(adhoc) hashes=13+7 location=embedded
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=0 size=12
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>get-task-allow</key><true/><key>run-unsigned-code</key><true/><key>task_for_pid-allow</key><true/></dict></plist>
+518e28ec8526dfce3d3f7844d041b095da885ace999b04bafbca4eec7a4a9ec0  /Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase5/saida/tfp0-read

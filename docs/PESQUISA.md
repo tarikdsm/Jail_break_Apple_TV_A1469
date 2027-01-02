@@ -2,6 +2,8 @@
 
 Pesquisa e testes em 30/12/2026 · [Resumo](../README.md) · [Histórico das tentativas](DIARIO.md) · [Como conferir](REPRODUCAO.md)
 
+> **Atualização de 01/01/2027:** leia primeiro a [estratégia de substituição](ESTRATEGIA-SUBSTITUICAO.md). Este documento permanece como pesquisa histórica. O commit `51f7780` do Velliangiri, já fixado pelo projeto, contém NAND/FTL com escrita, UBI e `nandboot`, contrariando a conclusão anterior de que não havia administração independente da memória interna publicada. O objetivo agora exige Linux-only sem XNU no cold boot; as rotas `kloader` abaixo são evidências de bootstrap, não de substituição completa.
+
 **Há relatos de Linux nativo nesta revisão da Apple TV.** O resultado mais próximo do objetivo é o do ramo J33i do Project Cascadia, que relata uma partida com o computador desconectado. Ainda assim, usou um aparelho previamente preparado e parte da inicialização da Apple. O Velliangiri disponibiliza os drivers e o empacotamento que usamos, mas o autor confirmou que a etapa anterior ao pacote ficou de fora. Nenhuma das fontes consultadas forneceu uma instalação autônoma integral que pudéssemos aplicar pelo serviço USB normal desta unidade.
 
 O dono autorizou descartar o conteúdo antigo, dispensa backup e quer um Linux leve. A instrução mais recente é **preservar o sistema Apple até instalar com sucesso o substituto**. O teste de aceitação adotado exige que o novo sistema inicie fisicamente após desligar e religar o aparelho. Para remover algo do armazenamento, também é preciso demonstrar que o novo sistema dispensa aquele componente.

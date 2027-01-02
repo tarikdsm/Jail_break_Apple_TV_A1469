@@ -103,9 +103,9 @@ Dec 31 21:00:47 kernel[0] <Notice>: 000048.728047 wlan0.A[32] AppleBCMWLANNetMan
 Dec 31 21:00:47 kernel[0] <Notice>: 000048.728217 wlan0.A[33] AppleBCMWLANNetManager::updateLinkQualityMetrics(): Report LQM to User Land 50, fAverageRSSI -85
 Dec 31 21:00:47 kernel[0] <Notice>: AirPort: Link Up on en1
 Dec 31 21:00:47 kernel[0] <Notice>: en1::startOutputQueues (0)
-Dec 31 21:00:47 kernel[0] <Notice>: en1: BSSID changed to 1c:0b:8b:4c:5c:fa
+Dec 31 21:00:47 kernel[0] <Notice>: en1: BSSID changed to [REDACTADO]
 Dec 31 21:00:47 kernel[0] <Notice>: en1::IO80211Interface::postMessage bssid changed
-Dec 31 21:00:47 kernel[0] <Notice>: en1: BSSID changed to 1c:0b:8b:4c:5c:fa
+Dec 31 21:00:47 kernel[0] <Notice>: en1: BSSID changed to [REDACTADO]
 Dec 31 21:00:47 kernel[0] <Notice>: en1::IO80211Interface::postMessage bssid changed
 Dec 31 21:00:47 kernel[0] <Notice>: 000048.743603 wlan0.N[34] AppleBCMWLANJoinManager::handleSupplicantEvent(): status = 6 WLC_SUP_KEYED, reason = 0 Other reason, flags = 0x0, authtype = 0, addr = 00:00:00:00:00:00
 Dec 31 21:00:47 kernel[0] <Notice>: 000048.767805 wlan0.N[35] AppleBCMWLANCore::handleEventPacket():  Country code changed to BR
@@ -212,7 +212,7 @@ Dec 31 12:52:28 backboardd[101] <Notice>: 2026-12-31 12:52:28.898589 PM [AppleTV
 Dec 31 12:52:28 AppleTV[93] <Notice>: T:[Main] ATVSWU : MON: No lastAttemptUUID, ignoring app restart.
 Dec 31 12:52:29 AppleTV[93] <Notice>: T:[Main] BRLog : *** Current Date:31/12/26 12:52 ***
 	*** Time Zone:America/Sao_Paulo (BRST) offset -7200 (Daylight) (set:1) ***
-	*** Serial Number:C1MM3KE1FF54 ***
+	*** Serial Number:[REDACTADO] ***
 	*** OS 8.4.4 [12H1006], ATV SW 7.9 [8163] ***
 	*** OS   partition size/free:1403584512/111394816 (92% used) ***
 	*** data partition size/free:6523650048/4729794560 (27% used) ***
@@ -554,7 +554,7 @@ Dec 31 16:24:26 AppleTV[93] <Notice>: T:[Main] SYSTEM : Posting modal dialog: AT
 Dec 31 16:24:28 locationd[115] <Error>: Unknown event 13
 Dec 31 16:24:28 locationd[115] <Error>: Trying to set properties for unknown event 13
 Dec 31 16:24:28 timed[67] <Notice>: (Note ) CoreTime: Received source available from "Location"
-Dec 31 16:24:51 airtunesd[105] <Notice>: 2026-12-31 04:24:51.841799 PM [AirPlay] BTLE found Solo capable device with UUID c3210dbf-0726-e7ae-ca00-daa800000000.
+Dec 31 16:24:51 airtunesd[105] <Notice>: 2026-12-31 04:24:51.841799 PM [AirPlay] BTLE found Solo capable device with UUID [REDACTADO].
 Dec 31 16:24:51 airtunesd[105] <Notice>: 2026-12-31 04:24:51.852750 PM [AirPlay] Updated Bonjour TXT for _airplay._tcp.
 Dec 31 16:24:52 airtunesd[105] <Notice>: 2026-12-31 04:24:52.027409 PM [AirPlay] Enable Bonjour over AWDL Solo
 Dec 31 16:24:52 airtunesd[105] <Notice>: 2026-12-31 04:24:52.028865 PM [AirPlay] Bonjour over AWDL Solo is enabled.
@@ -688,7 +688,7 @@ Dec 31 16:25:26 timed[67] <Notice>: (Note ) CoreTime: Current mcc: '0' simulated
 Dec 31 16:25:26 timed[67] <Notice>: (Note ) CoreTime: Received timezone "America/Sao_Paulo" from "Location" with mcc 0
 Dec 31 16:25:26 timed[67] <Notice>: (Note ) CoreTime: Not setting time zone to America/Sao_Paulo from Location because time zone is unchanged
 Dec 31 16:25:28 timed[67] <Notice>: (Note ) CoreTime: Received source available from "Location"
-Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.826637 PM [AirPlay] BTLE device with UUID c3210dbf-0726-e7ae-ca00-daa800000000 no longer present
+Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.826637 PM [AirPlay] BTLE device with UUID [REDACTADO] no longer present
 Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.836456 PM [AirPlay] Updated Bonjour TXT for _airplay._tcp.
 Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.962442 PM [AirPlay] Disable Bonjour over AWDL Solo
 Dec 31 16:25:42 airtunesd[105] <Notice>: 2026-12-31 04:25:42.963141 PM [AirPlay] Bonjour over AWDL Solo is disabled.
@@ -728,8 +728,8 @@ Dec 31 16:28:32 configd[53] <Notice>: network changed: v4(en1:192.168.13.29) DNS
 Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.481277 PM [AirPlay] BTLE updating for network change
 Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.487935 PM [AirPlay] BTLE advertiser deregistered for update
 Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.510846 PM [AirPlay] BTLE server updated state: 3 (on)
-Dec 31 16:28:32 kernel[0] <Notice>: 000356.808889 wlan0.A[48] AppleBCMWLANNetManager::receivedIPv6Address():  Received IPv6 addresses fd:14:db:fd:39:ac:45:c314:1b:98:b4:19:c0:6:9c 
-Dec 31 16:28:32 kernel[0] <Notice>: 000356.808942 wlan0.A[49] AppleBCMWLANNetManager::receivedIPv6Address():  Received IPv6 addresses fd:14:db:fd:39:ac:45:c37c:94:e3:aa:ce:62:b0:dd 
+Dec 31 16:28:32 kernel[0] <Notice>: 000356.808889 wlan0.A[48] AppleBCMWLANNetManager::receivedIPv6Address():  Received IPv6 addresses [REDACTADO]
+Dec 31 16:28:32 kernel[0] <Notice>: 000356.808942 wlan0.A[49] AppleBCMWLANNetManager::receivedIPv6Address():  Received IPv6 addresses [REDACTADO]
 Dec 31 16:28:32 kernel[0] <Notice>: 000356.808983 wlan0.N[50] AppleBCMWLANCore::startRoamScan(): 4917 RoamScan already done 
 Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.522848 PM [AirPlay] BTLE server flags=3 config=2 IPv4=192.168.13.29 
 Dec 31 16:28:32 airtunesd[105] <Notice>: 2026-12-31 04:28:32.531466 PM [AirPlay] BTLE server started

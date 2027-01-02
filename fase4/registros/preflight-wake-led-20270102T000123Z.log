@@ -1,0 +1,30 @@
+spawn scp -F fase5/config/ssh-a1469.conf fase5/saida/registros-r2.bin fase5/saida/pin fase5/saida/stage1-r2.bin fase5/saida/kloader-stage1 127.0.0.1:/tmp/
+
+root@127.0.0.1's password:
+
+registros-r2.bin                                0%    0     0.0KB/s   --:-- ETA
+registros-r2.bin                              100% 4560KB   4.7MB/s   00:00
+
+pin                                             0%    0     0.0KB/s   --:-- ETA
+pin                                           100%   50KB   2.9MB/s   00:00
+
+stage1-r2.bin                                   0%    0     0.0KB/s   --:-- ETA
+stage1-r2.bin                                 100% 8252     2.1MB/s   00:00
+
+kloader-stage1                                  0%    0     0.0KB/s   --:-- ETA
+kloader-stage1                                100%   52KB   3.3MB/s   00:00
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 mv /tmp/stage1-r2.bin /tmp/stage1-led.bin; mv /tmp/kloader-stage1 /tmp/kloader-stage1-led; chmod 700 /tmp/pin /tmp/kloader-stage1-led /tmp/tfp0-probe; wc -c /tmp/registros-r2.bin /tmp/stage1-led.bin; command -v openssl; openssl dgst -sha256 /tmp/registros-r2.bin /tmp/stage1-led.bin /tmp/pin /tmp/kloader-stage1-led; /tmp/tfp0-probe; nohup /tmp/pin /tmp/registros-r2.bin >/tmp/pin-led.log 2>&1 & sleep 4; cat /tmp/pin-led.log; grep -q "PIN_PRONTO bytes=4669440" /tmp/pin-led.log
+
+root@127.0.0.1's password:
+4669440 /tmp/registros-r2.bin
+   8252 /tmp/stage1-led.bin
+4677692 total
+/usr/bin/openssl
+SHA256(/tmp/registros-r2.bin)= 0e3eb1b1e8c99a6adc7628b4496e03e840ee2ac87066d06c028562953b473896
+SHA256(/tmp/stage1-led.bin)= 850c19db4d508f3c727736338789de0680f040055939ec4ecebaf566b7561c75
+SHA256(/tmp/pin)= c7eb6799222555a1b5e1859ef58868a542f5fdea014c59d911cb9b5ddf39c6a9
+SHA256(/tmp/kloader-stage1-led)= 5c75574586d3f669fe74f92a73f4788160616e36b3668db3e4ac2f602dc0b6b9
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ_OK kernel_base=0x8d000000 magic=0xfeedface bytes=512
+PIN_LIDO bytes=4669440 registros=1140
+PIN_PRONTO bytes=4669440

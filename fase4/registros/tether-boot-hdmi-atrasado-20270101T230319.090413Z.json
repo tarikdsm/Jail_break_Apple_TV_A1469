@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T230319.090413Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "tether-boot-hdmi-atrasado",
+  "comando": [
+    ".trabalho/fase4/fontes/Blackb0x-full/build/blackb0x",
+    "--tether-boot"
+  ],
+  "timeout_s": 300,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T23:03:42.443529Z",
+  "sha256_log_sanitizado": "364508a46d72bc07edf90541fdc6c3e06bc6cc7b924ac14aa9d7068a4657cdbe"
+}

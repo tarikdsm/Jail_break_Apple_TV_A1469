@@ -1,0 +1,49 @@
+--- !tapi-tbd
+tbd-version: 4
+targets: [armv7-ios]
+install-name: /usr/lib/libSystem.B.dylib
+exports:
+  - targets: [armv7-ios]
+    symbols:
+      - __NSConcreteStackBlock
+      - ___error
+      - ___memmove_chk
+      - ___stdoutp
+      - __dispatch_main_q
+      - _close
+      - _exit
+      - _fclose
+      - _fopen
+      - _fread
+      - _free
+      - _fseek
+      - _ftell
+      - _ioctl
+      - _lseek
+      - _mach_task_self_
+      - _malloc
+      - _memcmp
+      - _mlock
+      - _mmap
+      - _notify_register_dispatch
+      - _open
+      - _pause
+      - _printf
+      - _read
+      - _setbuf
+      - _signal
+      - _sleep
+      - _strcasestr
+      - _strcmp
+      - _sync
+      - _sysctlbyname
+      - _tcgetattr
+      - _tcsetattr
+      - _task_for_pid
+      - _usleep
+      - _vm_deallocate
+      - _vm_read
+      - _vm_region_recurse_64
+      - _vm_write
+      - _write
+...

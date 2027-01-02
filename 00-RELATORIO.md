@@ -2,6 +2,16 @@
 
 **Resultado até 31/12/2026 · O Linux iniciou no emulador. `etasonATV` foi enviado com sucesso, mas o acesso root e a partida física do Linux continuam pendentes.**
 
+## Revisão do objetivo em 01/01/2027
+
+O objetivo vigente é **Linux nativo como único sistema operacional, com boot automático e persistência na NAND, sem execução do XNU na partida final**. A [estratégia de substituição](docs/ESTRATEGIA-SUBSTITUICAO.md) substitui o rumo de retomada, não os registros históricos abaixo.
+
+A cadeia `etasonATV → kloader → wake` depende do XNU em todo cold boot e ficou restrita à contingência de diagnóstico. A linha principal passa a ser `checkm8 → iBSS/iBEC autogo → bundle Linux`, seguida de um novo perfil `j33i-nand`. O mesmo commit do Velliangiri já usado pelo projeto contém suporte de NAND/FTL, UBI e `nandboot` que a revisão anterior não incorporou; ele ainda não foi validado nesta unidade.
+
+O syslog confirma que o `postinstall` executou e terminou com código `100` (`fase5/registros/idevicesyslog-20261231T183323252272Z.log:725`). Na sessão posterior, `--tether-boot` produziu shell root e a sonda comprovou `tfp0` por leitura. Nenhum wake produziu evidência de Linux físico. A contingência `pin`/`stage1` passou nos testes offline com o bundle real, e `PIN_PRONTO` foi observado. A variante HDMI não produziu sinal; os logs em `/tmp` desapareceram na recuperação. `auto-boot=true` foi confirmado posteriormente. Na variante LED, o readback bloqueou o primeiro handoff; as páginas continham o código correto, mas a descoberta da base do XNU passou a falhar depois da escrita. **Em pausa desde 02/01/2027:** o stage1 de 8 KiB está suspenso e a próxima implementação deve caber em 4 KiB e revalidar o mapa do XNU antes do hook. O [diário da sexta fase](docs/DIARIO-6.md) separa essas provas e contém o procedimento de retomada. As [regras do projeto](AGENTS.md) tornam obrigatória a atualização contínua do histórico.
+
+## Registro histórico
+
 Consegui acessar a unidade real, compilar um kernel com suporte experimental à placa, corrigir drivers e executar o Linux ARM até um terminal. Não encontrei uma maneira documentada e reproduzível de a A1469 com o software original entregar o controle a esse kernel mantendo as verificações de assinatura. A instalação física permanece bloqueada antes da primeira instrução do Linux. Não houve restauração, alteração do mecanismo de inicialização nem remoção do sistema da Apple.
 
 ## Atualização da fase 3 · Carregador inicial e migração para MacBook

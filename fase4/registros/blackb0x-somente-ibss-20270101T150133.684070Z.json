@@ -1,0 +1,15 @@
+{
+  "data_utc": "20270101T150133.684070Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "blackb0x-somente-ibss",
+  "comando": [
+    ".trabalho/fase4/fontes/Blackb0x-full/build/blackb0x",
+    "--send-only",
+    "ibss"
+  ],
+  "timeout_s": 300,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T15:01:37.665627Z",
+  "sha256_log_sanitizado": "c0ebb090ffc3edc0700ff94e3d6cee75cb37e0c3b0cf8d21f3b0986df94fd1bb"
+}

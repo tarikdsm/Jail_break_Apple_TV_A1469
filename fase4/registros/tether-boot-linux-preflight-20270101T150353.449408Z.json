@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T150353.449408Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "tether-boot-linux-preflight",
+  "comando": [
+    ".trabalho/fase4/fontes/Blackb0x-full/build/blackb0x",
+    "--tether-boot"
+  ],
+  "timeout_s": 300,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T15:04:16.720094Z",
+  "sha256_log_sanitizado": "194ead75a380f155b51823bc4152cda88c46426418907e04dfdcf130c211076f"
+}

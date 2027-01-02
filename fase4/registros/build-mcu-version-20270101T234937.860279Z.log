@@ -1,0 +1,4 @@
+/Users/tarikmohallem/Projetos/Jail_break_Apple_TV_A1469/fase5/scripts/mcu-version.c:34:19: error: use of undeclared identifier 'IOSSIOSPEED'
+   34 |     if (ioctl(fd, IOSSIOSPEED, &baud) != 0) {
+      |                   ^~~~~~~~~~~
+1 error generated.

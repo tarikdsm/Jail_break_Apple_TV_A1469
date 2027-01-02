@@ -1,0 +1,20 @@
+{
+  "data_utc": "20270101T190726.388609Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "wake-linux-instrumentado-9f800000",
+  "comando": [
+    "ssh",
+    "-F",
+    "fase5/config/ssh-a1469.conf",
+    "-tt",
+    "-S",
+    ".trabalho/a1469-ssh.sock",
+    "127.0.0.1",
+    "/tmp/kloader-a1469 /tmp/boot-bundle-s5l8947x-j33iap.bin"
+  ],
+  "timeout_s": 120,
+  "resultado": "falha",
+  "returncode": 255,
+  "fim_utc": "2027-01-01T19:07:45.724778Z",
+  "sha256_log_sanitizado": "a583e7f5e21f3bea49119e356ec0453f2cce797bbb9a6901333e87e97f7f9d48"
+}

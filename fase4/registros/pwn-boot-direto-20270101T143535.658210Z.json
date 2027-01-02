@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T143535.658210Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "pwn-boot-direto",
+  "comando": [
+    "fase4/saida/blackb0x-pwn",
+    "checkm8"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T14:35:38.704576Z",
+  "sha256_log_sanitizado": "5da10156f3ffd2cb0a9a3a547c6586b729feffc7961e04bd58cc64efbce67832"
+}

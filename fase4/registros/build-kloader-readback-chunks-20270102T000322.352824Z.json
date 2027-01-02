@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270102T000322.352824Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-kloader-readback-chunks",
+  "comando": [
+    "bash",
+    "fase5/scripts/construir-pin-stage1.sh"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-02T00:03:23.391820Z",
+  "sha256_log_sanitizado": "249d4f58326460ae8a09fec0facbf3eb365636c8845c39ac949ca1ae8db4a191"
+}

@@ -1,0 +1,30 @@
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 /tmp/tfp0-read-v4 0xac000000 0x40; /tmp/tfp0-read-v4 0xac000298 0x40; /tmp/tfp0-read-v4 0xac001000 0x40; /tmp/tfp0-read-v4 0xac002000 0x40; ls -l /Library/Logs/CrashReporter/Panics
+
+root@127.0.0.1's password:
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0xac000000 requested=64 kr=0 bytes=64
+0xac000000: fe 07 00 ea 00 00 00 00 00 00 00 00 00 00 00 00
+0xac000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xac000020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xac000030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0xac000298 requested=64 kr=0 bytes=64
+0xac000298: 80 40 2d e9 0d 70 a0 e1 20 d0 4d e2 20 40 03 e3
+0xac0002a8: 00 00 a0 e3 10 4f 43 e3 48 51 01 e3 0c 00 84 e5
+0xac0002b8: 10 5f 43 e3 4f f0 7f f5 00 00 84 e5 00 00 05 e3
+0xac0002c8: a9 0b 4a e3 f0 1e 0f e3 04 00 84 e5 04 00 a0 e3
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0xac001000 requested=64 kr=0 bytes=64
+0xac001000: 10 10 cc e5 00 20 dc e5 04 00 12 e3 03 00 00 1a
+0xac001010: 01 10 83 e2 00 00 53 e3 01 30 a0 e1 f8 ff ff 1a
+0xac001020: 04 00 12 e3 24 00 00 0a 05 10 d0 e5 09 30 a0 e1
+0xac001030: 10 10 cc e5 00 20 dc e5 04 00 12 e3 03 00 00 1a
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0xac002000 requested=64 kr=0 bytes=64
+0xac002000: c0 00 0c f1 d3 f0 21 e3 28 d0 9f e5 10 0f 11 ee
+0xac002010: 01 00 c0 e3 04 00 c0 e3 01 0a c0 e3 02 0b c0 e3
+0xac002020: 10 0f 01 ee 4f f0 7f f5 6f f0 7f f5 99 f8 ff eb
+0xac002030: 03 f0 20 e3 fd ff ff ea 00 00 02 9f 90 47 c8 f8
+total 8
+-rw-r--r-- 1 root wheel 2963 Jan  1 17:06 2027-01-01-170622.panic.ips
+-rw-r--r-- 1 root wheel 2963 Jan  1 17:24 2027-01-01-172445.panic.ips

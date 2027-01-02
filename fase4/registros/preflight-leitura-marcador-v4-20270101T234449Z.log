@@ -1,0 +1,28 @@
+spawn scp -F fase5/config/ssh-a1469.conf fase5/saida/tfp0-read 127.0.0.1:/tmp/tfp0-read-v4
+
+root@127.0.0.1's password:
+
+tfp0-read                                       0%    0     0.0KB/s   --:-- ETA
+tfp0-read                                     100%   50KB   3.4MB/s   00:00
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 chmod 700 /tmp/tfp0-read-v4; /tmp/tfp0-read-v4; /tmp/tfp0-read-v4 0x8d0b0018 0x40; /tmp/tfp0-read-v4 0x9f000100 0x40; /tmp/tfp0-read-v4 0x9e400000 0x40
+
+root@127.0.0.1's password:
+uso: /tmp/tfp0-read-v4 ENDERECO_HEX [BYTES_HEX_ATÉ_0x100]
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0x8d0b0018 requested=64 kr=0 bytes=64
+0x8d0b0018: 0e e0 9f e7 ff ff ff ea c0 00 0c f1 15 bf 07 ee
+0x8d0b0028: 6f f0 7f f5 10 bf 11 ee 06 bb 8b e3 10 bf 01 ee
+0x8d0b0038: 4f f0 7f f5 6f f0 7f f5 00 60 a0 e3 00 20 a0 e3
+0x8d0b0048: 01 31 a0 e3 02 41 a0 e3 03 51 a0 e3 56 2f 07 ee
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0x9f000100 requested=64 kr=0 bytes=64
+0x9f000100: 03 a8 0a 91 48 49 0b 97 41 f0 01 01 cd f8 34 d0
+0x9f000110: 79 44 0c 91 47 f1 78 ee 00 2c 1d d0 4f f0 ff 3a
+0x9f000120: 30 46 cd f8 10 a0 fc f7 83 f8 70 6a 29 46 42 46
+0x9f000130: cd f8 10 a0 47 f1 5a ec 04 46 6c bb 03 a8 47 f1
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0x9e400000 requested=64 kr=0 bytes=64
+0x9e400000: 53 46 00 f0 6f f8 2b 68 06 f1 14 05 82 b0 06 f1
+0x9e400010: 18 00 00 21 8d e8 21 00 20 46 5a 46 29 f0 92 ec
+0x9e400020: 02 b0 60 b3 44 f2 20 52 c0 f2 02 02 44 f2 2c 53
+0x9e400030: c0 f2 02 03 40 f6 ec 41 c0 f2 03 01 7a 44 7b 44

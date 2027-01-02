@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T155801.478331Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-kloader-a1469-instrumentado-v2",
+  "comando": [
+    "bash",
+    "fase5/scripts/compilar-kloader-a1469.sh"
+  ],
+  "timeout_s": 120,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T15:58:01.624688Z",
+  "sha256_log_sanitizado": "73dc92e44b4272ada2242553b514c388bb11f84210e80556f306fdb05159cf33"
+}

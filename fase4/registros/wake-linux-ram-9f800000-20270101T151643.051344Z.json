@@ -1,0 +1,19 @@
+{
+  "data_utc": "20270101T151643.051344Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "wake-linux-ram-9f800000",
+  "comando": [
+    "ssh",
+    "-p",
+    "2222",
+    "-S",
+    ".trabalho/a1469-ssh.sock",
+    "root@127.0.0.1",
+    "/tmp/kloader-9f800000 /tmp/boot-bundle-s5l8947x-j33iap.bin"
+  ],
+  "timeout_s": 90,
+  "resultado": "falha",
+  "erro": "TimeoutExpired: comando excedeu 90 segundos",
+  "fim_utc": "2027-01-01T15:18:13.060677Z",
+  "sha256_log_sanitizado": "0755dca4d60cdeb4f9472ae9ea4a10800af06134d7098f9c00ce2949face619c"
+}

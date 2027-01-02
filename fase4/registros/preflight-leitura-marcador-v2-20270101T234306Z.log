@@ -1,0 +1,17 @@
+spawn scp -F fase5/config/ssh-a1469.conf fase5/saida/tfp0-read fase5/saida/tfp0-probe 127.0.0.1:/tmp/
+
+root@127.0.0.1's password:
+
+tfp0-read                                       0%    0     0.0KB/s   --:-- ETA
+tfp0-read                                     100%   50KB   3.6MB/s   00:00
+
+tfp0-probe                                      0%    0     0.0KB/s   --:-- ETA
+tfp0-probe                                    100%   50KB   3.3MB/s   00:00
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 chmod 700 /tmp/tfp0-read /tmp/tfp0-probe; /tmp/tfp0-probe; /tmp/tfp0-read 0x800b0018 64; /tmp/tfp0-read 0x9f000100 64; /tmp/tfp0-read 0x9e400000 64
+
+root@127.0.0.1's password:
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ_OK kernel_base=0x8d000000 magic=0xfeedface bytes=512
+sh: line 1:   484 Killed: 9               /tmp/tfp0-read 0x800b0018 64
+sh: line 1:   485 Killed: 9               /tmp/tfp0-read 0x9f000100 64
+sh: line 1:   486 Killed: 9               /tmp/tfp0-read 0x9e400000 64

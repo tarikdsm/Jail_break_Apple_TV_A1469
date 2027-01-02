@@ -3,6 +3,7 @@
 #include <errno.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <libirecovery.h>
 #include "bootkit.h"
 
@@ -33,13 +34,31 @@ int main(int argc, char **argv) {
     }
     fclose(file);
 
-    irecv_client_t client = NULL;
-    irecv_error_t error = irecv_open_with_ecid(&client, 0);
+    irecv_client_t probe = NULL;
+    irecv_error_t error = irecv_open_with_ecid(&probe, 0);
     if (error != IRECV_E_SUCCESS) {
-        fprintf(stderr, "irecv_open_with_ecid: %s\n", irecv_strerror(error));
+        fprintf(stderr, "preflight irecv_open_with_ecid: %s\n", irecv_strerror(error));
         free(image);
         return 1;
     }
+    const struct irecv_device_info *info = irecv_get_device_info(probe);
+    if (!info || info->cpid != 0x8947 || !info->srtg || !info->serial_string ||
+        !strstr(info->serial_string, "PWND:[checkm8]")) {
+        fprintf(stderr, "preflight: exige CPID 8947, SecureROM DFU e PWND ativo\n");
+        irecv_close(probe);
+        free(image);
+        return 1;
+    }
+    irecv_close(probe);
+
+    irecv_client_t client = NULL;
+    error = irecv_open_with_ecid(&client, 0);
+    if (error != IRECV_E_SUCCESS) {
+        fprintf(stderr, "reabertura irecv_open_with_ecid: %s\n", irecv_strerror(error));
+        free(image);
+        return 1;
+    }
+    printf("preflight: CPID 8947 e PWND confirmados; USB reaberto\n");
     int result = dfu_boot(client, image, (size_t)size);
     irecv_close(client);
     free(image);

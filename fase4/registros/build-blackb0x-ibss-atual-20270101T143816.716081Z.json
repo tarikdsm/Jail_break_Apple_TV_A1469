@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T143816.716081Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-blackb0x-ibss-atual",
+  "comando": [
+    "bash",
+    "fase4/scripts/compilar-blackb0x-ibss.sh"
+  ],
+  "timeout_s": 120,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2027-01-01T14:38:16.968899Z",
+  "sha256_log_sanitizado": "65e7763b008878680c5c184622bdad5384f98b90866a3202aa2c008149fccb7d"
+}

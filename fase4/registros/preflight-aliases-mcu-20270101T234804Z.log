@@ -1,0 +1,17 @@
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 /tmp/tfp0-read-v4 0xac000100 0x40; /tmp/tfp0-read-v4 0xab400000 0x40; ls -l /dev/cu.mcu-comm0 /dev/cu.builtin-serial4
+
+root@127.0.0.1's password:
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0xac000100 requested=64 kr=0 bytes=64
+0xac000100: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xac000110: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xac000120: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xac000130: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+TFP0_TASK_FOR_PID kr=0 task=2563
+TFP0_READ address=0xab400000 requested=64 kr=0 bytes=64
+0xab400000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xab400010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xab400020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0xab400030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+ls: cannot access /dev/cu.builtin-serial4: No such file or directory
+crw-rw-rw- 1 root wheel 7, 7 Jan  1 21:22 /dev/cu.mcu-comm0

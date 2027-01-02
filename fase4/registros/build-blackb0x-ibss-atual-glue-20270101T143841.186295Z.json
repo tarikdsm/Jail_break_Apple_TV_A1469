@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T143841.186295Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-blackb0x-ibss-atual-glue",
+  "comando": [
+    "bash",
+    "fase4/scripts/compilar-blackb0x-ibss.sh"
+  ],
+  "timeout_s": 120,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T14:38:41.294694Z",
+  "sha256_log_sanitizado": "87d0574a986d5691113f95342fa9fcb5f898c7a37d06cbad3ac2e6bc57069453"
+}

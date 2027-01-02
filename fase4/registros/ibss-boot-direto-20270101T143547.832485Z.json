@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T143547.832485Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "ibss-boot-direto",
+  "comando": [
+    "fase4/saida/blackb0x-ibss",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 120,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T14:35:48.090375Z",
+  "sha256_log_sanitizado": "e653960c1f72bf8c87e1e65a3b6698e9f17d775230fd072f148bf7363733dd1a"
+}

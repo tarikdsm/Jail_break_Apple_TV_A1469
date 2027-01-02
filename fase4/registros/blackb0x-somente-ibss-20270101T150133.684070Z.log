@@ -1,0 +1,33 @@
+blackb0x (regulad's portable port) — Apple TV 2/3 jailbreak tool
+Waiting for an Apple TV 2 or 3 (any mode)...
+Trying checkm8...
+Exploiting with checkm8
+Configuring checkm8 exploit
+0x8947 configuration
+Exploiting with checkm8
+Preparing for overwrite
+bug setup: cancel delay 100 us -> device consumed 0 of 2048 bytes (range 0 < n <= 1632 is NOT the success condition), call took 309 us
+Grooming heap
+Overwriting task struct
+overwrite: 1660 bytes offered with a 100 ms timeout -> ret -10, host moved 0 (stalled -- device rejected it outright)
+Uploading payload
+Executing payload
+serial string: CPID:8947 CPRV:00 CPFM:03 SCEP:10 BDID:00 ECID:[REDACTADO] IBFL:00 SRTG:[iBoot-1458.2] PWND:[checkm8]
+Checkm8 successful
+Checkm8 successful
+AppleTV3,2 ([REDACTADO]) is now in DFU mode.
+DIAGNOSTIC run: --send-only ibss (send that stage, then exit for inspection) -- the device will NOT be jailbroken even if everything below succeeds.
+Targeting AppleTV3,2 12H1006 for this run.
+Downloading firmware for AppleTV3,2 12H1006...
+
+Boot-args (compiled into iBEC): rd=md0 -v debug=0x2 amfi=0xff cs_enforcement_disable=1 amfi_get_out_of_my_way=1 pio-error=0
+Sending iBSS...
+sendiBSS: device reports product_type "AppleTV3,2" (isATV31=0, isATV32=1), stockRecovery=0, stockSecurerom=0 -> using checkm8 soft-DFU boot_client() route.
+Disconnected ([REDACTADO]).
+iBSS sent.
+--send-only ibss: stopping here so the running stage can be inspected.
+
+--send-only ibss: sent that stage and stopped. USB is released -- attach now with
+  irecovery -s
+and read the iBoot version/SRTG to see which stage is actually running (ours, or the
+device's own installed iBoot after a failed handoff). The Apple TV was NOT jailbroken.

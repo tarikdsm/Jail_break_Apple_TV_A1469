@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T235556.452858Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-stage1-mcu-led",
+  "comando": [
+    "bash",
+    "fase5/scripts/construir-pin-stage1.sh"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T23:55:57.532675Z",
+  "sha256_log_sanitizado": "09dcf6d89699d025b162db08d9fe1fc054cf7ce775db93b2800706992429dcd6"
+}

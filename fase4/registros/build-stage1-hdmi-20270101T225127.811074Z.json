@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T225127.811074Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-stage1-hdmi",
+  "comando": [
+    "bash",
+    "fase5/scripts/construir-pin-stage1.sh"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T22:51:28.867704Z",
+  "sha256_log_sanitizado": "676bbc68c9c738456db245302d6d2734979a6003e87d842161fa42da38b23be5"
+}

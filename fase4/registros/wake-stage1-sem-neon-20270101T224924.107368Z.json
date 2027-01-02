@@ -1,0 +1,20 @@
+{
+  "data_utc": "20270101T224924.107368Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "wake-stage1-sem-neon",
+  "comando": [
+    "ssh",
+    "-F",
+    "fase5/config/ssh-a1469.conf",
+    "-tt",
+    "-S",
+    ".trabalho/a1469-ssh.sock",
+    "127.0.0.1",
+    "/tmp/kloader-stage1 /tmp/stage1-r2.bin"
+  ],
+  "timeout_s": 120,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T22:49:35.971930Z",
+  "sha256_log_sanitizado": "7cbf2d5e42666d45962112fc5bc7ada47cffbaf6f70b7ff0229488e1cfbdef2c"
+}

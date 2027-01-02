@@ -171,10 +171,15 @@ require(hashlib.sha256(payload).hexdigest() ==
 
 for relative in ["fase3/saida/macos/a1469-loader", "fase3/saida/macos/gaster",
                  "fase4/saida/blackb0x-pwn", "fase4/saida/blackb0x-ibss",
-                 "fase4/saida/checkm8_bootkit", "fase4/saida/iBoot32Patcher"]:
+                 "fase4/saida/linux-direto", "fase4/saida/checkm8_bootkit",
+                 "fase4/saida/iBoot32Patcher"]:
     data = (ROOT/relative).read_bytes()
     require(data[:4] == b"\xcf\xfa\xed\xfe" and data[4:8] == b"\x0c\x00\x00\x01",
             f"Mach-O arm64: {relative}")
+
+for relative in ["fase4/scripts/blackb0x-ibss.c", "fase4/scripts/linux-direto.c",
+                 "fase4/scripts/compilar-blackb0x-ibss.sh"]:
+    require((ROOT/relative).is_file(), f"fonte do boot direto: {relative}")
 
 for log in (ROOT/"fase4/registros").glob("*.log"):
     text = log.read_text(errors="replace")

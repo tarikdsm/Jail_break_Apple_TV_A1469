@@ -1,0 +1,23 @@
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 /tmp/kloader-stage1-led /tmp/stage1-led.bin
+
+root@127.0.0.1's password:
+KLOADER_A1469_INICIO
+kern.version: Darwin Kernel Version 14.0.0: Fri Jan 29 18:51:13 PST 2021; root:xnu-2784.40.6~93/MarijuanARM_S5L8947X
+KLOADER_ETAPA sync
+KLOADER_ETAPA task_for_pid
+KLOADER_ETAPA kernel_base
+kernel_base: 0x8d000000
+KLOADER_ETAPA dump_kernel
+KLOADER_ETAPA dump_pronto
+KLOADER_ETAPA request_sleep
+KLOADER_SLEEP_SOLICITADO tentativa=1
+KLOADER_SLEEP_RETORNO kr=0
+KLOADER_ETAPA runloop
+KLOADER_ETAPA schedule_wake
+KLOADER_WAKE_AGENDADO kr=0
+KLOADER_ETAPA runloop_retornou
+KLOADER_ETAPA vm_write destino=0xac000000
+Read image into buffer: 0x16228800 length: 8252
+KLOADER_VM_WRITE offset=0x0
+ERROR: image readback failed kr=2 bytes=0 expected=8252.
+EXPECT_RC=0

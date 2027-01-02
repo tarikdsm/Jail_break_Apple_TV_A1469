@@ -1,0 +1,18 @@
+spawn scp -F fase5/config/ssh-a1469.conf fase5/saida/kloader-stage1 127.0.0.1:/tmp/kloader-stage1-led-v2
+
+root@127.0.0.1's password:
+
+kloader-stage1                                  0%    0     0.0KB/s   --:-- ETA
+kloader-stage1                                100%   52KB   3.3MB/s   00:00
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 set -e; chmod 700 /tmp/kloader-stage1-led-v2; openssl dgst -sha256 /tmp/kloader-stage1-led-v2 | grep -q 2d7b209928e66577f578fdc3244e65dfc26fdacace1aaa665fbe54713594efc0; echo KLOADER_HASH_OK; grep "PIN_PRONTO bytes=4669440" /tmp/pin-led.log; ps aux | grep -q "[p]in /tmp/registros-r2.bin"; /tmp/kloader-stage1-led-v2 /tmp/stage1-led.bin
+
+root@127.0.0.1's password:
+KLOADER_HASH_OK
+PIN_PRONTO bytes=4669440
+KLOADER_A1469_INICIO
+kern.version: Darwin Kernel Version 14.0.0: Fri Jan 29 18:51:13 PST 2021; root:xnu-2784.40.6~93/MarijuanARM_S5L8947X
+KLOADER_ETAPA sync
+KLOADER_ETAPA task_for_pid
+KLOADER_ETAPA kernel_base
+ERROR: Failed to find kernel base.
+EXPECT_RC=0

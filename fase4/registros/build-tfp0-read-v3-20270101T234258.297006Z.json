@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T234258.297006Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-tfp0-read-v3",
+  "comando": [
+    "bash",
+    "fase5/scripts/compilar-tfp0-read.sh"
+  ],
+  "timeout_s": 120,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T23:42:58.382123Z",
+  "sha256_log_sanitizado": "d37980ff792430af83d70373ea3abc0ec2da69eb0f411ef5c92b4fa5d3633b16"
+}

@@ -1,0 +1,10 @@
+spawn ssh -F fase5/config/ssh-a1469.conf 127.0.0.1 id; nvram auto-boot; ls -l /tmp/kloader-hdmi.log /tmp/pin.log; ls -l /Library/Logs/CrashReporter/Panics
+
+root@127.0.0.1's password:
+uid=0(root) gid=0(wheel) groups=0(wheel),1(daemon),2(kmem),3(sys),4(tty),5(operator),8(procview),9(procmod),20(staff),29(certusers),80(admin)
+auto-boot	true
+ls: cannot access /tmp/kloader-hdmi.log: No such file or directory
+ls: cannot access /tmp/pin.log: No such file or directory
+total 8
+-rw-r--r-- 1 root wheel 2963 Jan  1 17:06 2027-01-01-170622.panic.ips
+-rw-r--r-- 1 root wheel 2963 Jan  1 17:24 2027-01-01-172445.panic.ips

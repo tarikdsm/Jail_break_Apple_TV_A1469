@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T143847.984946Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "preflight-ibss-sem-pwnd",
+  "comando": [
+    "fase4/saida/blackb0x-ibss",
+    ".trabalho/fase4/firmware-ci/iBSS-AppleTV3,2_12H1006"
+  ],
+  "timeout_s": 30,
+  "resultado": "falha",
+  "returncode": 1,
+  "fim_utc": "2027-01-01T14:38:48.219767Z",
+  "sha256_log_sanitizado": "2420e14fdc6e2f7663502b86002739bf61922b297394e3845161a356e8b2a3a8"
+}

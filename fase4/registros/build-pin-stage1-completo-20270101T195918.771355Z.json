@@ -1,0 +1,14 @@
+{
+  "data_utc": "20270101T195918.771355Z",
+  "executor": "Kimi K3.1 Pro",
+  "acao": "build-pin-stage1-completo",
+  "comando": [
+    "bash",
+    "fase5/scripts/construir-pin-stage1.sh"
+  ],
+  "timeout_s": 180,
+  "resultado": "retorno_zero",
+  "returncode": 0,
+  "fim_utc": "2027-01-01T19:59:19.605890Z",
+  "sha256_log_sanitizado": "cb613acb645f54eb86801daae9b9538a0c48cd6700394c5e70897499acf8561b"
+}
